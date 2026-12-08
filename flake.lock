@@ -2,10 +2,10 @@
   "nodes": {
     "nixpkgs": {
       "locked": {
-        "lastModified": 1794495034,
-        "narHash": "sha256-E0hYoioqUtM2XmPPvYYpJgdADF5AW9oOoPSEiM9dTHQ=",
+        "lastModified": 1796307004,
+        "narHash": "sha256-sIqF3AGEo0BfrfsKxVQ5jdtEAwMInffjfJ5QCdL83lw=",
         "ref": "refs/heads/nixpkgs-unstable",
-        "rev": "2074cc672349f14240fb7ea90d509e0b643e9dd4",
+        "rev": "9166c1c574e359658c018c4a8a852ded7e553a18",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/NixOS/nixpkgs.git"
@@ -24,10 +24,10 @@
         ]
       },
       "locked": {
-        "lastModified": 1794600327,
-        "narHash": "sha256-rqyITRkPda/bsnCURoT9i+r5YeiA38UXRpkTuwnjNPw=",
+        "lastModified": 1796397222,
+        "narHash": "sha256-BBXMIQbk69Qj2/suu9uhYnesir7ul8o3RG5IoTQTzBk=",
         "ref": "refs/heads/main",
-        "rev": "6ab46798ab901e550e0c2840ae489918a3d06df9",
+        "rev": "66b23efc223ef9a78a38f653d1f82b300e49250a",
         "shallow": true,
         "type": "git",
         "url": "https://github.com/ren-lingyu/nixpkgs.git"
