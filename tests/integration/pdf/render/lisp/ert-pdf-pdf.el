@@ -306,6 +306,70 @@
          (should (string-match-p pattern text)))
        (should-not (string-match-p "ShortOne" text))))))
 
+(ert-deftest org-texmacs-pdf-headline-labels-preserve-layout ()
+  (org-texmacs-test--with-worker
+   (dolist (style '("generic" "article"))
+     (dolist (toc '("nil" "1"))
+       (let ((org-texmacs-document-style (list style))
+             (reference
+              (expand-file-name (format "%s-%s-unreferenced.pdf"
+                                        style toc)
+                                test-directory))
+             (actual
+              (expand-file-name (format "%s-%s-referenced.pdf"
+                                        style
+                                        toc)
+                                test-directory)))
+         (dolist (file (list reference actual))
+           (with-temp-buffer
+             (org-mode)
+             (insert
+              (format
+               "#+OPTIONS: H:1 toc:%s num:t title:nil author:nil date:nil\n"
+               toc)
+              "* NumberedHeading\nNumberedBody\n\n"
+              "* UnnumberedHeading\n"
+              ":PROPERTIES:\n:UNNUMBERED: t\n:END:\n"
+              "#+begin_proof\nProofBody\n#+end_proof\n\n"
+              "** LowHeading\nLowBody\n\n")
+             (when (equal file actual)
+               (insert
+                "NumberedRef [[*NumberedHeading]]. "
+                "[[*UnnumberedHeading][StarLink]] "
+                "[[*LowHeading][LowLink]]\n"))
+             (org-texmacs-export-to-pdf-file (current-buffer) file)))
+         ;; With TOC disabled, compare zero and one anchor. With TOC enabled,
+         ;; compare one and two anchors (the low heading only has a link label).
+         (let ((words (org-texmacs-test--pdf-words actual))
+               (expected (org-texmacs-test--pdf-words reference)))
+           (dolist (token
+                    '("NumberedHeading"
+                      "NumberedBody"
+                      "UnnumberedHeading"
+                      "ProofBody"
+                      "LowHeading"
+                      "LowBody"))
+             (let ((matches
+                    (lambda (entries)
+                      (cl-remove-if-not
+                       (lambda (word)
+                         (equal (car word) token))
+                       entries))))
+               (let ((a (funcall matches words))
+                     (b (funcall matches expected)))
+                 (should a)
+                 (should (= (length a) (length b)))
+                 (cl-mapc
+                  (lambda (x y)
+                    (cl-mapc
+                     (lambda (u v)
+                       (should (<= (abs (- u v)) 1.0)))
+                     (cdr x) (cdr y)))
+                  a b)))))
+         (should
+          (string-match-p
+           "NumberedRef 1" (org-texmacs-test--pdf-text actual))))))))
+
 (ert-deftest org-texmacs-pdf-five-level-headline-counter-and-toc ()
   :tags
   '(issue4-closure)

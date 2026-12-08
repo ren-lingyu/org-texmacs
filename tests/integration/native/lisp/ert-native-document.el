@@ -211,8 +211,8 @@
                (org-texmacs-test--native-hex
                 (org-texmacs-test--expand-references
                  '(document
-                   (section "Alpha")
-                   (label "org-texmacs-ref-1")
+                   (concat
+                    (section "Alpha") (label "org-texmacs-ref-1"))
                    (concat (reference "org-texmacs-ref-1") " "))
                  document)))))
          (org-texmacs-session-close session))))))
@@ -359,8 +359,8 @@
                    (concat "1 " "中 <alpha>") "#org-texmacs-toc-2")
                   (pageref "org-texmacs-toc-2"))))
                (label "org-texmacs-toc-1")
-               (section "中 <alpha>")
-               (label "org-texmacs-toc-2")))
+               (concat
+                (section "中 <alpha>") (label "org-texmacs-toc-2"))))
             (expected-native
              '(document
                (table-of-contents
@@ -372,8 +372,9 @@
                    "#org-texmacs-toc-2")
                   (pageref "org-texmacs-toc-2"))))
                (label "org-texmacs-toc-1")
-               (section "<#4E2D> <less>alpha<gtr>")
-               (label "org-texmacs-toc-2")))
+               (concat
+                (section "<#4E2D> <less>alpha<gtr>")
+                (label "org-texmacs-toc-2"))))
             (session (org-texmacs-session-open)))
        (unwind-protect
            (progn

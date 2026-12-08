@@ -924,10 +924,12 @@ These fixtures test AST preservation, not numbering or rendering semantics.")
           (org-texmacs-test--stable-reference-body
            (org-texmacs-test--lower
             ast (list (cons island '(label "org-texmacs-ref-1")))))))
-    (should (equal (nth 2 body) '(section "Alpha")))
-    (should (equal (nth 3 body) '(label "org-texmacs-ref-2")))
     (should
-     (equal (nth 4 body) '(concat (reference "org-texmacs-ref-2"))))))
+     (equal
+      (nth 2 body)
+      '(concat (section "Alpha") (label "org-texmacs-ref-2"))))
+    (should
+     (equal (nth 3 body) '(concat (reference "org-texmacs-ref-2"))))))
 
 (ert-deftest org-texmacs-document-uri-type-and-target-contract ()
   (let* ((path (copy-sequence "//example.org/<alpha>\t%20"))
@@ -2386,7 +2388,7 @@ These fixtures test AST preservation, not numbering or rendering semantics.")
       (org-texmacs-test--stable-reference-body
        (org-texmacs-document prepared))
       '(document
-        (section "Alpha") (label "org-texmacs-ref-1")
+        (concat (section "Alpha") (label "org-texmacs-ref-1"))
         (concat
          "See "
          (hlink "custom" "#org-texmacs-ref-1")
@@ -2496,9 +2498,11 @@ These fixtures test AST preservation, not numbering or rendering semantics.")
             (org-texmacs-test--stable-reference-body
              (org-texmacs-document-from-buffer (current-buffer))))
            (items (cadr (nth 2 body)))
-           (paragraph (nth 3 items)))
-      (should (equal (nth 1 items) '(concat (item) "spot")))
-      (should (equal (nth 2 items) '(label "org-texmacs-ref-1")))
+           (paragraph (nth 2 items)))
+      (should
+       (equal
+        (nth 1 items)
+        '(concat (item) "spot" (label "org-texmacs-ref-1"))))
       (should
        (member '(hlink "there" "#org-texmacs-ref-2") paragraph))
       (should (member '(label "org-texmacs-ref-2") paragraph))
@@ -3121,13 +3125,15 @@ These fixtures test AST preservation, not numbering or rendering semantics.")
           (toc-1
            (hlink "Plain" "#org-texmacs-toc-3")
            (pageref "org-texmacs-toc-3"))))
-        (section (concat "Visible" " " ":tag:"))
-        (label "org-texmacs-toc-1")
-        (subsection* "Child")
-        (label "org-texmacs-toc-2")
+        (concat
+         (section
+          (concat "Visible" " " ":tag:"))
+         (label "org-texmacs-toc-1"))
+        (concat
+         (subsection* "Child") (label "org-texmacs-toc-2"))
         (subsubsection* "Deep")
-        (section* "Plain")
-        (label "org-texmacs-toc-3")
+        (concat
+         (section* "Plain") (label "org-texmacs-toc-3"))
         (section* "Hidden"))))))
 
 (ert-deftest org-texmacs-document-toc-uses-filtered-context ()
@@ -3154,10 +3160,32 @@ These fixtures test AST preservation, not numbering or rendering semantics.")
           (toc-2
            (hlink (concat "1.1 " "Child") "#org-texmacs-toc-2")
            (pageref "org-texmacs-toc-2"))))
-        (section "Kept")
-        (label "org-texmacs-toc-1")
-        (subsection "Child")
-        (label "org-texmacs-toc-2"))))))
+        (concat (section "Kept") (label "org-texmacs-toc-1"))
+        (concat (subsection "Child") (label "org-texmacs-toc-2")))))))
+
+(ert-deftest org-texmacs-document-headline-labels-and-provenance ()
+  (with-temp-buffer
+    (org-mode)
+    (insert
+     "#+OPTIONS: H:1 toc:1 title:nil author:nil date:nil\n"
+     "* Math $(math \"x\")$\n"
+     ":PROPERTIES:\n:CUSTOM_ID: math\n:ALT_TITLE: Short\n:END:\n"
+     "[[#math]] [[file:/tmp/asset.pdf][Asset]]\n")
+    (let* ((document
+            (org-texmacs-document-from-buffer (current-buffer)))
+           (body (org-texmacs-test--stable-reference-body document)))
+      (should
+       (equal
+        (nth 2 body)
+        '(concat
+          (section (concat "Math " (math "x")))
+          (label "org-texmacs-toc-1")
+          (label "org-texmacs-ref-1"))))
+      (should
+       (equal (org-texmacs-document-stm-paths document) '((1 0 0 1))))
+      (should
+       (equal
+        (org-texmacs-document-file-paths document) '((2 2 1)))))))
 
 (ert-deftest org-texmacs-document-rejects-headline-depth-over-five ()
   (with-temp-buffer

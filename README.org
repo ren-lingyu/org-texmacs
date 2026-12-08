@@ -904,6 +904,10 @@ ordinary values supplied by AST filters.
 
 TeXmacs lowering generates native labels, references and footnote structures,
 reserves STM static labels, and consumes frozen Org headline/TOC numbers.
+Generated TOC and internal-reference labels follow their headline in the same
+=concat= paragraph, including headlines lowered to list items.  Headlines
+without labels retain their ordinary lowering.  This avoids extra label-only
+paragraphs without changing label allocation or native reference numbering.
 Repeated notes bind to their first native footnote.  Nested notes, unsupported
 target contexts, targets outside rendered structures, or an Org footnote order
 that cannot use sequential native counters fail explicitly.  Org itself may

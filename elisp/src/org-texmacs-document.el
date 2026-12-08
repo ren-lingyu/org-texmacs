@@ -2838,14 +2838,14 @@ and must preserve contents identity and provenance."
           node "Unexpected low-level headline"))
        (let ((ancestors (cons node ancestors)))
          (check-affiliated node)
-         (append
-          (list
-           (org-texmacs--document-pack
-            'concat
+         (cons
+          (org-texmacs--document-pack
+           'concat
+           (append
             (list
              (org-texmacs--document-pack 'item nil)
-             (headline-title node ancestors))))
-          (target-labels node)
+             (headline-title node ancestors))
+            (target-labels node)))
           (blocks (org-element-contents node) 'headline ancestors))))
       (blocks
        (nodes context ancestors)
@@ -3551,16 +3551,20 @@ and must preserve contents identity and provenance."
              (unless (and (<= relative headline-limit) tags)
                (org-texmacs--document-fail
                 node "Unsupported section headline"))
-             (cons
-              (org-texmacs--document-pack
-               (if numbered
-                   (car tags)
-                 (cdr tags))
-               (list (headline-title node ancestors)))
-              (append
-               targets
-               (blocks
-                (org-element-contents node) 'headline ancestors)))))
+             (let ((heading
+                    (org-texmacs--document-pack
+                     (if numbered
+                         (car tags)
+                       (cdr tags))
+                     (list (headline-title node ancestors)))))
+               ;; Keep anchors after the heading, in the same paragraph.
+               (cons
+                (if targets
+                    (org-texmacs--document-pack
+                     'concat (cons heading targets))
+                  heading)
+                (blocks
+                 (org-element-contents node) 'headline ancestors)))))
           (t
            (org-texmacs--document-fail
             node "Unsupported or unprepared block"))))))

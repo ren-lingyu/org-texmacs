@@ -61,6 +61,10 @@ release notes.
   context key.
 
 ** Fixed
+- Keep generated headline labels in the heading paragraph (including
+  list-item headlines) instead of separate paragraphs that can introduce
+  unwanted vertical spacing.  See
+  [[https://github.com/ren-lingyu/org-texmacs/issues/15][issue #15]].
 - Report frozen reference resolution errors and invalid direct figure/table
   bodies before starting native bibliography parsing or formatting for
   standard Document, text and PDF export.
