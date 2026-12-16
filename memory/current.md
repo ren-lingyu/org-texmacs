@@ -408,7 +408,7 @@ default was changed.
 ### Issue #18 production implementation
 
 The maintainer selected the Org matcher with a uniform Org block face and
-lexical STM string coloring. The working-tree implementation updates the
+lexical STM string coloring. The implementation updates the
 Unreleased CHANGELOG, matcher, ERT and embedded editing documentation. It
 preserves the presentation gates, context ownership, Org JIT bounds, Scheme
 source editing and native-block indentation. Source-buffer navigation uses
@@ -427,11 +427,13 @@ unmeasured.
 The maintainer formatted the revision and reported all tests passing. Their
 `nix flake check` transcript records exit 0 and `all checks passed!` for
 x86_64-linux. It reports running zero flake checks in that invocation.
-The formatted revision is staged on the same parent in the ordinary checkout.
-Its five-path `git diff --cached --binary` SHA-256 is
+The maintainer committed the formatted revision as
+`5438a2a222c969151a9ec2000666a301b3cfa3fc` with `Closes: #18` on the
+recorded parent. Its five-path binary diff matches the reviewed staged
+candidate, SHA-256
 `eccb8395ddf577961d772eb53cc3921e2925bd061640994e488b78a50c0b80f5`.
-The staged diff passes the whitespace check and the working tree has no
-unstaged changes.
+The local project checkout is clean. GitHub closure and remote publication
+were not checked after the commit.
 
 Batch JIT acceptance reused the 10-subtree synthetic fixture from
 `archive/2026-12-16T11-15-15Z--9cc030e/`. With Emacs 31.1 / Org 9.8.10

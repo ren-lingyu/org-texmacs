@@ -1080,7 +1080,7 @@ all25input hashes/full approved message verified; repair now on local main.
 Remote#11 verified closed/completed on2026-10-16; publication refs not checked. Contract/evidence:
 memory/issue-11-implementation.md. The subsequent PDF-link sequencing repair
 is accepted below; CJK native/configuration evidence remains incomplete.
-The issue #18 working-tree revision of `org-texmacs-font-lock.el` registers a
+The issue #18 fix in `org-texmacs-font-lock.el`, committed as `5438a2a`, registers a
 late buffer-local Org Font Lock matcher and uses Org's ordinary region fontifier.
 It applies `org-block` to recognized paragraph payloads and native STM bodies
 and uses the existing STM lexical syntax table to find complete strings for
