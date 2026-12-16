@@ -51,6 +51,51 @@ block-interior cases covered. Collect real-window evidence before claiming the
 reported editing latency is resolved. The prototypes did not change project
 source. Direct invocation of Org Src in the source buffer was not tested.
 
+### Issue #18 complex synthetic proof follow-up
+
+The [complex experiment archive](../archive/2026-12-16T11-15-15Z--9cc030e/MANIFEST.md)
+preserves the exact synthetic corpus, probe sources, Nix expression and
+successful report. The corpus has ten invented subtrees, each with one
+`proof`, 17 inline STM fragments and 11 equation bodies. The experiment
+used the first five or all ten subtrees and the same Git flake source
+revision and pinned Emacs 31.1 / Org 9.8.10 runtime as the earlier probe.
+It timed 40 edits per local fixture after five warmups, recorded call counts
+separately and collected four fresh-buffer full-fontification samples per
+variant. No native worker request was allowed.
+
+- Edits in prose without an inline fragment, in a mixed paragraph and inside
+  an equation all refreshed the enclosing proof in these fixtures.
+  Instrumenting the native extension hooks showed that
+  `font-lock-extend-region-multiline` expanded a line to nearly the whole
+  proof even with STM disabled. The final ten-subtree JIT bounds were
+  34150–40944, about 6.8k characters. With STM enabled, one request
+  parsed five paragraphs and colored all 28 STM spans in that proof.
+  The five-subtree input incurred the same counts for its middle proof.
+- With ten subtrees, stock enabled median/p95 local JIT was about
+  12.0/35.3–35.6 ms across the three edit positions, compared with about
+  1.0/1.05 ms with STM disabled. Request-local staging reuse kept all
+  28 Org Src calls and the same final bounds, reduced temporary Org mode
+  initializations from 28 to one, and gave medians of 8.09–8.14 ms
+  and p95 of 8.26–8.35 ms. Full fontification fell from about 110 to
+  70 ms for ten subtrees and about 56 to 35 ms for five. Doubling this
+  corpus approximately doubled full-buffer cost and had little effect on
+  a local refresh of a single proof.
+- Exact-range memoization reduced context walks from four to two or three
+  in the ten-subtree fixtures, with about 2% median improvement and similar
+  p95. Both prototypes matched the stock five-subtree presentation snapshots
+  before and after the three edit kinds. The probe checked source character
+  state during initial fontification and verified ownership and Scheme syntax
+  at every expected span. GUI redisplay, real homework input and the full
+  regression matrix were outside this run.
+
+The complex input reinforces staging-buffer reuse as the first production
+candidate. It also explains how prose with no inline STM can still trigger
+substantial STM work inside an enclosing proof. Preserve native refresh
+bounds. If the remaining cost warrants another investigation, test whether
+unchanged spans can reuse presentation after Org's unfontification, with
+recognition and ownership invalidation verified first. The present probes
+exercised no such cache and did not change production code.
+
 Current v0.8.0 minimum: Org >=9.8.10, Emacs >=31.1. The user chose this
 maintenance boundary, not because Org 9.8 was proved incompatible. Prior E7
 9.8 successes remain historical evidence; separate 9.8 regression is no longer
