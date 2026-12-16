@@ -1,0 +1,14 @@
+
+Native code fontification error in #<buffer  *STM probe staging*> at pos2
+ Error: "Intentional Scheme mode failure in lifecycle audit"
+Native code fontification error in #<buffer  *STM probe staging*> at pos2
+ Error: "Intentional Scheme mode failure in lifecycle audit"
+
+Making char-property-alias-alist buffer-local while locally let-bound!
+
+Native code fontification error in #<buffer  *STM probe staging*> at pos2
+ Error: "Intentional Scheme mode failure in lifecycle audit"
+Native code fontification error in #<buffer  *STM probe staging*> at pos2
+ Error: "Intentional Scheme mode failure in lifecycle audit"
+
+Making char-property-alias-alist buffer-local while locally let-bound!

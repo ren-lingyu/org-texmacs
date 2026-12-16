@@ -1,0 +1,81 @@
+project=9cc030e344c1b4d44ade0f6ca482751da951e946
+system=x86_64-linux
+runtime=/nix/store/b69g6pvm61q2jf1ym4wixwb7x9cbjl79-emacs-with-packages-31.1
+Emacs=31.1 Org=9.8.10
+org-src/unfontify before props=((face font-lock-string-face org-block) (font-lock-face . font-lock-warning-face) (syntax-table . t) (composition (10 . "A")) (display . "from-scheme") (audit-managed . from-scheme) (font-lock-multiline . t) (font-lock-fontified . t) (fontified . t) (org-texmacs--font-lock-owner t))
+org-src/unfontify after props=((face . font-lock-warning-face) (font-lock-face . font-lock-warning-face) (display . "from-scheme") (audit-managed . from-scheme) (font-lock-fontified . t) (fontified . t))
+outside/display="other-owner" neighbor/syntax=t
+org-src/unfontify redraw props=((face font-lock-string-face org-block) (font-lock-face . font-lock-warning-face) (syntax-table . t) (composition (10 . "A")) (display . "from-scheme") (audit-managed . from-scheme) (font-lock-multiline . t) (font-lock-fontified . t) (fontified . t) (org-texmacs--font-lock-owner t))
+PASS (org-src unfontify)
+org-src/delete-close before props=((face font-lock-string-face org-block) (font-lock-face . font-lock-warning-face) (syntax-table . t) (composition (10 . "A")) (display . "from-scheme") (audit-managed . from-scheme) (font-lock-multiline . t) (font-lock-fontified . t) (fontified . t) (org-texmacs--font-lock-owner t))
+org-src/delete-close after props=((face . font-lock-warning-face) (font-lock-face . font-lock-warning-face) (display . "from-scheme") (audit-managed . from-scheme) (font-lock-fontified . t) (fontified . t))
+outside/display="other-owner" neighbor/syntax=t
+PASS (org-src delete-close)
+org-src/disable before props=((face font-lock-string-face org-block) (font-lock-face . font-lock-warning-face) (syntax-table . t) (composition (10 . "A")) (display . "from-scheme") (audit-managed . from-scheme) (font-lock-multiline . t) (font-lock-fontified . t) (fontified . t) (org-texmacs--font-lock-owner t))
+org-src/disable after props=((face . font-lock-warning-face) (font-lock-face . font-lock-warning-face) (display . "from-scheme") (audit-managed . from-scheme) (font-lock-fontified . t) (fontified . t))
+outside/display="other-owner" neighbor/syntax=nil
+PASS (org-src disable)
+org-src/font-lock-off before props=((face font-lock-string-face org-block) (font-lock-face . font-lock-warning-face) (syntax-table . t) (composition (10 . "A")) (display . "from-scheme") (audit-managed . from-scheme) (font-lock-multiline . t) (font-lock-fontified . t) (fontified . t) (org-texmacs--font-lock-owner t))
+org-src/font-lock-off after props=((font-lock-face . font-lock-warning-face) (display . "from-scheme") (audit-managed . from-scheme) (font-lock-fontified . t) (fontified . t))
+outside/display="other-owner" neighbor/syntax=nil
+PASS (org-src font-lock-off)
+org-src/mode-change before props=((face font-lock-string-face org-block) (font-lock-face . font-lock-warning-face) (syntax-table . t) (composition (10 . "A")) (display . "from-scheme") (audit-managed . from-scheme) (font-lock-multiline . t) (font-lock-fontified . t) (fontified . t) (org-texmacs--font-lock-owner t))
+org-src/mode-change after props=((font-lock-face . font-lock-warning-face) (display . "from-scheme") (audit-managed . from-scheme) (font-lock-fontified . t) (fontified . t))
+outside/display="other-owner" neighbor/syntax=nil
+PASS (org-src mode-change)
+org-src/mode-error before props=((face font-lock-string-face org-block) (font-lock-face . font-lock-warning-face) (syntax-table . t) (composition (10 . "A")) (display . "from-scheme") (audit-managed . from-scheme) (font-lock-multiline . t) (font-lock-fontified . t) (fontified . t) (org-texmacs--font-lock-owner t))
+org-src/mode-error after props=((face org-block) (font-lock-face . font-lock-warning-face) (display . "from-scheme") (audit-managed . from-scheme) (font-lock-multiline . t) (font-lock-fontified . t) (fontified . t) (org-texmacs--font-lock-owner t))
+outside/display="other-owner" neighbor/syntax=nil
+PASS (org-src mode-error)
+org-src/tab before props=((face org-block) (syntax-table . t) (display . "        ") (font-lock-multiline . t) (font-lock-fontified . t) (fontified . t) (org-texmacs--font-lock-owner t))
+org-src/tab fallbacks=0
+org-src/tab after-disable props=((display . "        ") (font-lock-multiline . t) (font-lock-fontified . t) (fontified . t))
+PASS (org-src tab)
+org-src/unfolded raw-language=audit-scheme-hidden alias=nil spec=nil effective-hidden=nil org-fold=nil
+org-src/nested-fold raw-language=audit-scheme-hidden alias=nil spec=nil effective-hidden=t org-fold=(org-fold-outline)
+org-src/unfolded-again raw-language=audit-scheme-hidden alias=nil spec=nil effective-hidden=nil org-fold=nil
+org-src/unfolded-after-disable raw-language=audit-scheme-hidden alias=nil spec=nil effective-hidden=nil org-fold=nil
+PASS (org-src fold)
+direct/unfontify before props=((face font-lock-string-face org-block) (font-lock-face . font-lock-warning-face) (syntax-table . t) (composition (10 . "A")) (display . "from-scheme") (audit-managed . from-scheme) (font-lock-multiline . t) (font-lock-fontified . t) (fontified . t) (org-texmacs--font-lock-owner t))
+direct/unfontify after props=((face . font-lock-warning-face) (font-lock-face . font-lock-warning-face) (display . "from-scheme") (audit-managed . from-scheme) (font-lock-fontified . t) (fontified . t))
+outside/display="other-owner" neighbor/syntax=t
+direct/unfontify redraw props=((face font-lock-string-face org-block) (font-lock-face . font-lock-warning-face) (syntax-table . t) (composition (10 . "A")) (display . "from-scheme") (audit-managed . from-scheme) (font-lock-multiline . t) (font-lock-fontified . t) (fontified . t) (org-texmacs--font-lock-owner t))
+PASS (direct unfontify)
+direct/delete-close before props=((face font-lock-string-face org-block) (font-lock-face . font-lock-warning-face) (syntax-table . t) (composition (10 . "A")) (display . "from-scheme") (audit-managed . from-scheme) (font-lock-multiline . t) (font-lock-fontified . t) (fontified . t) (org-texmacs--font-lock-owner t))
+direct/delete-close after props=((face . font-lock-warning-face) (font-lock-face . font-lock-warning-face) (display . "from-scheme") (audit-managed . from-scheme) (font-lock-fontified . t) (fontified . t))
+outside/display="other-owner" neighbor/syntax=t
+PASS (direct delete-close)
+direct/disable before props=((face font-lock-string-face org-block) (font-lock-face . font-lock-warning-face) (syntax-table . t) (composition (10 . "A")) (display . "from-scheme") (audit-managed . from-scheme) (font-lock-multiline . t) (font-lock-fontified . t) (fontified . t) (org-texmacs--font-lock-owner t))
+direct/disable after props=((face . font-lock-warning-face) (font-lock-face . font-lock-warning-face) (display . "from-scheme") (audit-managed . from-scheme) (font-lock-fontified . t) (fontified . t))
+outside/display="other-owner" neighbor/syntax=nil
+PASS (direct disable)
+direct/font-lock-off before props=((face font-lock-string-face org-block) (font-lock-face . font-lock-warning-face) (syntax-table . t) (composition (10 . "A")) (display . "from-scheme") (audit-managed . from-scheme) (font-lock-multiline . t) (font-lock-fontified . t) (fontified . t) (org-texmacs--font-lock-owner t))
+direct/font-lock-off after props=((font-lock-face . font-lock-warning-face) (display . "from-scheme") (audit-managed . from-scheme) (font-lock-fontified . t) (fontified . t))
+outside/display="other-owner" neighbor/syntax=nil
+PASS (direct font-lock-off)
+direct/mode-change before props=((face font-lock-string-face org-block) (font-lock-face . font-lock-warning-face) (syntax-table . t) (composition (10 . "A")) (display . "from-scheme") (audit-managed . from-scheme) (font-lock-multiline . t) (font-lock-fontified . t) (fontified . t) (org-texmacs--font-lock-owner t))
+direct/mode-change after props=((font-lock-face . font-lock-warning-face) (display . "from-scheme") (audit-managed . from-scheme) (font-lock-fontified . t) (fontified . t))
+outside/display="other-owner" neighbor/syntax=nil
+PASS (direct mode-change)
+direct/mode-error before props=((face font-lock-string-face org-block) (font-lock-face . font-lock-warning-face) (syntax-table . t) (composition (10 . "A")) (display . "from-scheme") (audit-managed . from-scheme) (font-lock-multiline . t) (font-lock-fontified . t) (fontified . t) (org-texmacs--font-lock-owner t))
+direct/mode-error after props=((face org-block) (font-lock-face . font-lock-warning-face) (display . "from-scheme") (audit-managed . from-scheme) (font-lock-multiline . t) (font-lock-fontified . t) (fontified . t) (org-texmacs--font-lock-owner t))
+outside/display="other-owner" neighbor/syntax=nil
+PASS (direct mode-error)
+direct/tab before props=((face org-block) (syntax-table . t) (display . "        ") (font-lock-multiline . t) (font-lock-fontified . t) (fontified . t) (org-texmacs--font-lock-owner t))
+direct/tab fallbacks=1
+direct/tab after-disable props=((display . "        ") (font-lock-multiline . t) (font-lock-fontified . t) (fontified . t))
+PASS (direct tab)
+direct/unfolded raw-language=audit-scheme-hidden alias=nil spec=nil effective-hidden=nil org-fold=nil
+direct/nested-fold raw-language=audit-scheme-hidden alias=nil spec=nil effective-hidden=t org-fold=(org-fold-outline)
+direct/unfolded-again raw-language=audit-scheme-hidden alias=nil spec=nil effective-hidden=nil org-fold=nil
+direct/unfolded-after-disable raw-language=audit-scheme-hidden alias=nil spec=nil effective-hidden=nil org-fold=nil
+PASS (direct fold)
+broad-managed/unfontify props=((font-lock-fontified . t) (fontified . t))
+broad-managed outside/display=nil
+PASS broad-managed-control
+scoped-managed/unfontify props=((font-lock-fontified . t) (fontified . t))
+scoped-managed outside/display="other-owner" replaced/display="later-owner"
+PASS scoped-managed-control
+Org Src called in its final destination raw-language=audit-scheme-hidden alias=t spec=t effective-hidden=t org-fold=nil
+PASS native-invisibility-control
+audit-check-errors=0
