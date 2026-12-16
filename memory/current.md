@@ -299,6 +299,48 @@ Leave the source's JIT/Org folding machinery authoritative. A production
 candidate must exercise all six cleanup routes and preserve unrelated
 properties with its actual matcher. No production code changed.
 
+### Issue #18 Org-hosted presentation experiment
+
+The [host presentation archive](../archive/2026-12-16T12-57-26Z--9cc030e/MANIFEST.md)
+preserves the probe and successful raw report. It evaluated an Org LaTeX-like
+uniform face and a Scheme classification rendered as Org-owned face, with
+and without controlled syntax properties. The same matcher, old-ownership
+path and independently pinned Nix Emacs 31.1 / Org 9.8.10 were used for all
+variants, including the Direct Scheme control. The classified variants used
+one isolated Scheme buffer per request and projected known symbolic faces
+onto host `face`; they did not transport arbitrary managed properties,
+display or language invisibility. The optional syntax variant also wrote
+Scheme `syntax-table` within each payload. None of these variants adopted
+Scheme-side JIT bookkeeping.
+
+- Across the three edits in the ten-subtree proof fixture, all four variants
+  returned JIT bounds 34150–40944 and covered 28 spans. With 40 samples
+  after five warmups, local JIT medians were 5.804–5.875 ms for Direct
+  Scheme, 3.013–3.179 ms for uniform Org face, 6.507–6.672 ms for
+  classified face, and 7.390–7.583 ms with classification and syntax.
+  The latter two were slower than Direct Scheme after consolidating the
+  interval extraction into one property traversal. Uniform face used no
+  Scheme buffer and is a lower-cost control with less presentation.
+- On the five-subtree fixture, the classified variant matched Direct
+  Scheme's selected face snapshots before and after edits. The syntax
+  variant also matched its selected syntax snapshots. In a remapped
+  synthetic mode, recognized warning-face classification became a host
+  face while custom managed, invisible and display properties stayed out
+  of Org. Explicit unfontification, redraw, carrier deletion and legitimate
+  refontification, disablement, and fold/unfold controls passed, with an
+  unrelated Org display preserved. The syntax variant also passed 13
+  selected in-process ERTs, inline lifecycle and native expanded range
+  checks. The face-only variants intentionally omit the existing Scheme
+  syntax properties and the host variants omit foreign tab/hiding effects.
+
+Uniform face establishes a lower bound for a different presentation contract.
+Classified host presentation narrows cleanup to explicit properties and is a
+valid design option if that restriction is acceptable, with a measured speed
+tradeoff. Keep Direct Scheme plus a scoped property ownership contract as the
+current performance-oriented route. No new presentation contract was adopted.
+The probe checked selected properties in batch Emacs, not GUI redisplay,
+arbitrary mode parity, or Org 10.0-pre. Production source remains unchanged.
+
 Current v0.8.0 minimum: Org >=9.8.10, Emacs >=31.1. The user chose this
 maintenance boundary, not because Org 9.8 was proved incompatible. Prior E7
 9.8 successes remain historical evidence; separate 9.8 regression is no longer
