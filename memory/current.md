@@ -185,6 +185,50 @@ verify tab and invisibility behavior and decide whether to retain the fallback
 for those cases. The timings apply to the prototype's normal path and do not
 establish production or real-window performance. Production code is unchanged.
 
+### Issue #18 in-place Scheme fontification probe
+
+The [in-place archive](../archive/2026-12-16T12-18-38Z--9cc030e/MANIFEST.md) preserves
+the new probe, exact inputs and raw outcomes. It used the same pinned project
+and Nix Emacs 31.1 / Org 9.8.10 as the earlier comparisons, with the same
+matcher and STM recognition, invalidation and refresh bounds. Only stock
+`scheme-mode` was in scope. The probe captured mode configuration once in a
+scratch buffer that contained no payload and was discarded before measurement.
+During refresh the in-place backend narrowed the source Org buffer to each
+payload, temporarily installed Scheme Font Lock and syntax configuration and
+bound separate `syntax-ppss` and propertization state. It created no rendering
+buffer and never switched the source major mode.
+
+- The keywords-only variant differed from Direct Scheme on the special
+  syntax fixture. With syntax propertization and syntactic fontification as
+  well, the probe matched Direct Scheme's measured presentation on the
+  complex fixture and a special fixture with escaped and multiline strings,
+  docstrings, and comments. It preserved the measured neighboring Org
+  presentation and channelled both backends through the same JIT bounds in
+  the complex fixture. The inline lifecycle and native expansion checks and
+  12 selected in-process ERTs passed. One tab-and-fold fixture matched,
+  but its tab had no display property in either backend. This does not verify
+  Org Src's tab-display emulation.
+- The state-value guard passed around each payload in the special fixture,
+  but a separate locality probe detected `comment-end-skip` changing from
+  nonlocal to buffer-local under the in-place renderer. Direct Scheme showed
+  no such change. The stderr transcript also shows Emacs warnings about
+  localization during dynamic bindings, including Syntax PPSS and
+  propertization variables. The checked values returning to their prior state
+  did not establish isolation of the source buffer's local state.
+- Both backends rendered 28 spans within bounds 34150–40944 for complex proof
+  edits. Across the three edit positions, median local JIT was
+  5.792–5.852 ms for Direct Scheme and 5.461–5.524 ms in place. Corresponding
+  p95 was 5.977–6.147 ms and 5.587–5.638 ms. In the separate render-only
+  batches, median was 0.066 vs 0.047 ms for one span and 1.017 vs 1.132 ms
+  for 28 spans. Timings used 40 samples after five warmups and batch Emacs.
+
+Prefer isolated Direct Scheme for the production route. The stock-mode
+in-place probe has a small local JIT gain, no gain in the 28-span render-only
+batch, and observable coupling to Org's buffer-local state. The prototype
+does not establish isolation for remapped Scheme modes, real-window redisplay
+or the experimental Org 10.0-pre integration. Production source remains
+unchanged.
+
 Current v0.8.0 minimum: Org >=9.8.10, Emacs >=31.1. The user chose this
 maintenance boundary, not because Org 9.8 was proved incompatible. Prior E7
 9.8 successes remain historical evidence; separate 9.8 regression is no longer
