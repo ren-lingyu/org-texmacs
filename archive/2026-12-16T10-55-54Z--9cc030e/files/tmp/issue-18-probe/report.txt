@@ -1,0 +1,72 @@
+project=9cc030e344c1b4d44ade0f6ca482751da951e946
+system=x86_64-linux
+runtime=/nix/store/b69g6pvm61q2jf1ym4wixwb7x9cbjl79-emacs-with-packages-31.1
+Emacs=31.1 Org=9.8.10
+40 samples after 5 warmups; median/p95; separate call-count pass
+prose/off surrounding=32 edit-ms=0.024/0.030 jit-ms=0.048/0.059 GC=0
+  calls=((region . 1) (extend . 2) (contexts . 0) (memo-miss . 0) (element . 0) (paragraph . 0) (ast . 0) (scheme . 0) (org-mode . 0) (org-src . 0)) bounds=(jit-lock-bounds 465 . 501) context-ranges=nil
+prose/off surrounding=512 edit-ms=0.025/0.029 jit-ms=0.056/0.061 GC=0
+  calls=((region . 1) (extend . 2) (contexts . 0) (memo-miss . 0) (element . 0) (paragraph . 0) (ast . 0) (scheme . 0) (org-mode . 0) (org-src . 0)) bounds=(jit-lock-bounds 7425 . 7461) context-ranges=nil
+adjacent/off surrounding=512 edit-ms=0.026/0.032 jit-ms=0.063/0.078 GC=0
+  calls=((region . 1) (extend . 2) (contexts . 0) (memo-miss . 0) (element . 0) (paragraph . 0) (ast . 0) (scheme . 0) (org-mode . 0) (org-src . 0)) bounds=(jit-lock-bounds 9473 . 9509) context-ranges=nil
+same-paragraph/off surrounding=512 edit-ms=0.026/0.029 jit-ms=0.068/0.076 GC=0
+  calls=((region . 1) (extend . 2) (contexts . 0) (memo-miss . 0) (element . 0) (paragraph . 0) (ast . 0) (scheme . 0) (org-mode . 0) (org-src . 0)) bounds=(jit-lock-bounds 7425 . 7478) context-ranges=nil
+dense/off surrounding=512 edit-ms=0.033/0.040 jit-ms=0.084/0.104 GC=0
+  calls=((region . 1) (extend . 2) (contexts . 0) (memo-miss . 0) (element . 0) (paragraph . 0) (ast . 0) (scheme . 0) (org-mode . 0) (org-src . 0)) bounds=(jit-lock-bounds 7425 . 7665) context-ranges=nil
+prose/on surrounding=32 edit-ms=0.036/0.043 jit-ms=0.192/0.224 GC=0
+  calls=((region . 1) (extend . 3) (contexts . 4) (memo-miss . 0) (element . 4) (paragraph . 1) (ast . 0) (scheme . 0) (org-mode . 0) (org-src . 0)) bounds=(jit-lock-bounds 465 . 502) context-ranges=((469 470) (465 502) (465 502) (465 502))
+prose/on surrounding=512 edit-ms=0.037/0.044 jit-ms=0.205/0.246 GC=0
+  calls=((region . 1) (extend . 3) (contexts . 4) (memo-miss . 0) (element . 4) (paragraph . 1) (ast . 0) (scheme . 0) (org-mode . 0) (org-src . 0)) bounds=(jit-lock-bounds 7425 . 7462) context-ranges=((7429 7430) (7425 7462) (7425 7462) (7425 7462))
+adjacent/on surrounding=512 edit-ms=0.038/0.046 jit-ms=0.211/0.247 GC=0
+  calls=((region . 1) (extend . 3) (contexts . 4) (memo-miss . 0) (element . 4) (paragraph . 1) (ast . 0) (scheme . 0) (org-mode . 0) (org-src . 0)) bounds=(jit-lock-bounds 9473 . 9510) context-ranges=((9477 9478) (9473 9510) (9473 9510) (9473 9510))
+same-paragraph/on surrounding=512 edit-ms=0.053/0.058 jit-ms=0.529/0.615 GC=0
+  calls=((region . 1) (extend . 3) (contexts . 4) (memo-miss . 0) (element . 5) (paragraph . 1) (ast . 1) (scheme . 1) (org-mode . 1) (org-src . 1)) bounds=(jit-lock-bounds 7425 . 7479) context-ranges=((7425 7479) (7425 7479) (7425 7479) (7425 7479))
+dense/on surrounding=512 edit-ms=0.082/0.098 jit-ms=2.956/3.149 GC=1
+  calls=((region . 1) (extend . 3) (contexts . 4) (memo-miss . 0) (element . 16) (paragraph . 1) (ast . 1) (scheme . 12) (org-mode . 12) (org-src . 12)) bounds=(jit-lock-bounds 7425 . 7666) context-ranges=((7425 7666) (7425 7666) (7425 7666) (7425 7666))
+native-latex/off surrounding=512 edit-ms=0.031/0.039 jit-ms=0.115/0.141 GC=0
+  calls=((region . 1) (extend . 2) (contexts . 0) (memo-miss . 0) (element . 0) (paragraph . 0) (ast . 0) (scheme . 0) (org-mode . 0) (org-src . 0)) bounds=(jit-lock-bounds 7425 . 7581) context-ranges=nil
+native-latex/latex-native surrounding=512 edit-ms=0.060/0.073 jit-ms=1.280/1.354 GC=0
+  calls=((region . 1) (extend . 2) (contexts . 0) (memo-miss . 0) (element . 12) (paragraph . 0) (ast . 0) (scheme . 0) (org-mode . 0) (org-src . 12)) bounds=(jit-lock-bounds 7425 . 7581) context-ranges=nil
+same-paragraph/reuse surrounding=512 edit-ms=0.056/0.063 jit-ms=0.575/0.644 GC=0
+  calls=((region . 1) (extend . 3) (contexts . 4) (memo-miss . 0) (element . 5) (paragraph . 1) (ast . 1) (scheme . 1) (org-mode . 1) (org-src . 1)) bounds=(jit-lock-bounds 7425 . 7479) context-ranges=((7425 7479) (7425 7479) (7425 7479) (7425 7479))
+dense/reuse surrounding=512 edit-ms=0.084/0.090 jit-ms=1.441/1.507 GC=0
+  calls=((region . 1) (extend . 3) (conte
+Running 14 tests (2026-12-16 10:55:02+0000, selector `(and "^org-texmacs-font-lock-" (not "^org-texmacs-font-lock-existing-buffer-fresh-load$"))')
+   passed   1/14  org-texmacs-font-lock-default-and-ownership (0.001503 sec)
+   passed   2/14  org-texmacs-font-lock-discovery-boundaries (0.002140 sec)
+   passed   3/14  org-texmacs-font-lock-edit-old-block-context (0.009345 sec)
+   passed   4/14  org-texmacs-font-lock-explicit-carriers-and-arbitrary-roots (0.000804 sec)
+   passed   5/14  org-texmacs-font-lock-global-default-and-font-lock-toggle (0.001108 sec)
+   passed   6/14  org-texmacs-font-lock-incomplete-local-recovery (0.001747 sec)
+   passed   7/14  org-texmacs-font-lock-jit-region-extension (0.003527 sec)
+   passed   8/14  org-texmacs-font-lock-local-work-and-no-native-process (0.099975 sec)
+   passed   9/14  org-texmacs-font-lock-narrowing-mode-and-buffer-isolation (0.002507 sec)
+   passed  10/14  org-texmacs-font-lock-native-block-bodies (0.005829 sec)
+   passed  11/14  org-texmacs-font-lock-native-block-opaque-from-interior (0.000933 sec)
+   passed  12/14  org-texmacs-font-lock-opaque-and-disable (0.001845 sec)
+   passed  13/14  org-texmacs-font-lock-restricted-block-header (0.001997 sec)
+Native code fontification error in #<buffer  *STM probe staging*> at pos2
+ Error: "Intentional mode failure"
+Native code fontification error in #<buffer  *STM probe staging*> at pos2
+ Error: "Intentional mode failure"
+Native code fontification error in #<buffer  *STM probe staging*> at pos2
+ Error: "Intentional mode failure"
+Native code fontification error in #<buffer  *STM probe staging*> at pos2
+ Error: "Intentional mode failure"
+Native code fontification error in #<buffer  *STM probe staging*> at pos2
+ Error: "Intentional mode failure"
+Native code fontification error in #<buffer  *STM probe staging*> at pos2
+ Error: "Intentional mode failure"
+   passed  14/14  org-texmacs-font-lock-scheme-mode-failure (0.003714 sec)
+
+Ran 14 tests, 14 results as expected, 0 unexpected (2026-12-16 10:55:02+0000, 0.137432 sec)
+
+xts . 4) (memo-miss . 0) (element . 16) (paragraph . 1) (ast . 1) (scheme . 12) (org-mode . 1) (org-src . 12)) bounds=(jit-lock-bounds 7425 . 7666) context-ranges=((7425 7666) (7425 7666) (7425 7666) (7425 7666))
+prose/memo surrounding=512 edit-ms=0.043/0.051 jit-ms=0.242/0.299 GC=0
+  calls=((region . 1) (extend . 3) (contexts . 4) (memo-miss . 2) (element . 2) (paragraph . 1) (ast . 0) (scheme . 0) (org-mode . 0) (org-src . 0)) bounds=(jit-lock-bounds 7425 . 7462) context-ranges=((7429 7430) (7425 7462) (7425 7462) (7425 7462))
+adjacent/memo surrounding=512 edit-ms=0.045/0.054 jit-ms=0.247/0.322 GC=0
+  calls=((region . 1) (extend . 3) (contexts . 4) (memo-miss . 2) (element . 2) (paragraph . 1) (ast . 0) (scheme . 0) (org-mode . 0) (org-src . 0)) bounds=(jit-lock-bounds 9473 . 9510) context-ranges=((9477 9478) (9473 9510) (9473 9510) (9473 9510))
+dense/memo surrounding=512 edit-ms=0.090/0.103 jit-ms=2.978/3.278 GC=1
+  calls=((region . 1) (extend . 3) (contexts . 4) (memo-miss . 1) (element . 13) (paragraph . 1) (ast . 1) (scheme . 12) (org-mode . 12) (org-src . 12)) bounds=(jit-lock-bounds 7425 . 7666) context-ranges=((7425 7666) (7425 7666) (7425 7666) (7425 7666))
+dense/both surrounding=512 edit-ms=0.087/0.102 jit-ms=1.424/1.475 GC=0
+  calls=((region . 1) (extend . 3) (contexts . 4) (memo-miss . 1) (element . 13) (paragraph . 1) (ast . 1) (scheme . 12) (org-mode . 1) (org-src . 12)) bounds=(jit-lock-bounds 7425 . 7666) context-ranges=((7425 7666) (7425 7666) (7425 7666) (7425 7666))
