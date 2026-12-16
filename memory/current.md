@@ -96,6 +96,55 @@ unchanged spans can reuse presentation after Org's unfontification, with
 recognition and ownership invalidation verified first. The present probes
 exercised no such cache and did not change production code.
 
+### Issue #18 Org Font Lock matcher prototype
+
+The maintainer's target is for org-texmacs to identify STM boundaries and
+eligible Org contexts, with Emacs and Org providing Font Lock scheduling and
+presentation facilities. Keep the existing editor recognition behavior and
+formal STM grammar. For this comparison use per-refresh recognition and
+request-local staging reuse. Org native tables stay outside the current
+fontification coverage.
+
+The [matcher experiment archive](../archive/2026-12-16T11-42-23Z--9cc030e/MANIFEST.md)
+preserves the probe, Nix derivation and raw results. The successful x86_64-linux
+run used the same exact Git flake source and independently pinned Emacs
+31.1 / Org 9.8.10 runtime as the earlier experiments. The matcher prototypes
+registered a late, buffer-local Font Lock keyword rule and restored Org's
+original region fontifier. They shared the request-local Org Src staging
+backend with the wrapper control. The probe retained the existing STM region
+extender, old-ownership invalidation and scoped paragraph recognition.
+The matcher searched carrier prefixes and block openings and queried the
+containing context when the region started inside a native body. It did not
+add the STM reader to the editor path.
+
+- The inline prototype passed both carriers, nested footnote and multiline
+  input, opaque code and Org table exclusions, incomplete input, payload
+  property cleanup and deletion/reinsertion of the closing delimiter.
+  The combined prototype passed an edit inside a native body and forced
+  Org extension across inline and native STM, including a texmacs block
+  inside a table special-block wrapper. Five-subtree presentation snapshots
+  agreed with the wrapper before and after three edits, and 13 selected
+  existing in-process ERTs passed. The wrapper-specific JIT test was replaced
+  by probe checks; the fresh-load subprocess test was outside the experiment.
+- In the ten-subtree fixture both implementations reported JIT bounds
+  34150–40944 and made exactly 28 Org Src calls at each of three edit positions.
+  Both initialized one Org staging buffer. The matcher queried context at
+  candidates, with 65 observed Org element lookups versus 70 in the wrapper.
+  With 40 samples after five warmups, wrapper/matcher median JIT was
+  0.149/0.144 ms for prose, 0.465/0.475 ms for one inline STM, and
+  7.629–7.672/7.972–8.029 ms for local edits in the complex proof.
+  Batched p95 was similar for the small fixtures and slightly higher for the
+  matcher in the complex case. These are controlled batch timings.
+
+The matcher can serve as an integration point under the exercised constraints.
+Changing the entry point alone provided no practical speedup in these runs.
+The positive performance evidence for #18 still favors request-local staging
+reuse. If matcher development continues for integration reasons, evaluate
+the remaining context work independently while preserving Org's actual
+JIT bounds and the old-ownership behavior. The experiment exercised no
+persistent presentation cache, GUI redisplay, Org 10.0-pre or production
+implementation.
+
 Current v0.8.0 minimum: Org >=9.8.10, Emacs >=31.1. The user chose this
 maintenance boundary, not because Org 9.8 was proved incompatible. Prior E7
 9.8 successes remain historical evidence; separate 9.8 regression is no longer
