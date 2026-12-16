@@ -405,6 +405,38 @@ tested paths. General bracket-coloring or navigation in the Org source,
 Org 10.0-pre and full acceptance remain unverified. No production code or
 default was changed.
 
+### Issue #18 production implementation
+
+The maintainer selected the Org matcher with a uniform Org block face and
+lexical STM string coloring. The working-tree implementation updates the
+Unreleased CHANGELOG, matcher, ERT and embedded editing documentation. It
+preserves the presentation gates, context ownership, Org JIT bounds, Scheme
+source editing and native-block indentation. Source-buffer navigation uses
+Org syntax. The ordinary project index remains empty. Production parent is
+`9cc030e344c1b4d44ade0f6ca482751da951e946`; the five-path
+`git diff --binary` SHA-256 is
+`f3d5c0f56a9117e0e49fad918f6c065ad5a41d0b8c5e6aa216a168e204e82673`.
+
+Direct core ERT from the clean source copy passed 583/583 each with Emacs
+31.1 and Org 9.8.10 / 10.0-pre, including 34 editing and font-lock tests.
+x86_64-linux offline flake evaluation passed. Full offline flake execution
+with local builds disabled was blocked by the uncached `Python-3.14.6.tar.xz`
+source dependency. GUI redisplay and interactive responsiveness remain
+unmeasured.
+
+Batch JIT acceptance reused the 10-subtree synthetic fixture from
+`archive/2026-12-16T11-15-15Z--9cc030e/`. With Emacs 31.1 / Org 9.8.10
+and Org native LaTeX highlighting disabled, replace one character in the
+`ticks=24` inline string and the first equation's `lamp` string in the
+sixth subtree. Measure `jit-lock-fontify-now` for the one-character request
+after five warmups, 40 samples per case, with string-face assertions after
+each edit. Inline/equation baseline p50 was 11.69/11.66 ms and p95 was
+34.57/34.02 ms. Production p50 was 4.19/4.02 ms and p95 was 4.29/4.27 ms.
+This comparison is scoped to the fixture and the batch JIT path. The fixture
+and original isolated experiment are already archived. Local acceptance
+logs and the small timing harness are reproducible from the recorded procedure
+and remain under ignored `tmp/issue-18-acceptance/`.
+
 Current v0.8.0 minimum: Org >=9.8.10, Emacs >=31.1. The user chose this
 maintenance boundary, not because Org 9.8 was proved incompatible. Prior E7
 9.8 successes remain historical evidence; separate 9.8 regression is no longer
