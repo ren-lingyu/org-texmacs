@@ -341,6 +341,70 @@ current performance-oriented route. No new presentation contract was adopted.
 The probe checked selected properties in batch Emacs, not GUI redisplay,
 arbitrary mode parity, or Org 10.0-pre. Production source remains unchanged.
 
+### Issue #18 uniform face as a candidate editing contract
+
+The maintainer considers a uniform Org face sufficient to locate STM in the
+host buffer if `C-c '` continues to open the normal Scheme source editor.
+This would deliberately reduce embedded presentation while keeping structured
+editing available in the dedicated buffer. Symbol substitution or richer
+viewing can be assessed independently. The 3.013–3.179 ms uniform-face result
+above is relevant if this smaller presentation contract is adopted.
+
+Static review at the tested project revision shows that `org-edit-special`
+finds inline STM through scoped Org element recognition and native blocks
+through the block context. Both open an Org Src buffer for the literal
+payload, and initialize the Scheme major mode resolved by Org Src. These
+entry points do not depend on the host fontifier's face or ownership
+properties. The existing native-block editing regression disables STM
+fontification before opening the editor and exiting without changes.
+The following isolated experiment exercised the uniform-face-specific
+editing check. A production change would update the documented host Scheme
+presentation while preserving accepted STM syntax and the source editor.
+
+### Issue #18 uniform face with lexical string highlighting
+
+The [lexical experiment archive](../archive/2026-12-16T13-22-08Z--9cc030e/MANIFEST.md)
+preserves the exact Nix probe and successful report. It compares uniform
+Org face, the same face plus lexical string coloring, and Direct Scheme.
+All three used the same matcher and prior pinned project source and Nix
+Emacs 31.1 / Org 9.8.10. The string pass narrows to an already recognized
+payload, temporarily uses the existing STM lexical syntax table with
+text-property lookup disabled, and finds string bounds with `scan-sexps`.
+It adds a standard string face and preserves the host syntax table and
+existing syntax properties. Neither lightweight variant starts Scheme for
+presentation, validates an STM tree, or copies Scheme managed properties.
+
+- The probe verified empty, escaped, multiline and parentheses-containing
+  strings, plus odd and even backslash runs. An unterminated string in a
+  native body kept the earlier complete string colored. Inline delimiter
+  deletion and restoration, native range extension, folding, table
+  exclusion and disablement checks passed. In the standard five-subtree
+  fixture, the string-face intervals matched Direct Scheme before and after
+  the three edits.
+- In both lightweight variants, two inline carriers and three native block
+  kinds passed opening with `C-c '`, configured Scheme-mode remapping,
+  exact no-change exit, Org Src save back to the source buffer, and abort.
+  The save test stubs persistence to disk. The host carried no Scheme syntax
+  property at the editor entry point. The native body comparison includes
+  its trailing newline, and the inline comparison preserves both carriers.
+- The ten-subtree fixture gave the same local JIT bounds 34150–40944 and
+  28 spans for all variants at each edit position. Two orders, each with
+  five warmups and 40 samples per cell, gave medians of 3.003–3.659 ms
+  for uniform, 4.099–4.444 ms for strings, and 5.797–6.245 ms for Direct
+  Scheme. Paired by edit and order, the string pass added 0.780–1.133 ms
+  above uniform and reduced median local JIT by about 26–32% versus Direct
+  Scheme. These are batch measurements without actual window redisplay.
+
+Both lightweight candidates are viable under the tested editor contract.
+Uniform face remains the lowest-work candidate if host presentation is a
+locator only. The small lexical pass is an experimentally supported option
+if distinguishing strings in the source buffer warrants the measured cost.
+Their source-buffer presentation differs from the existing documented Scheme
+behavior. Native mode features in the edit buffer were preserved in the
+tested paths. General bracket-coloring or navigation in the Org source,
+Org 10.0-pre and full acceptance remain unverified. No production code or
+default was changed.
+
 Current v0.8.0 minimum: Org >=9.8.10, Emacs >=31.1. The user chose this
 maintenance boundary, not because Org 9.8 was proved incompatible. Prior E7
 9.8 successes remain historical evidence; separate 9.8 regression is no longer
