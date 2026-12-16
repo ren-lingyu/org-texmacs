@@ -1,0 +1,29 @@
+project=9cc030e344c1b4d44ade0f6ca482751da951e946
+system=x86_64-linux
+runtime=/nix/store/b69g6pvm61q2jf1ym4wixwb7x9cbjl79-emacs-with-packages-31.1
+Emacs=31.1 Org=9.8.10
+40 samples after 5 warmups; median/p95; separate call-count pass
+PASS complex-property-parity
+render-only/org-src spans=1 ms=0.233/0.278
+render-only/org-src spans=28 ms=2.566/2.623
+prose/org-src trees=10 edit-ms=0.121/0.135 jit-ms=7.978/8.074 GC=1
+  calls=((region . 0) (extend . 1) (contexts . 18) (memo-miss . 0) (element . 65) (paragraph . 5) (ast . 5) (scheme . 28) (org-mode . 1) (org-src . 28)) bounds=nil context-ranges=((34150 40944) (34150 34151) (34180 34181) (34725 34726) (34994 34995) (35260 35261) (35769 35770) (36369 36370) (36577 36578) (37041 37042) (37145 37146) (37620 37621) (38153 38154) (38631 38632) (39110 39111) (39667 39668) (40326 40327) (40740 40741))
+mixed/org-src trees=10 edit-ms=0.130/0.141 jit-ms=7.972/8.399 GC=1
+  calls=((region . 0) (extend . 1) (contexts . 18) (memo-miss . 0) (element . 65) (paragraph . 5) (ast . 5) (scheme . 28) (org-mode . 1) (org-src . 28)) bounds=nil context-ranges=((34150 40944) (34150 34151) (34180 34181) (34725 34726) (34994 34995) (35260 35261) (35769 35770) (36369 36370) (36577 36578) (37041 37042) (37145 37146) (37620 37621) (38153 38154) (38631 38632) (39110 39111) (39667 39668) (40326 40327) (40740 40741))
+equation/org-src trees=10 edit-ms=0.127/0.141 jit-ms=7.922/8.232 GC=1
+  calls=((region . 0) (extend . 1) (contexts . 18) (memo-miss . 0) (element . 65) (paragraph . 5) (ast . 5) (scheme . 28) (org-mode . 1) (org-src . 28)) bounds=nil context-ranges=((34150 40944) (34150 34151) (34180 34181) (34725 34726) (34994 34995) (35260 35261) (35769 35770) (36369 36370) (36577 36578) (37041 37042) (37145 37146) (37620 37621) (38153 38154) (38631 38632) (39110 39111) (39667 39668) (40326 40327) (40740 40741))
+render-only/direct spans=1 ms=0.051/0.071
+render-only/direct spans=28 ms=0.999/1.037
+prose/direct trees=10 edit-ms=0.122/0.130 jit-ms=5.905/6.012 GC=1
+  calls=((region . 0) (extend . 1) (contexts . 18) (memo-miss . 0) (element . 37) (paragraph . 5) (ast . 5) (scheme . 28) (org-mode . 0) (org-src . 0)) bounds=nil context-ranges=((34150 40944) (34150 34151) (34180 34181) (34725 34726) (34994 34995) (35260 35261) (35769 35770) (36369 36370) (36577 36578) (37041 37042) (37145 37146) (37620 37621) (38153 38154) (38631 38632) (39110 39111) (39667 39668) (40326 40327) (40740 40741))
+mixed/direct trees=10 edit-ms=0.127/0.138 jit-ms=5.920/6.046 GC=1
+  calls=((region . 0) (extend . 1) (contexts . 18) (memo-miss . 0) (element . 37) (paragraph . 5) (ast . 5) (scheme . 28) (org-mode . 0) (org-src . 0)) bounds=nil context-ranges=((34150 40944) (34150 34151) (34180 34181) (34725 34726) (34994 34995) (35260 35261) (35769 35770) (36369 36370) (36577 36578) (37041 37042) (37145 37146) (37620 37621) (38153 38154) (38631 38632) (39110 39111) (39667 39668) (40326 40327) (40740 40741))
+equation/direct trees=10 edit-ms=0.125/0.139 jit-ms=5.852/5.980 GC=1
+  calls=((region . 0) (extend . 1) (contexts . 18) (memo-miss . 0) (element . 37) (paragraph . 5) (ast . 5) (scheme . 28) (org-mode . 0) (org-src . 0)) bounds=nil context-ranges=((34150 40944) (34150 34151) (34180 34181) (34725 34726) (34994 34995) (35260 35261) (35769 35770) (36369 36370) (36577 36578) (37041 37042) (37145 37146) (37620 37621) (38153 38154) (38631 38632) (39110 39111) (39667 39668) (40326 40327) (40740 40741))
+Refresh fields: edit kind, JIT bounds, rendered spans, direct Scheme initializations, fallbacks
+refresh/org-src=((prose ((jit-lock-bounds 34150 . 40944)) 28 0 0) (mixed ((jit-lock-bounds 34150 . 40944)) 28 0 0) (equation ((jit-lock-bounds 34150 . 40944)) 28 0 0))
+refresh/direct=((prose ((jit-lock-bounds 34150 . 40944)) 28 1 0) (mixed ((jit-lock-bounds 34150 . 40944)) 28 1 0) (equation ((jit-lock-bounds 34150 . 40944)) 28 1 0))
+PASS complex-refresh-same-bounds-and-no-direct-fallback
+PASS inline-lifecycle
+PASS native-and-expansion
+retained-in-process-ert unexpected=0

@@ -1,0 +1,31 @@
+
+Running 14 tests (2026-12-16 11:59:15+0000, selector `(and "^org-texmacs-\\(font-lock-\\|edit-mode-org-src-dispatch$\\)" (not "^org-texmacs-font-lock-\\(existing-buffer-fresh-load\\|jit-region-extension\\)$"))')
+   passed   1/14  org-texmacs-edit-mode-org-src-dispatch (0.006447 sec)
+   passed   2/14  org-texmacs-font-lock-default-and-ownership (0.000724 sec)
+   passed   3/14  org-texmacs-font-lock-discovery-boundaries (0.001621 sec)
+   passed   4/14  org-texmacs-font-lock-edit-old-block-context (0.006237 sec)
+   passed   5/14  org-texmacs-font-lock-explicit-carriers-and-arbitrary-roots (0.000595 sec)
+   passed   6/14  org-texmacs-font-lock-global-default-and-font-lock-toggle (0.000814 sec)
+   passed   7/14  org-texmacs-font-lock-incomplete-local-recovery (0.001352 sec)
+   passed   8/14  org-texmacs-font-lock-local-work-and-no-native-process (0.049642 sec)
+   passed   9/14  org-texmacs-font-lock-narrowing-mode-and-buffer-isolation (0.001949 sec)
+   passed  10/14  org-texmacs-font-lock-native-block-bodies (0.004530 sec)
+   passed  11/14  org-texmacs-font-lock-native-block-opaque-from-interior (0.000715 sec)
+   passed  12/14  org-texmacs-font-lock-opaque-and-disable (0.001354 sec)
+   passed  13/14  org-texmacs-font-lock-restricted-block-header (0.001585 sec)
+Native code fontification error in #<buffer  *STM probe staging*> at pos2
+ Error: "Intentional mode failure"
+Native code fontification error in #<buffer  *STM probe staging*> at pos2
+ Error: "Intentional mode failure"
+Native code fontification error in #<buffer  *STM probe staging*> at pos2
+ Error: "Intentional mode failure"
+Native code fontification error in #<buffer  *STM probe staging*> at pos2
+ Error: "Intentional mode failure"
+Native code fontification error in #<buffer  *STM probe staging*> at pos2
+ Error: "Intentional mode failure"
+Native code fontification error in #<buffer  *STM probe staging*> at pos2
+ Error: "Intentional mode failure"
+   passed  14/14  org-texmacs-font-lock-scheme-mode-failure (0.003166 sec)
+
+Ran 14 tests, 14 results as expected, 0 unexpected (2026-12-16 11:59:15+0000, 0.081157 sec)
+
