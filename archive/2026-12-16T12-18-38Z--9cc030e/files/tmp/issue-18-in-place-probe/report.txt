@@ -1,0 +1,35 @@
+project=9cc030e344c1b4d44ade0f6ca482751da951e946
+system=x86_64-linux
+runtime=/nix/store/b69g6pvm61q2jf1ym4wixwb7x9cbjl79-emacs-with-packages-31.1
+Emacs=31.1 Org=9.8.10
+Standard scheme-mode; 40 samples after 5 warmups; median/p95
+keywords-only special snapshot parity=nil
+PASS special-snapshot-and-org-state
+PASS complex-property-parity
+org-variable-locality/direct=nil
+org-variable-locality/in-place=((comment-end-skip nil t))
+tab-and-fold property-parity=t tab-display-direct=(nil nil) tab-display-in-place=(nil nil)
+PASS tab-and-fold-diagnostic
+render-only/direct spans=1 ms=0.066/0.099
+render-only/direct spans=28 ms=1.017/1.060
+render-only/in-place spans=1 ms=0.047/0.059
+render-only/in-place spans=28 ms=1.132/1.159
+prose/direct trees=10 edit-ms=0.118/0.127 jit-ms=5.842/6.147 GC=1
+  calls=((region . 0) (extend . 1) (contexts . 18) (memo-miss . 0) (element . 37) (paragraph . 5) (ast . 5) (scheme . 28) (org-mode . 0) (org-src . 0)) bounds=nil context-ranges=((34150 40944) (34150 34151) (34180 34181) (34725 34726) (34994 34995) (35260 35261) (35769 35770) (36369 36370) (36577 36578) (37041 37042) (37145 37146) (37620 37621) (38153 38154) (38631 38632) (39110 39111) (39667 39668) (40326 40327) (40740 40741))
+mixed/direct trees=10 edit-ms=0.125/0.134 jit-ms=5.852/6.147 GC=1
+  calls=((region . 0) (extend . 1) (contexts . 18) (memo-miss . 0) (element . 37) (paragraph . 5) (ast . 5) (scheme . 28) (org-mode . 0) (org-src . 0)) bounds=nil context-ranges=((34150 40944) (34150 34151) (34180 34181) (34725 34726) (34994 34995) (35260 35261) (35769 35770) (36369 36370) (36577 36578) (37041 37042) (37145 37146) (37620 37621) (38153 38154) (38631 38632) (39110 39111) (39667 39668) (40326 40327) (40740 40741))
+equation/direct trees=10 edit-ms=0.124/0.136 jit-ms=5.792/5.977 GC=1
+  calls=((region . 0) (extend . 1) (contexts . 18) (memo-miss . 0) (element . 37) (paragraph . 5) (ast . 5) (scheme . 28) (org-mode . 0) (org-src . 0)) bounds=nil context-ranges=((34150 40944) (34150 34151) (34180 34181) (34725 34726) (34994 34995) (35260 35261) (35769 35770) (36369 36370) (36577 36578) (37041 37042) (37145 37146) (37620 37621) (38153 38154) (38631 38632) (39110 39111) (39667 39668) (40326 40327) (40740 40741))
+prose/in-place trees=10 edit-ms=0.121/0.132 jit-ms=5.524/5.638 GC=1
+  calls=((region . 0) (extend . 1) (contexts . 18) (memo-miss . 0) (element . 37) (paragraph . 5) (ast . 5) (scheme . 28) (org-mode . 0) (org-src . 0)) bounds=nil context-ranges=((34150 40944) (34150 34151) (34180 34181) (34725 34726) (34994 34995) (35260 35261) (35769 35770) (36369 36370) (36577 36578) (37041 37042) (37145 37146) (37620 37621) (38153 38154) (38631 38632) (39110 39111) (39667 39668) (40326 40327) (40740 40741))
+mixed/in-place trees=10 edit-ms=0.127/0.140 jit-ms=5.524/5.588 GC=1
+  calls=((region . 0) (extend . 1) (contexts . 18) (memo-miss . 0) (element . 37) (paragraph . 5) (ast . 5) (scheme . 28) (org-mode . 0) (org-src . 0)) bounds=nil context-ranges=((34150 40944) (34150 34151) (34180 34181) (34725 34726) (34994 34995) (35260 35261) (35769 35770) (36369 36370) (36577 36578) (37041 37042) (37145 37146) (37620 37621) (38153 38154) (38631 38632) (39110 39111) (39667 39668) (40326 40327) (40740 40741))
+equation/in-place trees=10 edit-ms=0.124/0.144 jit-ms=5.461/5.587 GC=1
+  calls=((region . 0) (extend . 1) (contexts . 18) (memo-miss . 0) (element . 37) (paragraph . 5) (ast . 5) (scheme . 28) (org-mode . 0) (org-src . 0)) bounds=nil context-ranges=((34150 40944) (34150 34151) (34180 34181) (34725 34726) (34994 34995) (35260 35261) (35769 35770) (36369 36370) (36577 36578) (37041 37042) (37145 37146) (37620 37621) (38153 38154) (38631 38632) (39110 39111) (39667 39668) (40326 40327) (40740 40741))
+refresh/direct=((prose ((jit-lock-bounds 34150 . 40944)) 28 1 0) (mixed ((jit-lock-bounds 34150 . 40944)) 28 1 0) (equation ((jit-lock-bounds 34150 . 40944)) 28 1 0))
+refresh/in-place=((prose ((jit-lock-bounds 34150 . 40944)) 28 0 0) (mixed ((jit-lock-bounds 34150 . 40944)) 28 0 0) (equation ((jit-lock-bounds 34150 . 40944)) 28 0 0))
+PASS complex-refresh-parity
+PASS inline-lifecycle
+PASS native-and-expansion
+retained-in-process-ert unexpected=0
+experimental-failures=0

@@ -1,0 +1,91 @@
+
+Making comment-end-skip buffer-local while locally let-bound!
+
+Making syntax-ppss--updated-cache buffer-local while locally let-bound!
+Making comment-end-skip buffer-local while locally let-bound!
+
+Making comment-end-skip buffer-local while locally let-bound!
+
+Making syntax-ppss--updated-cache buffer-local while locally let-bound!
+Making comment-end-skip buffer-local while locally let-bound!
+
+Making syntax-propertize--done buffer-local while locally let-bound!
+Making syntax-ppss--updated-cache buffer-local while locally let-bound!
+Making comment-end-skip buffer-local while locally let-bound!
+
+Making syntax-propertize--done buffer-local while locally let-bound!
+Making syntax-ppss--updated-cache buffer-local while locally let-bound!
+Making comment-end-skip buffer-local while locally let-bound!
+
+Making syntax-ppss--updated-cache buffer-local while locally let-bound!
+Making comment-end-skip buffer-local while locally let-bound!
+
+Making syntax-ppss--updated-cache buffer-local while locally let-bound!
+Making comment-end-skip buffer-local while locally let-bound!
+
+Making syntax-ppss--updated-cache buffer-local while locally let-bound!
+Making comment-end-skip buffer-local while locally let-bound!
+
+Making syntax-ppss--updated-cache buffer-local while locally let-bound!
+Making comment-end-skip buffer-local while locally let-bound!
+
+Running 12 tests (2026-12-16 12:17:58+0000, selector `(and "^org-texmacs-font-lock-" (not "^org-texmacs-font-lock-\\(existing-buffer-fresh-load\\|jit-region-extension\\|scheme-mode-failure\\)$"))')
+Making syntax-ppss--updated-cache buffer-local while locally let-bound!
+Making comment-end-skip buffer-local while locally let-bound!
+   passed   1/12  org-texmacs-font-lock-default-and-ownership (0.000882 sec)
+Making syntax-ppss--updated-cache buffer-local while locally let-bound!
+Making comment-end-skip buffer-local while locally let-bound!
+   passed   2/12  org-texmacs-font-lock-discovery-boundaries (0.001724 sec)
+Making syntax-ppss--updated-cache buffer-local while locally let-bound!
+Making comment-end-skip buffer-local while locally let-bound!
+Making syntax-ppss--updated-cache buffer-local while locally let-bound!
+Making comment-end-skip buffer-local while locally let-bound!
+Making syntax-ppss--updated-cache buffer-local while locally let-bound!
+Making comment-end-skip buffer-local while locally let-bound!
+   passed   3/12  org-texmacs-font-lock-edit-old-block-context (0.027289 sec)
+Making syntax-ppss--updated-cache buffer-local while locally let-bound!
+Making comment-end-skip buffer-local while locally let-bound!
+   passed   4/12  org-texmacs-font-lock-explicit-carriers-and-arbitrary-roots (0.000745 sec)
+Making syntax-ppss--updated-cache buffer-local while locally let-bound!
+Making comment-end-skip buffer-local while locally let-bound!
+   passed   5/12  org-texmacs-font-lock-global-default-and-font-lock-toggle (0.000865 sec)
+Making syntax-ppss--updated-cache buffer-local while locally let-bound!
+Making comment-end-skip buffer-local while locally let-bound!
+   passed   6/12  org-texmacs-font-lock-incomplete-local-recovery (0.001400 sec)
+Making syntax-ppss--updated-cache buffer-local while locally let-bound!
+Making comment-end-skip buffer-local while locally let-bound!
+   passed   7/12  org-texmacs-font-lock-local-work-and-no-native-process (0.055710 sec)
+Making syntax-ppss--updated-cache buffer-local while locally let-bound!
+Making comment-end-skip buffer-local while locally let-bound!
+Making syntax-ppss--updated-cache buffer-local while locally let-bound!
+Making comment-end-skip buffer-local while locally let-bound!
+   passed   8/12  org-texmacs-font-lock-narrowing-mode-and-buffer-isolation (0.001880 sec)
+Making syntax-ppss--updated-cache buffer-local while locally let-bound!
+Making comment-end-skip buffer-local while locally let-bound!
+Making syntax-ppss--updated-cache buffer-local while locally let-bound!
+Making comment-end-skip buffer-local while locally let-bound!
+Making syntax-ppss--updated-cache buffer-local while locally let-bound!
+Making comment-end-skip buffer-local while locally let-bound!
+Making syntax-ppss--updated-cache buffer-local while locally let-bound!
+Making comment-end-skip buffer-local while locally let-bound!
+Making syntax-ppss--updated-cache buffer-local while locally let-bound!
+Making comment-end-skip buffer-local while locally let-bound!
+Making syntax-ppss--updated-cache buffer-local while locally let-bound!
+Making comment-end-skip buffer-local while locally let-bound!
+   passed   9/12  org-texmacs-font-lock-native-block-bodies (0.004581 sec)
+Making syntax-ppss--updated-cache buffer-local while locally let-bound!
+Making comment-end-skip buffer-local while locally let-bound!
+   passed  10/12  org-texmacs-font-lock-native-block-opaque-from-interior (0.000733 sec)
+Making syntax-ppss--updated-cache buffer-local while locally let-bound!
+Making comment-end-skip buffer-local while locally let-bound!
+   passed  11/12  org-texmacs-font-lock-opaque-and-disable (0.001342 sec)
+Making syntax-ppss--updated-cache buffer-local while locally let-bound!
+Making comment-end-skip buffer-local while locally let-bound!
+Making syntax-ppss--updated-cache buffer-local while locally let-bound!
+Making comment-end-skip buffer-local while locally let-bound!
+Making syntax-ppss--updated-cache buffer-local while locally let-bound!
+Making comment-end-skip buffer-local while locally let-bound!
+   passed  12/12  org-texmacs-font-lock-restricted-block-header (0.001595 sec)
+
+Ran 12 tests, 12 results as expected, 0 unexpected (2026-12-16 12:17:58+0000, 0.099078 sec)
+
