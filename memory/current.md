@@ -412,8 +412,8 @@ lexical STM string coloring. The working-tree implementation updates the
 Unreleased CHANGELOG, matcher, ERT and embedded editing documentation. It
 preserves the presentation gates, context ownership, Org JIT bounds, Scheme
 source editing and native-block indentation. Source-buffer navigation uses
-Org syntax. The ordinary project index remains empty. Production parent is
-`9cc030e344c1b4d44ade0f6ca482751da951e946`; the five-path
+Org syntax. Production parent is
+`9cc030e344c1b4d44ade0f6ca482751da951e946`; the pre-formatting five-path
 `git diff --binary` SHA-256 is
 `f3d5c0f56a9117e0e49fad918f6c065ad5a41d0b8c5e6aa216a168e204e82673`.
 
@@ -423,6 +423,15 @@ x86_64-linux offline flake evaluation passed. Full offline flake execution
 with local builds disabled was blocked by the uncached `Python-3.14.6.tar.xz`
 source dependency. GUI redisplay and interactive responsiveness remain
 unmeasured.
+
+The maintainer formatted the revision and reported all tests passing. Their
+`nix flake check` transcript records exit 0 and `all checks passed!` for
+x86_64-linux. It reports running zero flake checks in that invocation.
+The formatted revision is staged on the same parent in the ordinary checkout.
+Its five-path `git diff --cached --binary` SHA-256 is
+`eccb8395ddf577961d772eb53cc3921e2925bd061640994e488b78a50c0b80f5`.
+The staged diff passes the whitespace check and the working tree has no
+unstaged changes.
 
 Batch JIT acceptance reused the 10-subtree synthetic fixture from
 `archive/2026-12-16T11-15-15Z--9cc030e/`. With Emacs 31.1 / Org 9.8.10
