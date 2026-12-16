@@ -1,0 +1,30 @@
+
+Running 13 tests (2026-12-16 11:40:13+0000, selector `(and "^org-texmacs-font-lock-" (not "^org-texmacs-font-lock-\\(existing-buffer-fresh-load\\|jit-region-extension\\)$"))')
+   passed   1/13  org-texmacs-font-lock-default-and-ownership (0.001362 sec)
+   passed   2/13  org-texmacs-font-lock-discovery-boundaries (0.002235 sec)
+   passed   3/13  org-texmacs-font-lock-edit-old-block-context (0.008544 sec)
+   passed   4/13  org-texmacs-font-lock-explicit-carriers-and-arbitrary-roots (0.000809 sec)
+   passed   5/13  org-texmacs-font-lock-global-default-and-font-lock-toggle (0.001141 sec)
+   passed   6/13  org-texmacs-font-lock-incomplete-local-recovery (0.001791 sec)
+   passed   7/13  org-texmacs-font-lock-local-work-and-no-native-process (0.103237 sec)
+   passed   8/13  org-texmacs-font-lock-narrowing-mode-and-buffer-isolation (0.002535 sec)
+   passed   9/13  org-texmacs-font-lock-native-block-bodies (0.006180 sec)
+   passed  10/13  org-texmacs-font-lock-native-block-opaque-from-interior (0.000942 sec)
+   passed  11/13  org-texmacs-font-lock-opaque-and-disable (0.001910 sec)
+   passed  12/13  org-texmacs-font-lock-restricted-block-header (0.002140 sec)
+Native code fontification error in #<buffer  *STM probe staging*> at pos2
+ Error: "Intentional mode failure"
+Native code fontification error in #<buffer  *STM probe staging*> at pos2
+ Error: "Intentional mode failure"
+Native code fontification error in #<buffer  *STM probe staging*> at pos2
+ Error: "Intentional mode failure"
+Native code fontification error in #<buffer  *STM probe staging*> at pos2
+ Error: "Intentional mode failure"
+Native code fontification error in #<buffer  *STM probe staging*> at pos2
+ Error: "Intentional mode failure"
+Native code fontification error in #<buffer  *STM probe staging*> at pos2
+ Error: "Intentional mode failure"
+   passed  13/13  org-texmacs-font-lock-scheme-mode-failure (0.004089 sec)
+
+Ran 13 tests, 13 results as expected, 0 unexpected (2026-12-16 11:40:13+0000, 0.137332 sec)
+

@@ -1,0 +1,32 @@
+project=9cc030e344c1b4d44ade0f6ca482751da951e946
+system=x86_64-linux
+runtime=/nix/store/b69g6pvm61q2jf1ym4wixwb7x9cbjl79-emacs-with-packages-31.1
+Emacs=31.1 Org=9.8.10
+40 timed edits after 5 warmups; median/p95; separate call-count pass
+PASS inline-lifecycle
+PASS native-and-expansion
+PASS complex-property-parity
+plain/wrapper trees=1 edit-ms=0.032/0.039 jit-ms=0.149/0.184 GC=0
+  calls=((region . 1) (extend . 3) (contexts . 4) (memo-miss . 0) (element . 4) (paragraph . 1) (ast . 0) (scheme . 0) (org-mode . 0) (org-src . 0)) bounds=(jit-lock-bounds 3457 . 3480) context-ranges=((3457 3458) (3457 3480) (3457 3480) (3457 3480))
+sparse/wrapper trees=1 edit-ms=0.046/0.055 jit-ms=0.465/0.515 GC=0
+  calls=((region . 1) (extend . 3) (contexts . 4) (memo-miss . 0) (element . 5) (paragraph . 1) (ast . 1) (scheme . 1) (org-mode . 1) (org-src . 1)) bounds=(jit-lock-bounds 3457 . 3507) context-ranges=((3457 3507) (3457 3507) (3457 3507) (3457 3507))
+prose/wrapper trees=10 edit-ms=0.125/0.135 jit-ms=7.667/7.929 GC=1
+  calls=((region . 1) (extend . 3) (contexts . 4) (memo-miss . 0) (element . 70) (paragraph . 7) (ast . 5) (scheme . 28) (org-mode . 1) (org-src . 28)) bounds=(jit-lock-bounds 34150 . 40944) context-ranges=((35749 35750) (35749 35769) (34150 40944) (34150 40944))
+mixed/wrapper trees=10 edit-ms=0.133/0.148 jit-ms=7.672/7.917 GC=1
+  calls=((region . 1) (extend . 3) (contexts . 4) (memo-miss . 0) (element . 70) (paragraph . 7) (ast . 5) (scheme . 28) (org-mode . 1) (org-src . 28)) bounds=(jit-lock-bounds 34150 . 40944) context-ranges=((34164 34725) (34164 34725) (34150 40944) (34150 40944))
+equation/wrapper trees=10 edit-ms=0.131/0.149 jit-ms=7.629/7.849 GC=1
+  calls=((region . 1) (extend . 3) (contexts . 4) (memo-miss . 0) (element . 70) (paragraph . 7) (ast . 5) (scheme . 28) (org-mode . 1) (org-src . 28)) bounds=(jit-lock-bounds 34150 . 40944) context-ranges=((34725 34994) (34725 34994) (34150 40944) (34150 40944))
+plain/inline-matcher trees=1 edit-ms=0.034/0.040 jit-ms=0.144/0.168 GC=0
+  calls=((region . 0) (extend . 2) (contexts . 3) (memo-miss . 0) (element . 3) (paragraph . 0) (ast . 0) (scheme . 0) (org-mode . 0) (org-src . 0)) bounds=nil context-ranges=((3457 3479) (3457 3480) (3457 3458))
+sparse/inline-matcher trees=1 edit-ms=0.049/0.055 jit-ms=0.475/0.530 GC=0
+  calls=((region . 0) (extend . 2) (contexts . 4) (memo-miss . 0) (element . 5) (paragraph . 1) (ast . 1) (scheme . 1) (org-mode . 1) (org-src . 1)) bounds=nil context-ranges=((3457 3507) (3457 3507) (3457 3458) (3481 3482))
+prose/full-matcher trees=10 edit-ms=0.125/0.139 jit-ms=8.029/8.219 GC=1
+  calls=((region . 0) (extend . 1) (contexts . 18) (memo-miss . 0) (element . 65) (paragraph . 5) (ast . 5) (scheme . 28) (org-mode . 1) (org-src . 28)) bounds=nil context-ranges=((34150 40944) (34150 34151) (34180 34181) (34725 34726) (34994 34995) (35260 35261) (35769 35770) (36369 36370) (36577 36578) (37041 37042) (37145 37146) (37620 37621) (38153 38154) (38631 38632) (39110 39111) (39667 39668) (40326 40327) (40740 40741))
+mixed/full-matcher trees=10 edit-ms=0.131/0.145 jit-ms=8.026/8.191 GC=1
+  calls=((region . 0) (extend . 1) (contexts . 18) (memo-miss . 0) (element . 65) (paragraph . 5) (ast . 5) (scheme . 28) (org-mode . 1) (org-src . 28)) bounds=nil context-ranges=((34150 40944) (34150 34151) (34180 34181) (34725 34726) (34994 34995) (35260 35261) (35769 35770) (36369 36370) (36577 36578) (37041 37042) (37145 37146) (37620 37621) (38153 38154) (38631 38632) (39110 39111) (39667 39668) (40326 40327) (40740 40741))
+equation/full-matcher trees=10 edit-ms=0.129/0.139 jit-ms=7.972/8.149 GC=1
+  calls=((region . 0) (extend . 1) (contexts . 18) (memo-miss . 0) (element . 65) (paragraph . 5) (ast . 5) (scheme . 28) (org-mode . 1) (org-src . 28)) bounds=nil context-ranges=((34150 40944) (34150 34151) (34180 34181) (34725 34726) (34994 34995) (35260 35261) (35769 35770) (36369 36370) (36577 36578) (37041 37042) (37145 37146) (37620 37621) (38153 38154) (38631 38632) (39110 39111) (39667 39668) (40326 40327) (40740 40741))
+actual-refresh/wrapper=((prose ((jit-lock-bounds 34150 . 40944)) 28) (mixed ((jit-lock-bounds 34150 . 40944)) 28) (equation ((jit-lock-bounds 34150 . 40944)) 28))
+actual-refresh/matcher=((prose ((jit-lock-bounds 34150 . 40944)) 28) (mixed ((jit-lock-bounds 34150 . 40944)) 28) (equation ((jit-lock-bounds 34150 . 40944)) 28))
+PASS complex-refresh-parity
+retained-in-process-ert unexpected=0
