@@ -1,0 +1,2509 @@
+** Aster console rehearsal
+#+begin_proof
+The panel lists \((math (concat (lprp "lamp,amber") "<equiv>" "idle" (rsub "aster")))\),
+\((math (concat (lprp "bell,copper") "<equiv>" "ready" (rsub "bay")))\) beside \((math "dial=seven,gauge=amber")\).
+The display prints \((math (concat (lprp "relay,clock") "<equiv>" "sample" (rsub "shelf")))\) near \((math (concat (lprp "clip,tile") "=tray"))\).
+Read \((math "ticks=24")\),
+\((math "lamps=8")\).
+Log \((math (concat "chime" (lprp "dawn") "=soft" (lprp "slot")))\),
+\((math (concat "flash" (lprp "noon") "=long" (lprp "step")))\).
+The rehearsal card shows
+#+begin_equation*
+(concat
+ "lamp"
+ (rsub "aster")
+ "amber"
+ "=scale"
+ (rsub "bench")
+ (concat-lbrb
+  (nrv (frac "pulse" (concat "slot" (rsub "3"))))
+  (rsub "low")
+  ",<cdots>,"
+  (nrv (frac "charge" (concat "meter" (rsub "6"))))
+  (rsub "warm"))
+ ",")
+#+end_equation*
+#+begin_equation*
+(concat
+ "bell"
+ (rsub "copper")
+ "dusk"
+ "=level"
+ (rsub "rack")
+ (concat-lbrb
+  (nrv (frac "tone" (concat "gate" (rsub "4"))))
+  (rsub "slow")
+  ",<cdots>,"
+  (nrv (frac "ring" (concat "timer" (rsub "9"))))
+  (rsub "fast"))
+ ",")
+#+end_equation*
+#+begin_equation*
+(concat
+ "sheet"
+ (rsub (lprp "west,east"))
+ (lprp "morning,evening")
+ "=layout"
+ (rsub "desk")
+ (concat-lbrb
+  (nrv (frac "red" (concat "card" (rsub "5"))))
+  (rsub (lprp "tray,left"))
+  ",<cdots>,"
+  (nrv (frac "blue" (concat "lamp" (rsub "7"))))
+  (rsub (lprp "tray,right"))
+  ","
+  (nrv (frac "silver" (concat "bell" (rsub "8"))))
+  (rsub (lprp "shelf,top"))
+  ","
+  (nrv (frac "green" (concat "dial" (rsub "4"))))
+  (rsub (lprp "shelf,base")))
+ ".")
+#+end_equation*
+Copy the label card
+#+begin_equation*
+(concat
+ "board"
+ (rsub (lprp "aster,demo"))
+ ":"
+ "slot"
+ (rsub (lprp "upper,outer"))
+ (lprp "paper,ink")
+ "<equiv>"
+ "tray"
+ (rsub "red")
+ "left"
+ ","
+ "rack"
+ (rsub "blue")
+ "right"
+ ","
+ (nrv (frac "glow" (concat "lamp" (rsub "warm"))))
+ (rsub (lprp "port,near"))
+ "="
+ (concat-lprp (nrv (frac "mark" (concat "strip" (rsub "wide")))) (rsub "high") ",12")
+ ","
+ (nrv (frac "pace" (concat "clock" (rsub "late"))))
+ (rsub (lprp "port,far"))
+ "="
+ (concat-lprp "18," (nrv (frac "beat" (concat "bell" (rsub "slow")))) (rsub "mid"))
+ ".")
+#+end_equation*
+The next page is filed under \((math (concat "Cards" (rsub "demo") (rsup "copy")))\),
+just behind the spare labels.
+The entry marked \((math (concat "stamp" (rsub "red") ":rack,bench," (lprp "wax,pad") "=" "tray"))\)
+has this sample row
+#+begin_equation*
+(concat
+ (concat-lprp "stamp" (rsub "red"))
+ (rsub "wax")
+ ":"
+ "rack"
+ (rsub (lprp "west,near"))
+ (lprp "tray,pad")
+ "="
+ "binder"
+ (rsub "wide")
+ "open"
+ ","
+ (nrv (frac "seal" (concat "edge" (rsub "short"))))
+ (rsub (lprp "front,left"))
+ "="
+ (nrv (frac "mark" (concat "sheet" (rsub "thin"))))
+ (rsub "ink")
+ ","
+ (nrv (frac "clip" (concat "rail" (rsub "round"))))
+ (rsub (lprp "rear,right"))
+ "="
+ "17"
+ ".")
+#+end_equation*
+The entry marked \((math (concat "badge" (rsub "blue") ":desk,shelf," (lprp "tab,box") "=" "clip"))\) has a separate row
+#+begin_equation*
+(concat
+ (concat-lprp "badge" (rsub "blue"))
+ (rsub "felt")
+ ":"
+ "shelf"
+ (rsub (lprp "east,far"))
+ (lprp "box,tab")
+ "="
+ "folder"
+ (rsub "long")
+ "closed"
+ ","
+ (nrv (frac "pin" (concat "tag" (rsub "pale"))))
+ (rsub (lprp "lower,left"))
+ "="
+ "29"
+ ","
+ (nrv (frac "tape" (concat "rim" (rsub "flat"))))
+ (rsub (lprp "upper,right"))
+ "="
+ (nrv (frac "label" (concat "case" (rsub "small"))))
+ (rsub "felt")
+ ".")
+#+end_equation*
+The rehearsal log includes
+#+begin_equation*
+(concat
+ "dawn"
+ (rsub "early")
+ ":"
+ "panel"
+ (rsub (lprp "north,near"))
+ (concat-lprp (nrv (frac "lamp" (concat "row" (rsub "warm")))) (rsub (lprp "rail,left")))
+ "=gold"
+ (rsub "bench")
+ (concat-lprp (nrv (frac "tag" (concat "case" (rsub "deep")))) (rsub "inner") ",14")
+ "="
+ (nrv (frac "clock" (concat "case" (rsub "short"))))
+ (rsub "slow")
+ "="
+ (concat-lprp "badge" (rsub "green"))
+ (rsub "felt")
+ (concat-lprp (nrv (frac "tab" (concat "card" (rsub "wide")))) (rsub (lprp "bin,top")))
+ ",")
+#+end_equation*
+#+begin_equation*
+(concat
+ "noon"
+ (rsub "bright")
+ ":"
+ "panel"
+ (rsub (lprp "south,far"))
+ (concat-lprp (nrv (frac "bell" (concat "row" (rsub "loud")))) (rsub (lprp "rail,right")))
+ "=pink"
+ (rsub "desk")
+ (concat-lprp "26," (nrv (frac "dial" (concat "plate" (rsub "blue")))) (rsub "outer"))
+ "="
+ "12"
+ "="
+ (concat-lprp "ticket" (rsub "white"))
+ (rsub "paper")
+ (concat-lprp (nrv (frac "clip" (concat "strip" (rsub "thin")))) (rsub (lprp "bin,base")))
+ ";")
+#+end_equation*
+#+begin_equation*
+(concat
+ "dusk"
+ (rsub "late")
+ ":"
+ "cabinet"
+ (rsub (lprp "lower,inner"))
+ (concat-lprp (nrv (frac "clip" (concat "tray" (rsub "spare")))) (rsub (lprp "desk,front")))
+ "=teal"
+ (rsub "rack")
+ (concat-lprp (nrv (frac "label" (concat "box" (rsub "flat")))) (rsub "soft") ",35")
+ "="
+ "42"
+ "="
+ (concat-lprp "slip" (rsub "gray"))
+ (rsub "linen")
+ (concat-lprp (nrv (frac "ribbon" (concat "roll" (rsub "long")))) (rsub (lprp "hook,near")))
+ ",")
+#+end_equation*
+#+begin_equation*
+(concat
+ "night"
+ (rsub "quiet")
+ ":"
+ "cabinet"
+ (rsub (lprp "upper,outer"))
+ (concat-lprp (nrv (frac "card" (concat "rack" (rsub "cool")))) (rsub (lprp "desk,back")))
+ "=navy"
+ (rsub "shelf")
+ (concat-lprp "37," (nrv (frac "pin" (concat "strip" (rsub "broad")))) (rsub "hard"))
+ "="
+ (nrv (frac "chime" (concat "rail" (rsub "tall"))))
+ (rsub "quick")
+ "="
+ (concat-lprp "patch" (rsub "tan"))
+ (rsub "wood")
+ (concat-lprp (nrv (frac "loop" (concat "strap" (rsub "short")))) (rsub (lprp "hook,far")))
+ ".")
+#+end_equation*
+The index shows \((math (concat "panel" (rsub "dawn") ";" "amber" (rsub (lprp "left,near")) "=" (concat-lprp "clip" (rsub "thin")) (rsub "spare")))\),
+\((math (concat "shelf" (rsub "dusk") ";" "copper" (rsub (lprp "right,far")) "=" (concat-lprp "label" (rsub "wide")) (rsub "demo")))\).
+The final page has two docket lines,
+starting with \((math (concat (concat-lprp "tray" (rsub "top")) (rsub "foam") ":" "card" (rsub (lprp "red,wide")) (lprp "case,rack") "=" "slip" (rsub "first") "plain"))\),
+\((math (concat (concat-lprp "rack" (rsub "base")) (rsub "wood") ":" "clip" (rsub (lprp "blue,narrow")) (lprp "tray,desk") "=" "tag" (rsub "last") "striped"))\),
+and a spare line
+#+begin_equation*
+(concat
+ "sample entry:"
+ "board"
+ (rsub (lprp "aster,spare"))
+ (lprp "tray,slot")
+ "="
+ "card"
+ (rsub "linen")
+ "blue"
+ ","
+ "clip"
+ (rsub "copper")
+ "long"
+ (text " stored beside ")
+ (concat-lprp "label" (rsub "ivory") ":" (concat-lprp "box" (rsub "wide")) (rsub "front") ";" "badge" (rsub "green") ":" (concat-lprp "case" (rsub "deep")) (rsub "rear"))
+ ".")
+#+end_equation*
+The card ends with \((math (concat "demo" (rsub (lprp "aster,spare")) ":" "lamp" (rsub (lprp "bench,near")) (lprp "case,rack") "=" "bell" (rsub "high") "copper" "," "dial" (rsub "slow") "ivory"))\) on the back.
+#+end_proof
+
+** Beacon console rehearsal
+#+begin_proof
+The panel lists \((math (concat (lprp "lamp,amber") "<equiv>" "idle" (rsub "beacon")))\),
+\((math (concat (lprp "bell,copper") "<equiv>" "ready" (rsub "bay")))\) beside \((math "dial=seven,gauge=amber")\).
+The display prints \((math (concat (lprp "relay,clock") "<equiv>" "sample" (rsub "shelf")))\) near \((math (concat (lprp "clip,tile") "=tray"))\).
+Read \((math "ticks=24")\),
+\((math "lamps=8")\).
+Log \((math (concat "chime" (lprp "dawn") "=soft" (lprp "slot")))\),
+\((math (concat "flash" (lprp "noon") "=long" (lprp "step")))\).
+The rehearsal card shows
+#+begin_equation*
+(concat
+ "lamp"
+ (rsub "beacon")
+ "amber"
+ "=scale"
+ (rsub "bench")
+ (concat-lbrb
+  (nrv (frac "pulse" (concat "slot" (rsub "3"))))
+  (rsub "low")
+  ",<cdots>,"
+  (nrv (frac "charge" (concat "meter" (rsub "6"))))
+  (rsub "warm"))
+ ",")
+#+end_equation*
+#+begin_equation*
+(concat
+ "bell"
+ (rsub "copper")
+ "dusk"
+ "=level"
+ (rsub "rack")
+ (concat-lbrb
+  (nrv (frac "tone" (concat "gate" (rsub "4"))))
+  (rsub "slow")
+  ",<cdots>,"
+  (nrv (frac "ring" (concat "timer" (rsub "9"))))
+  (rsub "fast"))
+ ",")
+#+end_equation*
+#+begin_equation*
+(concat
+ "sheet"
+ (rsub (lprp "west,east"))
+ (lprp "morning,evening")
+ "=layout"
+ (rsub "desk")
+ (concat-lbrb
+  (nrv (frac "red" (concat "card" (rsub "5"))))
+  (rsub (lprp "tray,left"))
+  ",<cdots>,"
+  (nrv (frac "blue" (concat "lamp" (rsub "7"))))
+  (rsub (lprp "tray,right"))
+  ","
+  (nrv (frac "silver" (concat "bell" (rsub "8"))))
+  (rsub (lprp "shelf,top"))
+  ","
+  (nrv (frac "green" (concat "dial" (rsub "4"))))
+  (rsub (lprp "shelf,base")))
+ ".")
+#+end_equation*
+Copy the label card
+#+begin_equation*
+(concat
+ "board"
+ (rsub (lprp "beacon,demo"))
+ ":"
+ "slot"
+ (rsub (lprp "upper,outer"))
+ (lprp "paper,ink")
+ "<equiv>"
+ "tray"
+ (rsub "red")
+ "left"
+ ","
+ "rack"
+ (rsub "blue")
+ "right"
+ ","
+ (nrv (frac "glow" (concat "lamp" (rsub "warm"))))
+ (rsub (lprp "port,near"))
+ "="
+ (concat-lprp (nrv (frac "mark" (concat "strip" (rsub "wide")))) (rsub "high") ",12")
+ ","
+ (nrv (frac "pace" (concat "clock" (rsub "late"))))
+ (rsub (lprp "port,far"))
+ "="
+ (concat-lprp "18," (nrv (frac "beat" (concat "bell" (rsub "slow")))) (rsub "mid"))
+ ".")
+#+end_equation*
+The next page is filed under \((math (concat "Cards" (rsub "demo") (rsup "copy")))\),
+just behind the spare labels.
+The entry marked \((math (concat "stamp" (rsub "red") ":rack,bench," (lprp "wax,pad") "=" "tray"))\)
+has this sample row
+#+begin_equation*
+(concat
+ (concat-lprp "stamp" (rsub "red"))
+ (rsub "wax")
+ ":"
+ "rack"
+ (rsub (lprp "west,near"))
+ (lprp "tray,pad")
+ "="
+ "binder"
+ (rsub "wide")
+ "open"
+ ","
+ (nrv (frac "seal" (concat "edge" (rsub "short"))))
+ (rsub (lprp "front,left"))
+ "="
+ (nrv (frac "mark" (concat "sheet" (rsub "thin"))))
+ (rsub "ink")
+ ","
+ (nrv (frac "clip" (concat "rail" (rsub "round"))))
+ (rsub (lprp "rear,right"))
+ "="
+ "17"
+ ".")
+#+end_equation*
+The entry marked \((math (concat "badge" (rsub "blue") ":desk,shelf," (lprp "tab,box") "=" "clip"))\) has a separate row
+#+begin_equation*
+(concat
+ (concat-lprp "badge" (rsub "blue"))
+ (rsub "felt")
+ ":"
+ "shelf"
+ (rsub (lprp "east,far"))
+ (lprp "box,tab")
+ "="
+ "folder"
+ (rsub "long")
+ "closed"
+ ","
+ (nrv (frac "pin" (concat "tag" (rsub "pale"))))
+ (rsub (lprp "lower,left"))
+ "="
+ "29"
+ ","
+ (nrv (frac "tape" (concat "rim" (rsub "flat"))))
+ (rsub (lprp "upper,right"))
+ "="
+ (nrv (frac "label" (concat "case" (rsub "small"))))
+ (rsub "felt")
+ ".")
+#+end_equation*
+The rehearsal log includes
+#+begin_equation*
+(concat
+ "dawn"
+ (rsub "early")
+ ":"
+ "panel"
+ (rsub (lprp "north,near"))
+ (concat-lprp (nrv (frac "lamp" (concat "row" (rsub "warm")))) (rsub (lprp "rail,left")))
+ "=gold"
+ (rsub "bench")
+ (concat-lprp (nrv (frac "tag" (concat "case" (rsub "deep")))) (rsub "inner") ",14")
+ "="
+ (nrv (frac "clock" (concat "case" (rsub "short"))))
+ (rsub "slow")
+ "="
+ (concat-lprp "badge" (rsub "green"))
+ (rsub "felt")
+ (concat-lprp (nrv (frac "tab" (concat "card" (rsub "wide")))) (rsub (lprp "bin,top")))
+ ",")
+#+end_equation*
+#+begin_equation*
+(concat
+ "noon"
+ (rsub "bright")
+ ":"
+ "panel"
+ (rsub (lprp "south,far"))
+ (concat-lprp (nrv (frac "bell" (concat "row" (rsub "loud")))) (rsub (lprp "rail,right")))
+ "=pink"
+ (rsub "desk")
+ (concat-lprp "26," (nrv (frac "dial" (concat "plate" (rsub "blue")))) (rsub "outer"))
+ "="
+ "12"
+ "="
+ (concat-lprp "ticket" (rsub "white"))
+ (rsub "paper")
+ (concat-lprp (nrv (frac "clip" (concat "strip" (rsub "thin")))) (rsub (lprp "bin,base")))
+ ";")
+#+end_equation*
+#+begin_equation*
+(concat
+ "dusk"
+ (rsub "late")
+ ":"
+ "cabinet"
+ (rsub (lprp "lower,inner"))
+ (concat-lprp (nrv (frac "clip" (concat "tray" (rsub "spare")))) (rsub (lprp "desk,front")))
+ "=teal"
+ (rsub "rack")
+ (concat-lprp (nrv (frac "label" (concat "box" (rsub "flat")))) (rsub "soft") ",35")
+ "="
+ "42"
+ "="
+ (concat-lprp "slip" (rsub "gray"))
+ (rsub "linen")
+ (concat-lprp (nrv (frac "ribbon" (concat "roll" (rsub "long")))) (rsub (lprp "hook,near")))
+ ",")
+#+end_equation*
+#+begin_equation*
+(concat
+ "night"
+ (rsub "quiet")
+ ":"
+ "cabinet"
+ (rsub (lprp "upper,outer"))
+ (concat-lprp (nrv (frac "card" (concat "rack" (rsub "cool")))) (rsub (lprp "desk,back")))
+ "=navy"
+ (rsub "shelf")
+ (concat-lprp "37," (nrv (frac "pin" (concat "strip" (rsub "broad")))) (rsub "hard"))
+ "="
+ (nrv (frac "chime" (concat "rail" (rsub "tall"))))
+ (rsub "quick")
+ "="
+ (concat-lprp "patch" (rsub "tan"))
+ (rsub "wood")
+ (concat-lprp (nrv (frac "loop" (concat "strap" (rsub "short")))) (rsub (lprp "hook,far")))
+ ".")
+#+end_equation*
+The index shows \((math (concat "panel" (rsub "dawn") ";" "amber" (rsub (lprp "left,near")) "=" (concat-lprp "clip" (rsub "thin")) (rsub "spare")))\),
+\((math (concat "shelf" (rsub "dusk") ";" "copper" (rsub (lprp "right,far")) "=" (concat-lprp "label" (rsub "wide")) (rsub "demo")))\).
+The final page has two docket lines,
+starting with \((math (concat (concat-lprp "tray" (rsub "top")) (rsub "foam") ":" "card" (rsub (lprp "red,wide")) (lprp "case,rack") "=" "slip" (rsub "first") "plain"))\),
+\((math (concat (concat-lprp "rack" (rsub "base")) (rsub "wood") ":" "clip" (rsub (lprp "blue,narrow")) (lprp "tray,desk") "=" "tag" (rsub "last") "striped"))\),
+and a spare line
+#+begin_equation*
+(concat
+ "sample entry:"
+ "board"
+ (rsub (lprp "beacon,spare"))
+ (lprp "tray,slot")
+ "="
+ "card"
+ (rsub "linen")
+ "blue"
+ ","
+ "clip"
+ (rsub "copper")
+ "long"
+ (text " stored beside ")
+ (concat-lprp "label" (rsub "ivory") ":" (concat-lprp "box" (rsub "wide")) (rsub "front") ";" "badge" (rsub "green") ":" (concat-lprp "case" (rsub "deep")) (rsub "rear"))
+ ".")
+#+end_equation*
+The card ends with \((math (concat "demo" (rsub (lprp "beacon,spare")) ":" "lamp" (rsub (lprp "bench,near")) (lprp "case,rack") "=" "bell" (rsub "high") "copper" "," "dial" (rsub "slow") "ivory"))\) on the back.
+#+end_proof
+
+** Clover console rehearsal
+#+begin_proof
+The panel lists \((math (concat (lprp "lamp,amber") "<equiv>" "idle" (rsub "clover")))\),
+\((math (concat (lprp "bell,copper") "<equiv>" "ready" (rsub "bay")))\) beside \((math "dial=seven,gauge=amber")\).
+The display prints \((math (concat (lprp "relay,clock") "<equiv>" "sample" (rsub "shelf")))\) near \((math (concat (lprp "clip,tile") "=tray"))\).
+Read \((math "ticks=24")\),
+\((math "lamps=8")\).
+Log \((math (concat "chime" (lprp "dawn") "=soft" (lprp "slot")))\),
+\((math (concat "flash" (lprp "noon") "=long" (lprp "step")))\).
+The rehearsal card shows
+#+begin_equation*
+(concat
+ "lamp"
+ (rsub "clover")
+ "amber"
+ "=scale"
+ (rsub "bench")
+ (concat-lbrb
+  (nrv (frac "pulse" (concat "slot" (rsub "3"))))
+  (rsub "low")
+  ",<cdots>,"
+  (nrv (frac "charge" (concat "meter" (rsub "6"))))
+  (rsub "warm"))
+ ",")
+#+end_equation*
+#+begin_equation*
+(concat
+ "bell"
+ (rsub "copper")
+ "dusk"
+ "=level"
+ (rsub "rack")
+ (concat-lbrb
+  (nrv (frac "tone" (concat "gate" (rsub "4"))))
+  (rsub "slow")
+  ",<cdots>,"
+  (nrv (frac "ring" (concat "timer" (rsub "9"))))
+  (rsub "fast"))
+ ",")
+#+end_equation*
+#+begin_equation*
+(concat
+ "sheet"
+ (rsub (lprp "west,east"))
+ (lprp "morning,evening")
+ "=layout"
+ (rsub "desk")
+ (concat-lbrb
+  (nrv (frac "red" (concat "card" (rsub "5"))))
+  (rsub (lprp "tray,left"))
+  ",<cdots>,"
+  (nrv (frac "blue" (concat "lamp" (rsub "7"))))
+  (rsub (lprp "tray,right"))
+  ","
+  (nrv (frac "silver" (concat "bell" (rsub "8"))))
+  (rsub (lprp "shelf,top"))
+  ","
+  (nrv (frac "green" (concat "dial" (rsub "4"))))
+  (rsub (lprp "shelf,base")))
+ ".")
+#+end_equation*
+Copy the label card
+#+begin_equation*
+(concat
+ "board"
+ (rsub (lprp "clover,demo"))
+ ":"
+ "slot"
+ (rsub (lprp "upper,outer"))
+ (lprp "paper,ink")
+ "<equiv>"
+ "tray"
+ (rsub "red")
+ "left"
+ ","
+ "rack"
+ (rsub "blue")
+ "right"
+ ","
+ (nrv (frac "glow" (concat "lamp" (rsub "warm"))))
+ (rsub (lprp "port,near"))
+ "="
+ (concat-lprp (nrv (frac "mark" (concat "strip" (rsub "wide")))) (rsub "high") ",12")
+ ","
+ (nrv (frac "pace" (concat "clock" (rsub "late"))))
+ (rsub (lprp "port,far"))
+ "="
+ (concat-lprp "18," (nrv (frac "beat" (concat "bell" (rsub "slow")))) (rsub "mid"))
+ ".")
+#+end_equation*
+The next page is filed under \((math (concat "Cards" (rsub "demo") (rsup "copy")))\),
+just behind the spare labels.
+The entry marked \((math (concat "stamp" (rsub "red") ":rack,bench," (lprp "wax,pad") "=" "tray"))\)
+has this sample row
+#+begin_equation*
+(concat
+ (concat-lprp "stamp" (rsub "red"))
+ (rsub "wax")
+ ":"
+ "rack"
+ (rsub (lprp "west,near"))
+ (lprp "tray,pad")
+ "="
+ "binder"
+ (rsub "wide")
+ "open"
+ ","
+ (nrv (frac "seal" (concat "edge" (rsub "short"))))
+ (rsub (lprp "front,left"))
+ "="
+ (nrv (frac "mark" (concat "sheet" (rsub "thin"))))
+ (rsub "ink")
+ ","
+ (nrv (frac "clip" (concat "rail" (rsub "round"))))
+ (rsub (lprp "rear,right"))
+ "="
+ "17"
+ ".")
+#+end_equation*
+The entry marked \((math (concat "badge" (rsub "blue") ":desk,shelf," (lprp "tab,box") "=" "clip"))\) has a separate row
+#+begin_equation*
+(concat
+ (concat-lprp "badge" (rsub "blue"))
+ (rsub "felt")
+ ":"
+ "shelf"
+ (rsub (lprp "east,far"))
+ (lprp "box,tab")
+ "="
+ "folder"
+ (rsub "long")
+ "closed"
+ ","
+ (nrv (frac "pin" (concat "tag" (rsub "pale"))))
+ (rsub (lprp "lower,left"))
+ "="
+ "29"
+ ","
+ (nrv (frac "tape" (concat "rim" (rsub "flat"))))
+ (rsub (lprp "upper,right"))
+ "="
+ (nrv (frac "label" (concat "case" (rsub "small"))))
+ (rsub "felt")
+ ".")
+#+end_equation*
+The rehearsal log includes
+#+begin_equation*
+(concat
+ "dawn"
+ (rsub "early")
+ ":"
+ "panel"
+ (rsub (lprp "north,near"))
+ (concat-lprp (nrv (frac "lamp" (concat "row" (rsub "warm")))) (rsub (lprp "rail,left")))
+ "=gold"
+ (rsub "bench")
+ (concat-lprp (nrv (frac "tag" (concat "case" (rsub "deep")))) (rsub "inner") ",14")
+ "="
+ (nrv (frac "clock" (concat "case" (rsub "short"))))
+ (rsub "slow")
+ "="
+ (concat-lprp "badge" (rsub "green"))
+ (rsub "felt")
+ (concat-lprp (nrv (frac "tab" (concat "card" (rsub "wide")))) (rsub (lprp "bin,top")))
+ ",")
+#+end_equation*
+#+begin_equation*
+(concat
+ "noon"
+ (rsub "bright")
+ ":"
+ "panel"
+ (rsub (lprp "south,far"))
+ (concat-lprp (nrv (frac "bell" (concat "row" (rsub "loud")))) (rsub (lprp "rail,right")))
+ "=pink"
+ (rsub "desk")
+ (concat-lprp "26," (nrv (frac "dial" (concat "plate" (rsub "blue")))) (rsub "outer"))
+ "="
+ "12"
+ "="
+ (concat-lprp "ticket" (rsub "white"))
+ (rsub "paper")
+ (concat-lprp (nrv (frac "clip" (concat "strip" (rsub "thin")))) (rsub (lprp "bin,base")))
+ ";")
+#+end_equation*
+#+begin_equation*
+(concat
+ "dusk"
+ (rsub "late")
+ ":"
+ "cabinet"
+ (rsub (lprp "lower,inner"))
+ (concat-lprp (nrv (frac "clip" (concat "tray" (rsub "spare")))) (rsub (lprp "desk,front")))
+ "=teal"
+ (rsub "rack")
+ (concat-lprp (nrv (frac "label" (concat "box" (rsub "flat")))) (rsub "soft") ",35")
+ "="
+ "42"
+ "="
+ (concat-lprp "slip" (rsub "gray"))
+ (rsub "linen")
+ (concat-lprp (nrv (frac "ribbon" (concat "roll" (rsub "long")))) (rsub (lprp "hook,near")))
+ ",")
+#+end_equation*
+#+begin_equation*
+(concat
+ "night"
+ (rsub "quiet")
+ ":"
+ "cabinet"
+ (rsub (lprp "upper,outer"))
+ (concat-lprp (nrv (frac "card" (concat "rack" (rsub "cool")))) (rsub (lprp "desk,back")))
+ "=navy"
+ (rsub "shelf")
+ (concat-lprp "37," (nrv (frac "pin" (concat "strip" (rsub "broad")))) (rsub "hard"))
+ "="
+ (nrv (frac "chime" (concat "rail" (rsub "tall"))))
+ (rsub "quick")
+ "="
+ (concat-lprp "patch" (rsub "tan"))
+ (rsub "wood")
+ (concat-lprp (nrv (frac "loop" (concat "strap" (rsub "short")))) (rsub (lprp "hook,far")))
+ ".")
+#+end_equation*
+The index shows \((math (concat "panel" (rsub "dawn") ";" "amber" (rsub (lprp "left,near")) "=" (concat-lprp "clip" (rsub "thin")) (rsub "spare")))\),
+\((math (concat "shelf" (rsub "dusk") ";" "copper" (rsub (lprp "right,far")) "=" (concat-lprp "label" (rsub "wide")) (rsub "demo")))\).
+The final page has two docket lines,
+starting with \((math (concat (concat-lprp "tray" (rsub "top")) (rsub "foam") ":" "card" (rsub (lprp "red,wide")) (lprp "case,rack") "=" "slip" (rsub "first") "plain"))\),
+\((math (concat (concat-lprp "rack" (rsub "base")) (rsub "wood") ":" "clip" (rsub (lprp "blue,narrow")) (lprp "tray,desk") "=" "tag" (rsub "last") "striped"))\),
+and a spare line
+#+begin_equation*
+(concat
+ "sample entry:"
+ "board"
+ (rsub (lprp "clover,spare"))
+ (lprp "tray,slot")
+ "="
+ "card"
+ (rsub "linen")
+ "blue"
+ ","
+ "clip"
+ (rsub "copper")
+ "long"
+ (text " stored beside ")
+ (concat-lprp "label" (rsub "ivory") ":" (concat-lprp "box" (rsub "wide")) (rsub "front") ";" "badge" (rsub "green") ":" (concat-lprp "case" (rsub "deep")) (rsub "rear"))
+ ".")
+#+end_equation*
+The card ends with \((math (concat "demo" (rsub (lprp "clover,spare")) ":" "lamp" (rsub (lprp "bench,near")) (lprp "case,rack") "=" "bell" (rsub "high") "copper" "," "dial" (rsub "slow") "ivory"))\) on the back.
+#+end_proof
+
+** Drift console rehearsal
+#+begin_proof
+The panel lists \((math (concat (lprp "lamp,amber") "<equiv>" "idle" (rsub "drift")))\),
+\((math (concat (lprp "bell,copper") "<equiv>" "ready" (rsub "bay")))\) beside \((math "dial=seven,gauge=amber")\).
+The display prints \((math (concat (lprp "relay,clock") "<equiv>" "sample" (rsub "shelf")))\) near \((math (concat (lprp "clip,tile") "=tray"))\).
+Read \((math "ticks=24")\),
+\((math "lamps=8")\).
+Log \((math (concat "chime" (lprp "dawn") "=soft" (lprp "slot")))\),
+\((math (concat "flash" (lprp "noon") "=long" (lprp "step")))\).
+The rehearsal card shows
+#+begin_equation*
+(concat
+ "lamp"
+ (rsub "drift")
+ "amber"
+ "=scale"
+ (rsub "bench")
+ (concat-lbrb
+  (nrv (frac "pulse" (concat "slot" (rsub "3"))))
+  (rsub "low")
+  ",<cdots>,"
+  (nrv (frac "charge" (concat "meter" (rsub "6"))))
+  (rsub "warm"))
+ ",")
+#+end_equation*
+#+begin_equation*
+(concat
+ "bell"
+ (rsub "copper")
+ "dusk"
+ "=level"
+ (rsub "rack")
+ (concat-lbrb
+  (nrv (frac "tone" (concat "gate" (rsub "4"))))
+  (rsub "slow")
+  ",<cdots>,"
+  (nrv (frac "ring" (concat "timer" (rsub "9"))))
+  (rsub "fast"))
+ ",")
+#+end_equation*
+#+begin_equation*
+(concat
+ "sheet"
+ (rsub (lprp "west,east"))
+ (lprp "morning,evening")
+ "=layout"
+ (rsub "desk")
+ (concat-lbrb
+  (nrv (frac "red" (concat "card" (rsub "5"))))
+  (rsub (lprp "tray,left"))
+  ",<cdots>,"
+  (nrv (frac "blue" (concat "lamp" (rsub "7"))))
+  (rsub (lprp "tray,right"))
+  ","
+  (nrv (frac "silver" (concat "bell" (rsub "8"))))
+  (rsub (lprp "shelf,top"))
+  ","
+  (nrv (frac "green" (concat "dial" (rsub "4"))))
+  (rsub (lprp "shelf,base")))
+ ".")
+#+end_equation*
+Copy the label card
+#+begin_equation*
+(concat
+ "board"
+ (rsub (lprp "drift,demo"))
+ ":"
+ "slot"
+ (rsub (lprp "upper,outer"))
+ (lprp "paper,ink")
+ "<equiv>"
+ "tray"
+ (rsub "red")
+ "left"
+ ","
+ "rack"
+ (rsub "blue")
+ "right"
+ ","
+ (nrv (frac "glow" (concat "lamp" (rsub "warm"))))
+ (rsub (lprp "port,near"))
+ "="
+ (concat-lprp (nrv (frac "mark" (concat "strip" (rsub "wide")))) (rsub "high") ",12")
+ ","
+ (nrv (frac "pace" (concat "clock" (rsub "late"))))
+ (rsub (lprp "port,far"))
+ "="
+ (concat-lprp "18," (nrv (frac "beat" (concat "bell" (rsub "slow")))) (rsub "mid"))
+ ".")
+#+end_equation*
+The next page is filed under \((math (concat "Cards" (rsub "demo") (rsup "copy")))\),
+just behind the spare labels.
+The entry marked \((math (concat "stamp" (rsub "red") ":rack,bench," (lprp "wax,pad") "=" "tray"))\)
+has this sample row
+#+begin_equation*
+(concat
+ (concat-lprp "stamp" (rsub "red"))
+ (rsub "wax")
+ ":"
+ "rack"
+ (rsub (lprp "west,near"))
+ (lprp "tray,pad")
+ "="
+ "binder"
+ (rsub "wide")
+ "open"
+ ","
+ (nrv (frac "seal" (concat "edge" (rsub "short"))))
+ (rsub (lprp "front,left"))
+ "="
+ (nrv (frac "mark" (concat "sheet" (rsub "thin"))))
+ (rsub "ink")
+ ","
+ (nrv (frac "clip" (concat "rail" (rsub "round"))))
+ (rsub (lprp "rear,right"))
+ "="
+ "17"
+ ".")
+#+end_equation*
+The entry marked \((math (concat "badge" (rsub "blue") ":desk,shelf," (lprp "tab,box") "=" "clip"))\) has a separate row
+#+begin_equation*
+(concat
+ (concat-lprp "badge" (rsub "blue"))
+ (rsub "felt")
+ ":"
+ "shelf"
+ (rsub (lprp "east,far"))
+ (lprp "box,tab")
+ "="
+ "folder"
+ (rsub "long")
+ "closed"
+ ","
+ (nrv (frac "pin" (concat "tag" (rsub "pale"))))
+ (rsub (lprp "lower,left"))
+ "="
+ "29"
+ ","
+ (nrv (frac "tape" (concat "rim" (rsub "flat"))))
+ (rsub (lprp "upper,right"))
+ "="
+ (nrv (frac "label" (concat "case" (rsub "small"))))
+ (rsub "felt")
+ ".")
+#+end_equation*
+The rehearsal log includes
+#+begin_equation*
+(concat
+ "dawn"
+ (rsub "early")
+ ":"
+ "panel"
+ (rsub (lprp "north,near"))
+ (concat-lprp (nrv (frac "lamp" (concat "row" (rsub "warm")))) (rsub (lprp "rail,left")))
+ "=gold"
+ (rsub "bench")
+ (concat-lprp (nrv (frac "tag" (concat "case" (rsub "deep")))) (rsub "inner") ",14")
+ "="
+ (nrv (frac "clock" (concat "case" (rsub "short"))))
+ (rsub "slow")
+ "="
+ (concat-lprp "badge" (rsub "green"))
+ (rsub "felt")
+ (concat-lprp (nrv (frac "tab" (concat "card" (rsub "wide")))) (rsub (lprp "bin,top")))
+ ",")
+#+end_equation*
+#+begin_equation*
+(concat
+ "noon"
+ (rsub "bright")
+ ":"
+ "panel"
+ (rsub (lprp "south,far"))
+ (concat-lprp (nrv (frac "bell" (concat "row" (rsub "loud")))) (rsub (lprp "rail,right")))
+ "=pink"
+ (rsub "desk")
+ (concat-lprp "26," (nrv (frac "dial" (concat "plate" (rsub "blue")))) (rsub "outer"))
+ "="
+ "12"
+ "="
+ (concat-lprp "ticket" (rsub "white"))
+ (rsub "paper")
+ (concat-lprp (nrv (frac "clip" (concat "strip" (rsub "thin")))) (rsub (lprp "bin,base")))
+ ";")
+#+end_equation*
+#+begin_equation*
+(concat
+ "dusk"
+ (rsub "late")
+ ":"
+ "cabinet"
+ (rsub (lprp "lower,inner"))
+ (concat-lprp (nrv (frac "clip" (concat "tray" (rsub "spare")))) (rsub (lprp "desk,front")))
+ "=teal"
+ (rsub "rack")
+ (concat-lprp (nrv (frac "label" (concat "box" (rsub "flat")))) (rsub "soft") ",35")
+ "="
+ "42"
+ "="
+ (concat-lprp "slip" (rsub "gray"))
+ (rsub "linen")
+ (concat-lprp (nrv (frac "ribbon" (concat "roll" (rsub "long")))) (rsub (lprp "hook,near")))
+ ",")
+#+end_equation*
+#+begin_equation*
+(concat
+ "night"
+ (rsub "quiet")
+ ":"
+ "cabinet"
+ (rsub (lprp "upper,outer"))
+ (concat-lprp (nrv (frac "card" (concat "rack" (rsub "cool")))) (rsub (lprp "desk,back")))
+ "=navy"
+ (rsub "shelf")
+ (concat-lprp "37," (nrv (frac "pin" (concat "strip" (rsub "broad")))) (rsub "hard"))
+ "="
+ (nrv (frac "chime" (concat "rail" (rsub "tall"))))
+ (rsub "quick")
+ "="
+ (concat-lprp "patch" (rsub "tan"))
+ (rsub "wood")
+ (concat-lprp (nrv (frac "loop" (concat "strap" (rsub "short")))) (rsub (lprp "hook,far")))
+ ".")
+#+end_equation*
+The index shows \((math (concat "panel" (rsub "dawn") ";" "amber" (rsub (lprp "left,near")) "=" (concat-lprp "clip" (rsub "thin")) (rsub "spare")))\),
+\((math (concat "shelf" (rsub "dusk") ";" "copper" (rsub (lprp "right,far")) "=" (concat-lprp "label" (rsub "wide")) (rsub "demo")))\).
+The final page has two docket lines,
+starting with \((math (concat (concat-lprp "tray" (rsub "top")) (rsub "foam") ":" "card" (rsub (lprp "red,wide")) (lprp "case,rack") "=" "slip" (rsub "first") "plain"))\),
+\((math (concat (concat-lprp "rack" (rsub "base")) (rsub "wood") ":" "clip" (rsub (lprp "blue,narrow")) (lprp "tray,desk") "=" "tag" (rsub "last") "striped"))\),
+and a spare line
+#+begin_equation*
+(concat
+ "sample entry:"
+ "board"
+ (rsub (lprp "drift,spare"))
+ (lprp "tray,slot")
+ "="
+ "card"
+ (rsub "linen")
+ "blue"
+ ","
+ "clip"
+ (rsub "copper")
+ "long"
+ (text " stored beside ")
+ (concat-lprp "label" (rsub "ivory") ":" (concat-lprp "box" (rsub "wide")) (rsub "front") ";" "badge" (rsub "green") ":" (concat-lprp "case" (rsub "deep")) (rsub "rear"))
+ ".")
+#+end_equation*
+The card ends with \((math (concat "demo" (rsub (lprp "drift,spare")) ":" "lamp" (rsub (lprp "bench,near")) (lprp "case,rack") "=" "bell" (rsub "high") "copper" "," "dial" (rsub "slow") "ivory"))\) on the back.
+#+end_proof
+
+** Ember console rehearsal
+#+begin_proof
+The panel lists \((math (concat (lprp "lamp,amber") "<equiv>" "idle" (rsub "ember")))\),
+\((math (concat (lprp "bell,copper") "<equiv>" "ready" (rsub "bay")))\) beside \((math "dial=seven,gauge=amber")\).
+The display prints \((math (concat (lprp "relay,clock") "<equiv>" "sample" (rsub "shelf")))\) near \((math (concat (lprp "clip,tile") "=tray"))\).
+Read \((math "ticks=24")\),
+\((math "lamps=8")\).
+Log \((math (concat "chime" (lprp "dawn") "=soft" (lprp "slot")))\),
+\((math (concat "flash" (lprp "noon") "=long" (lprp "step")))\).
+The rehearsal card shows
+#+begin_equation*
+(concat
+ "lamp"
+ (rsub "ember")
+ "amber"
+ "=scale"
+ (rsub "bench")
+ (concat-lbrb
+  (nrv (frac "pulse" (concat "slot" (rsub "3"))))
+  (rsub "low")
+  ",<cdots>,"
+  (nrv (frac "charge" (concat "meter" (rsub "6"))))
+  (rsub "warm"))
+ ",")
+#+end_equation*
+#+begin_equation*
+(concat
+ "bell"
+ (rsub "copper")
+ "dusk"
+ "=level"
+ (rsub "rack")
+ (concat-lbrb
+  (nrv (frac "tone" (concat "gate" (rsub "4"))))
+  (rsub "slow")
+  ",<cdots>,"
+  (nrv (frac "ring" (concat "timer" (rsub "9"))))
+  (rsub "fast"))
+ ",")
+#+end_equation*
+#+begin_equation*
+(concat
+ "sheet"
+ (rsub (lprp "west,east"))
+ (lprp "morning,evening")
+ "=layout"
+ (rsub "desk")
+ (concat-lbrb
+  (nrv (frac "red" (concat "card" (rsub "5"))))
+  (rsub (lprp "tray,left"))
+  ",<cdots>,"
+  (nrv (frac "blue" (concat "lamp" (rsub "7"))))
+  (rsub (lprp "tray,right"))
+  ","
+  (nrv (frac "silver" (concat "bell" (rsub "8"))))
+  (rsub (lprp "shelf,top"))
+  ","
+  (nrv (frac "green" (concat "dial" (rsub "4"))))
+  (rsub (lprp "shelf,base")))
+ ".")
+#+end_equation*
+Copy the label card
+#+begin_equation*
+(concat
+ "board"
+ (rsub (lprp "ember,demo"))
+ ":"
+ "slot"
+ (rsub (lprp "upper,outer"))
+ (lprp "paper,ink")
+ "<equiv>"
+ "tray"
+ (rsub "red")
+ "left"
+ ","
+ "rack"
+ (rsub "blue")
+ "right"
+ ","
+ (nrv (frac "glow" (concat "lamp" (rsub "warm"))))
+ (rsub (lprp "port,near"))
+ "="
+ (concat-lprp (nrv (frac "mark" (concat "strip" (rsub "wide")))) (rsub "high") ",12")
+ ","
+ (nrv (frac "pace" (concat "clock" (rsub "late"))))
+ (rsub (lprp "port,far"))
+ "="
+ (concat-lprp "18," (nrv (frac "beat" (concat "bell" (rsub "slow")))) (rsub "mid"))
+ ".")
+#+end_equation*
+The next page is filed under \((math (concat "Cards" (rsub "demo") (rsup "copy")))\),
+just behind the spare labels.
+The entry marked \((math (concat "stamp" (rsub "red") ":rack,bench," (lprp "wax,pad") "=" "tray"))\)
+has this sample row
+#+begin_equation*
+(concat
+ (concat-lprp "stamp" (rsub "red"))
+ (rsub "wax")
+ ":"
+ "rack"
+ (rsub (lprp "west,near"))
+ (lprp "tray,pad")
+ "="
+ "binder"
+ (rsub "wide")
+ "open"
+ ","
+ (nrv (frac "seal" (concat "edge" (rsub "short"))))
+ (rsub (lprp "front,left"))
+ "="
+ (nrv (frac "mark" (concat "sheet" (rsub "thin"))))
+ (rsub "ink")
+ ","
+ (nrv (frac "clip" (concat "rail" (rsub "round"))))
+ (rsub (lprp "rear,right"))
+ "="
+ "17"
+ ".")
+#+end_equation*
+The entry marked \((math (concat "badge" (rsub "blue") ":desk,shelf," (lprp "tab,box") "=" "clip"))\) has a separate row
+#+begin_equation*
+(concat
+ (concat-lprp "badge" (rsub "blue"))
+ (rsub "felt")
+ ":"
+ "shelf"
+ (rsub (lprp "east,far"))
+ (lprp "box,tab")
+ "="
+ "folder"
+ (rsub "long")
+ "closed"
+ ","
+ (nrv (frac "pin" (concat "tag" (rsub "pale"))))
+ (rsub (lprp "lower,left"))
+ "="
+ "29"
+ ","
+ (nrv (frac "tape" (concat "rim" (rsub "flat"))))
+ (rsub (lprp "upper,right"))
+ "="
+ (nrv (frac "label" (concat "case" (rsub "small"))))
+ (rsub "felt")
+ ".")
+#+end_equation*
+The rehearsal log includes
+#+begin_equation*
+(concat
+ "dawn"
+ (rsub "early")
+ ":"
+ "panel"
+ (rsub (lprp "north,near"))
+ (concat-lprp (nrv (frac "lamp" (concat "row" (rsub "warm")))) (rsub (lprp "rail,left")))
+ "=gold"
+ (rsub "bench")
+ (concat-lprp (nrv (frac "tag" (concat "case" (rsub "deep")))) (rsub "inner") ",14")
+ "="
+ (nrv (frac "clock" (concat "case" (rsub "short"))))
+ (rsub "slow")
+ "="
+ (concat-lprp "badge" (rsub "green"))
+ (rsub "felt")
+ (concat-lprp (nrv (frac "tab" (concat "card" (rsub "wide")))) (rsub (lprp "bin,top")))
+ ",")
+#+end_equation*
+#+begin_equation*
+(concat
+ "noon"
+ (rsub "bright")
+ ":"
+ "panel"
+ (rsub (lprp "south,far"))
+ (concat-lprp (nrv (frac "bell" (concat "row" (rsub "loud")))) (rsub (lprp "rail,right")))
+ "=pink"
+ (rsub "desk")
+ (concat-lprp "26," (nrv (frac "dial" (concat "plate" (rsub "blue")))) (rsub "outer"))
+ "="
+ "12"
+ "="
+ (concat-lprp "ticket" (rsub "white"))
+ (rsub "paper")
+ (concat-lprp (nrv (frac "clip" (concat "strip" (rsub "thin")))) (rsub (lprp "bin,base")))
+ ";")
+#+end_equation*
+#+begin_equation*
+(concat
+ "dusk"
+ (rsub "late")
+ ":"
+ "cabinet"
+ (rsub (lprp "lower,inner"))
+ (concat-lprp (nrv (frac "clip" (concat "tray" (rsub "spare")))) (rsub (lprp "desk,front")))
+ "=teal"
+ (rsub "rack")
+ (concat-lprp (nrv (frac "label" (concat "box" (rsub "flat")))) (rsub "soft") ",35")
+ "="
+ "42"
+ "="
+ (concat-lprp "slip" (rsub "gray"))
+ (rsub "linen")
+ (concat-lprp (nrv (frac "ribbon" (concat "roll" (rsub "long")))) (rsub (lprp "hook,near")))
+ ",")
+#+end_equation*
+#+begin_equation*
+(concat
+ "night"
+ (rsub "quiet")
+ ":"
+ "cabinet"
+ (rsub (lprp "upper,outer"))
+ (concat-lprp (nrv (frac "card" (concat "rack" (rsub "cool")))) (rsub (lprp "desk,back")))
+ "=navy"
+ (rsub "shelf")
+ (concat-lprp "37," (nrv (frac "pin" (concat "strip" (rsub "broad")))) (rsub "hard"))
+ "="
+ (nrv (frac "chime" (concat "rail" (rsub "tall"))))
+ (rsub "quick")
+ "="
+ (concat-lprp "patch" (rsub "tan"))
+ (rsub "wood")
+ (concat-lprp (nrv (frac "loop" (concat "strap" (rsub "short")))) (rsub (lprp "hook,far")))
+ ".")
+#+end_equation*
+The index shows \((math (concat "panel" (rsub "dawn") ";" "amber" (rsub (lprp "left,near")) "=" (concat-lprp "clip" (rsub "thin")) (rsub "spare")))\),
+\((math (concat "shelf" (rsub "dusk") ";" "copper" (rsub (lprp "right,far")) "=" (concat-lprp "label" (rsub "wide")) (rsub "demo")))\).
+The final page has two docket lines,
+starting with \((math (concat (concat-lprp "tray" (rsub "top")) (rsub "foam") ":" "card" (rsub (lprp "red,wide")) (lprp "case,rack") "=" "slip" (rsub "first") "plain"))\),
+\((math (concat (concat-lprp "rack" (rsub "base")) (rsub "wood") ":" "clip" (rsub (lprp "blue,narrow")) (lprp "tray,desk") "=" "tag" (rsub "last") "striped"))\),
+and a spare line
+#+begin_equation*
+(concat
+ "sample entry:"
+ "board"
+ (rsub (lprp "ember,spare"))
+ (lprp "tray,slot")
+ "="
+ "card"
+ (rsub "linen")
+ "blue"
+ ","
+ "clip"
+ (rsub "copper")
+ "long"
+ (text " stored beside ")
+ (concat-lprp "label" (rsub "ivory") ":" (concat-lprp "box" (rsub "wide")) (rsub "front") ";" "badge" (rsub "green") ":" (concat-lprp "case" (rsub "deep")) (rsub "rear"))
+ ".")
+#+end_equation*
+The card ends with \((math (concat "demo" (rsub (lprp "ember,spare")) ":" "lamp" (rsub (lprp "bench,near")) (lprp "case,rack") "=" "bell" (rsub "high") "copper" "," "dial" (rsub "slow") "ivory"))\) on the back.
+#+end_proof
+
+** Fable console rehearsal
+#+begin_proof
+The panel lists \((math (concat (lprp "lamp,amber") "<equiv>" "idle" (rsub "fable")))\),
+\((math (concat (lprp "bell,copper") "<equiv>" "ready" (rsub "bay")))\) beside \((math "dial=seven,gauge=amber")\).
+The display prints \((math (concat (lprp "relay,clock") "<equiv>" "sample" (rsub "shelf")))\) near \((math (concat (lprp "clip,tile") "=tray"))\).
+Read \((math "ticks=24")\),
+\((math "lamps=8")\).
+Log \((math (concat "chime" (lprp "dawn") "=soft" (lprp "slot")))\),
+\((math (concat "flash" (lprp "noon") "=long" (lprp "step")))\).
+The rehearsal card shows
+#+begin_equation*
+(concat
+ "lamp"
+ (rsub "fable")
+ "amber"
+ "=scale"
+ (rsub "bench")
+ (concat-lbrb
+  (nrv (frac "pulse" (concat "slot" (rsub "3"))))
+  (rsub "low")
+  ",<cdots>,"
+  (nrv (frac "charge" (concat "meter" (rsub "6"))))
+  (rsub "warm"))
+ ",")
+#+end_equation*
+#+begin_equation*
+(concat
+ "bell"
+ (rsub "copper")
+ "dusk"
+ "=level"
+ (rsub "rack")
+ (concat-lbrb
+  (nrv (frac "tone" (concat "gate" (rsub "4"))))
+  (rsub "slow")
+  ",<cdots>,"
+  (nrv (frac "ring" (concat "timer" (rsub "9"))))
+  (rsub "fast"))
+ ",")
+#+end_equation*
+#+begin_equation*
+(concat
+ "sheet"
+ (rsub (lprp "west,east"))
+ (lprp "morning,evening")
+ "=layout"
+ (rsub "desk")
+ (concat-lbrb
+  (nrv (frac "red" (concat "card" (rsub "5"))))
+  (rsub (lprp "tray,left"))
+  ",<cdots>,"
+  (nrv (frac "blue" (concat "lamp" (rsub "7"))))
+  (rsub (lprp "tray,right"))
+  ","
+  (nrv (frac "silver" (concat "bell" (rsub "8"))))
+  (rsub (lprp "shelf,top"))
+  ","
+  (nrv (frac "green" (concat "dial" (rsub "4"))))
+  (rsub (lprp "shelf,base")))
+ ".")
+#+end_equation*
+Copy the label card
+#+begin_equation*
+(concat
+ "board"
+ (rsub (lprp "fable,demo"))
+ ":"
+ "slot"
+ (rsub (lprp "upper,outer"))
+ (lprp "paper,ink")
+ "<equiv>"
+ "tray"
+ (rsub "red")
+ "left"
+ ","
+ "rack"
+ (rsub "blue")
+ "right"
+ ","
+ (nrv (frac "glow" (concat "lamp" (rsub "warm"))))
+ (rsub (lprp "port,near"))
+ "="
+ (concat-lprp (nrv (frac "mark" (concat "strip" (rsub "wide")))) (rsub "high") ",12")
+ ","
+ (nrv (frac "pace" (concat "clock" (rsub "late"))))
+ (rsub (lprp "port,far"))
+ "="
+ (concat-lprp "18," (nrv (frac "beat" (concat "bell" (rsub "slow")))) (rsub "mid"))
+ ".")
+#+end_equation*
+The next page is filed under \((math (concat "Cards" (rsub "demo") (rsup "copy")))\),
+just behind the spare labels.
+The entry marked \((math (concat "stamp" (rsub "red") ":rack,bench," (lprp "wax,pad") "=" "tray"))\)
+has this sample row
+#+begin_equation*
+(concat
+ (concat-lprp "stamp" (rsub "red"))
+ (rsub "wax")
+ ":"
+ "rack"
+ (rsub (lprp "west,near"))
+ (lprp "tray,pad")
+ "="
+ "binder"
+ (rsub "wide")
+ "open"
+ ","
+ (nrv (frac "seal" (concat "edge" (rsub "short"))))
+ (rsub (lprp "front,left"))
+ "="
+ (nrv (frac "mark" (concat "sheet" (rsub "thin"))))
+ (rsub "ink")
+ ","
+ (nrv (frac "clip" (concat "rail" (rsub "round"))))
+ (rsub (lprp "rear,right"))
+ "="
+ "17"
+ ".")
+#+end_equation*
+The entry marked \((math (concat "badge" (rsub "blue") ":desk,shelf," (lprp "tab,box") "=" "clip"))\) has a separate row
+#+begin_equation*
+(concat
+ (concat-lprp "badge" (rsub "blue"))
+ (rsub "felt")
+ ":"
+ "shelf"
+ (rsub (lprp "east,far"))
+ (lprp "box,tab")
+ "="
+ "folder"
+ (rsub "long")
+ "closed"
+ ","
+ (nrv (frac "pin" (concat "tag" (rsub "pale"))))
+ (rsub (lprp "lower,left"))
+ "="
+ "29"
+ ","
+ (nrv (frac "tape" (concat "rim" (rsub "flat"))))
+ (rsub (lprp "upper,right"))
+ "="
+ (nrv (frac "label" (concat "case" (rsub "small"))))
+ (rsub "felt")
+ ".")
+#+end_equation*
+The rehearsal log includes
+#+begin_equation*
+(concat
+ "dawn"
+ (rsub "early")
+ ":"
+ "panel"
+ (rsub (lprp "north,near"))
+ (concat-lprp (nrv (frac "lamp" (concat "row" (rsub "warm")))) (rsub (lprp "rail,left")))
+ "=gold"
+ (rsub "bench")
+ (concat-lprp (nrv (frac "tag" (concat "case" (rsub "deep")))) (rsub "inner") ",14")
+ "="
+ (nrv (frac "clock" (concat "case" (rsub "short"))))
+ (rsub "slow")
+ "="
+ (concat-lprp "badge" (rsub "green"))
+ (rsub "felt")
+ (concat-lprp (nrv (frac "tab" (concat "card" (rsub "wide")))) (rsub (lprp "bin,top")))
+ ",")
+#+end_equation*
+#+begin_equation*
+(concat
+ "noon"
+ (rsub "bright")
+ ":"
+ "panel"
+ (rsub (lprp "south,far"))
+ (concat-lprp (nrv (frac "bell" (concat "row" (rsub "loud")))) (rsub (lprp "rail,right")))
+ "=pink"
+ (rsub "desk")
+ (concat-lprp "26," (nrv (frac "dial" (concat "plate" (rsub "blue")))) (rsub "outer"))
+ "="
+ "12"
+ "="
+ (concat-lprp "ticket" (rsub "white"))
+ (rsub "paper")
+ (concat-lprp (nrv (frac "clip" (concat "strip" (rsub "thin")))) (rsub (lprp "bin,base")))
+ ";")
+#+end_equation*
+#+begin_equation*
+(concat
+ "dusk"
+ (rsub "late")
+ ":"
+ "cabinet"
+ (rsub (lprp "lower,inner"))
+ (concat-lprp (nrv (frac "clip" (concat "tray" (rsub "spare")))) (rsub (lprp "desk,front")))
+ "=teal"
+ (rsub "rack")
+ (concat-lprp (nrv (frac "label" (concat "box" (rsub "flat")))) (rsub "soft") ",35")
+ "="
+ "42"
+ "="
+ (concat-lprp "slip" (rsub "gray"))
+ (rsub "linen")
+ (concat-lprp (nrv (frac "ribbon" (concat "roll" (rsub "long")))) (rsub (lprp "hook,near")))
+ ",")
+#+end_equation*
+#+begin_equation*
+(concat
+ "night"
+ (rsub "quiet")
+ ":"
+ "cabinet"
+ (rsub (lprp "upper,outer"))
+ (concat-lprp (nrv (frac "card" (concat "rack" (rsub "cool")))) (rsub (lprp "desk,back")))
+ "=navy"
+ (rsub "shelf")
+ (concat-lprp "37," (nrv (frac "pin" (concat "strip" (rsub "broad")))) (rsub "hard"))
+ "="
+ (nrv (frac "chime" (concat "rail" (rsub "tall"))))
+ (rsub "quick")
+ "="
+ (concat-lprp "patch" (rsub "tan"))
+ (rsub "wood")
+ (concat-lprp (nrv (frac "loop" (concat "strap" (rsub "short")))) (rsub (lprp "hook,far")))
+ ".")
+#+end_equation*
+The index shows \((math (concat "panel" (rsub "dawn") ";" "amber" (rsub (lprp "left,near")) "=" (concat-lprp "clip" (rsub "thin")) (rsub "spare")))\),
+\((math (concat "shelf" (rsub "dusk") ";" "copper" (rsub (lprp "right,far")) "=" (concat-lprp "label" (rsub "wide")) (rsub "demo")))\).
+The final page has two docket lines,
+starting with \((math (concat (concat-lprp "tray" (rsub "top")) (rsub "foam") ":" "card" (rsub (lprp "red,wide")) (lprp "case,rack") "=" "slip" (rsub "first") "plain"))\),
+\((math (concat (concat-lprp "rack" (rsub "base")) (rsub "wood") ":" "clip" (rsub (lprp "blue,narrow")) (lprp "tray,desk") "=" "tag" (rsub "last") "striped"))\),
+and a spare line
+#+begin_equation*
+(concat
+ "sample entry:"
+ "board"
+ (rsub (lprp "fable,spare"))
+ (lprp "tray,slot")
+ "="
+ "card"
+ (rsub "linen")
+ "blue"
+ ","
+ "clip"
+ (rsub "copper")
+ "long"
+ (text " stored beside ")
+ (concat-lprp "label" (rsub "ivory") ":" (concat-lprp "box" (rsub "wide")) (rsub "front") ";" "badge" (rsub "green") ":" (concat-lprp "case" (rsub "deep")) (rsub "rear"))
+ ".")
+#+end_equation*
+The card ends with \((math (concat "demo" (rsub (lprp "fable,spare")) ":" "lamp" (rsub (lprp "bench,near")) (lprp "case,rack") "=" "bell" (rsub "high") "copper" "," "dial" (rsub "slow") "ivory"))\) on the back.
+#+end_proof
+
+** Grove console rehearsal
+#+begin_proof
+The panel lists \((math (concat (lprp "lamp,amber") "<equiv>" "idle" (rsub "grove")))\),
+\((math (concat (lprp "bell,copper") "<equiv>" "ready" (rsub "bay")))\) beside \((math "dial=seven,gauge=amber")\).
+The display prints \((math (concat (lprp "relay,clock") "<equiv>" "sample" (rsub "shelf")))\) near \((math (concat (lprp "clip,tile") "=tray"))\).
+Read \((math "ticks=24")\),
+\((math "lamps=8")\).
+Log \((math (concat "chime" (lprp "dawn") "=soft" (lprp "slot")))\),
+\((math (concat "flash" (lprp "noon") "=long" (lprp "step")))\).
+The rehearsal card shows
+#+begin_equation*
+(concat
+ "lamp"
+ (rsub "grove")
+ "amber"
+ "=scale"
+ (rsub "bench")
+ (concat-lbrb
+  (nrv (frac "pulse" (concat "slot" (rsub "3"))))
+  (rsub "low")
+  ",<cdots>,"
+  (nrv (frac "charge" (concat "meter" (rsub "6"))))
+  (rsub "warm"))
+ ",")
+#+end_equation*
+#+begin_equation*
+(concat
+ "bell"
+ (rsub "copper")
+ "dusk"
+ "=level"
+ (rsub "rack")
+ (concat-lbrb
+  (nrv (frac "tone" (concat "gate" (rsub "4"))))
+  (rsub "slow")
+  ",<cdots>,"
+  (nrv (frac "ring" (concat "timer" (rsub "9"))))
+  (rsub "fast"))
+ ",")
+#+end_equation*
+#+begin_equation*
+(concat
+ "sheet"
+ (rsub (lprp "west,east"))
+ (lprp "morning,evening")
+ "=layout"
+ (rsub "desk")
+ (concat-lbrb
+  (nrv (frac "red" (concat "card" (rsub "5"))))
+  (rsub (lprp "tray,left"))
+  ",<cdots>,"
+  (nrv (frac "blue" (concat "lamp" (rsub "7"))))
+  (rsub (lprp "tray,right"))
+  ","
+  (nrv (frac "silver" (concat "bell" (rsub "8"))))
+  (rsub (lprp "shelf,top"))
+  ","
+  (nrv (frac "green" (concat "dial" (rsub "4"))))
+  (rsub (lprp "shelf,base")))
+ ".")
+#+end_equation*
+Copy the label card
+#+begin_equation*
+(concat
+ "board"
+ (rsub (lprp "grove,demo"))
+ ":"
+ "slot"
+ (rsub (lprp "upper,outer"))
+ (lprp "paper,ink")
+ "<equiv>"
+ "tray"
+ (rsub "red")
+ "left"
+ ","
+ "rack"
+ (rsub "blue")
+ "right"
+ ","
+ (nrv (frac "glow" (concat "lamp" (rsub "warm"))))
+ (rsub (lprp "port,near"))
+ "="
+ (concat-lprp (nrv (frac "mark" (concat "strip" (rsub "wide")))) (rsub "high") ",12")
+ ","
+ (nrv (frac "pace" (concat "clock" (rsub "late"))))
+ (rsub (lprp "port,far"))
+ "="
+ (concat-lprp "18," (nrv (frac "beat" (concat "bell" (rsub "slow")))) (rsub "mid"))
+ ".")
+#+end_equation*
+The next page is filed under \((math (concat "Cards" (rsub "demo") (rsup "copy")))\),
+just behind the spare labels.
+The entry marked \((math (concat "stamp" (rsub "red") ":rack,bench," (lprp "wax,pad") "=" "tray"))\)
+has this sample row
+#+begin_equation*
+(concat
+ (concat-lprp "stamp" (rsub "red"))
+ (rsub "wax")
+ ":"
+ "rack"
+ (rsub (lprp "west,near"))
+ (lprp "tray,pad")
+ "="
+ "binder"
+ (rsub "wide")
+ "open"
+ ","
+ (nrv (frac "seal" (concat "edge" (rsub "short"))))
+ (rsub (lprp "front,left"))
+ "="
+ (nrv (frac "mark" (concat "sheet" (rsub "thin"))))
+ (rsub "ink")
+ ","
+ (nrv (frac "clip" (concat "rail" (rsub "round"))))
+ (rsub (lprp "rear,right"))
+ "="
+ "17"
+ ".")
+#+end_equation*
+The entry marked \((math (concat "badge" (rsub "blue") ":desk,shelf," (lprp "tab,box") "=" "clip"))\) has a separate row
+#+begin_equation*
+(concat
+ (concat-lprp "badge" (rsub "blue"))
+ (rsub "felt")
+ ":"
+ "shelf"
+ (rsub (lprp "east,far"))
+ (lprp "box,tab")
+ "="
+ "folder"
+ (rsub "long")
+ "closed"
+ ","
+ (nrv (frac "pin" (concat "tag" (rsub "pale"))))
+ (rsub (lprp "lower,left"))
+ "="
+ "29"
+ ","
+ (nrv (frac "tape" (concat "rim" (rsub "flat"))))
+ (rsub (lprp "upper,right"))
+ "="
+ (nrv (frac "label" (concat "case" (rsub "small"))))
+ (rsub "felt")
+ ".")
+#+end_equation*
+The rehearsal log includes
+#+begin_equation*
+(concat
+ "dawn"
+ (rsub "early")
+ ":"
+ "panel"
+ (rsub (lprp "north,near"))
+ (concat-lprp (nrv (frac "lamp" (concat "row" (rsub "warm")))) (rsub (lprp "rail,left")))
+ "=gold"
+ (rsub "bench")
+ (concat-lprp (nrv (frac "tag" (concat "case" (rsub "deep")))) (rsub "inner") ",14")
+ "="
+ (nrv (frac "clock" (concat "case" (rsub "short"))))
+ (rsub "slow")
+ "="
+ (concat-lprp "badge" (rsub "green"))
+ (rsub "felt")
+ (concat-lprp (nrv (frac "tab" (concat "card" (rsub "wide")))) (rsub (lprp "bin,top")))
+ ",")
+#+end_equation*
+#+begin_equation*
+(concat
+ "noon"
+ (rsub "bright")
+ ":"
+ "panel"
+ (rsub (lprp "south,far"))
+ (concat-lprp (nrv (frac "bell" (concat "row" (rsub "loud")))) (rsub (lprp "rail,right")))
+ "=pink"
+ (rsub "desk")
+ (concat-lprp "26," (nrv (frac "dial" (concat "plate" (rsub "blue")))) (rsub "outer"))
+ "="
+ "12"
+ "="
+ (concat-lprp "ticket" (rsub "white"))
+ (rsub "paper")
+ (concat-lprp (nrv (frac "clip" (concat "strip" (rsub "thin")))) (rsub (lprp "bin,base")))
+ ";")
+#+end_equation*
+#+begin_equation*
+(concat
+ "dusk"
+ (rsub "late")
+ ":"
+ "cabinet"
+ (rsub (lprp "lower,inner"))
+ (concat-lprp (nrv (frac "clip" (concat "tray" (rsub "spare")))) (rsub (lprp "desk,front")))
+ "=teal"
+ (rsub "rack")
+ (concat-lprp (nrv (frac "label" (concat "box" (rsub "flat")))) (rsub "soft") ",35")
+ "="
+ "42"
+ "="
+ (concat-lprp "slip" (rsub "gray"))
+ (rsub "linen")
+ (concat-lprp (nrv (frac "ribbon" (concat "roll" (rsub "long")))) (rsub (lprp "hook,near")))
+ ",")
+#+end_equation*
+#+begin_equation*
+(concat
+ "night"
+ (rsub "quiet")
+ ":"
+ "cabinet"
+ (rsub (lprp "upper,outer"))
+ (concat-lprp (nrv (frac "card" (concat "rack" (rsub "cool")))) (rsub (lprp "desk,back")))
+ "=navy"
+ (rsub "shelf")
+ (concat-lprp "37," (nrv (frac "pin" (concat "strip" (rsub "broad")))) (rsub "hard"))
+ "="
+ (nrv (frac "chime" (concat "rail" (rsub "tall"))))
+ (rsub "quick")
+ "="
+ (concat-lprp "patch" (rsub "tan"))
+ (rsub "wood")
+ (concat-lprp (nrv (frac "loop" (concat "strap" (rsub "short")))) (rsub (lprp "hook,far")))
+ ".")
+#+end_equation*
+The index shows \((math (concat "panel" (rsub "dawn") ";" "amber" (rsub (lprp "left,near")) "=" (concat-lprp "clip" (rsub "thin")) (rsub "spare")))\),
+\((math (concat "shelf" (rsub "dusk") ";" "copper" (rsub (lprp "right,far")) "=" (concat-lprp "label" (rsub "wide")) (rsub "demo")))\).
+The final page has two docket lines,
+starting with \((math (concat (concat-lprp "tray" (rsub "top")) (rsub "foam") ":" "card" (rsub (lprp "red,wide")) (lprp "case,rack") "=" "slip" (rsub "first") "plain"))\),
+\((math (concat (concat-lprp "rack" (rsub "base")) (rsub "wood") ":" "clip" (rsub (lprp "blue,narrow")) (lprp "tray,desk") "=" "tag" (rsub "last") "striped"))\),
+and a spare line
+#+begin_equation*
+(concat
+ "sample entry:"
+ "board"
+ (rsub (lprp "grove,spare"))
+ (lprp "tray,slot")
+ "="
+ "card"
+ (rsub "linen")
+ "blue"
+ ","
+ "clip"
+ (rsub "copper")
+ "long"
+ (text " stored beside ")
+ (concat-lprp "label" (rsub "ivory") ":" (concat-lprp "box" (rsub "wide")) (rsub "front") ";" "badge" (rsub "green") ":" (concat-lprp "case" (rsub "deep")) (rsub "rear"))
+ ".")
+#+end_equation*
+The card ends with \((math (concat "demo" (rsub (lprp "grove,spare")) ":" "lamp" (rsub (lprp "bench,near")) (lprp "case,rack") "=" "bell" (rsub "high") "copper" "," "dial" (rsub "slow") "ivory"))\) on the back.
+#+end_proof
+
+** Harbor console rehearsal
+#+begin_proof
+The panel lists \((math (concat (lprp "lamp,amber") "<equiv>" "idle" (rsub "harbor")))\),
+\((math (concat (lprp "bell,copper") "<equiv>" "ready" (rsub "bay")))\) beside \((math "dial=seven,gauge=amber")\).
+The display prints \((math (concat (lprp "relay,clock") "<equiv>" "sample" (rsub "shelf")))\) near \((math (concat (lprp "clip,tile") "=tray"))\).
+Read \((math "ticks=24")\),
+\((math "lamps=8")\).
+Log \((math (concat "chime" (lprp "dawn") "=soft" (lprp "slot")))\),
+\((math (concat "flash" (lprp "noon") "=long" (lprp "step")))\).
+The rehearsal card shows
+#+begin_equation*
+(concat
+ "lamp"
+ (rsub "harbor")
+ "amber"
+ "=scale"
+ (rsub "bench")
+ (concat-lbrb
+  (nrv (frac "pulse" (concat "slot" (rsub "3"))))
+  (rsub "low")
+  ",<cdots>,"
+  (nrv (frac "charge" (concat "meter" (rsub "6"))))
+  (rsub "warm"))
+ ",")
+#+end_equation*
+#+begin_equation*
+(concat
+ "bell"
+ (rsub "copper")
+ "dusk"
+ "=level"
+ (rsub "rack")
+ (concat-lbrb
+  (nrv (frac "tone" (concat "gate" (rsub "4"))))
+  (rsub "slow")
+  ",<cdots>,"
+  (nrv (frac "ring" (concat "timer" (rsub "9"))))
+  (rsub "fast"))
+ ",")
+#+end_equation*
+#+begin_equation*
+(concat
+ "sheet"
+ (rsub (lprp "west,east"))
+ (lprp "morning,evening")
+ "=layout"
+ (rsub "desk")
+ (concat-lbrb
+  (nrv (frac "red" (concat "card" (rsub "5"))))
+  (rsub (lprp "tray,left"))
+  ",<cdots>,"
+  (nrv (frac "blue" (concat "lamp" (rsub "7"))))
+  (rsub (lprp "tray,right"))
+  ","
+  (nrv (frac "silver" (concat "bell" (rsub "8"))))
+  (rsub (lprp "shelf,top"))
+  ","
+  (nrv (frac "green" (concat "dial" (rsub "4"))))
+  (rsub (lprp "shelf,base")))
+ ".")
+#+end_equation*
+Copy the label card
+#+begin_equation*
+(concat
+ "board"
+ (rsub (lprp "harbor,demo"))
+ ":"
+ "slot"
+ (rsub (lprp "upper,outer"))
+ (lprp "paper,ink")
+ "<equiv>"
+ "tray"
+ (rsub "red")
+ "left"
+ ","
+ "rack"
+ (rsub "blue")
+ "right"
+ ","
+ (nrv (frac "glow" (concat "lamp" (rsub "warm"))))
+ (rsub (lprp "port,near"))
+ "="
+ (concat-lprp (nrv (frac "mark" (concat "strip" (rsub "wide")))) (rsub "high") ",12")
+ ","
+ (nrv (frac "pace" (concat "clock" (rsub "late"))))
+ (rsub (lprp "port,far"))
+ "="
+ (concat-lprp "18," (nrv (frac "beat" (concat "bell" (rsub "slow")))) (rsub "mid"))
+ ".")
+#+end_equation*
+The next page is filed under \((math (concat "Cards" (rsub "demo") (rsup "copy")))\),
+just behind the spare labels.
+The entry marked \((math (concat "stamp" (rsub "red") ":rack,bench," (lprp "wax,pad") "=" "tray"))\)
+has this sample row
+#+begin_equation*
+(concat
+ (concat-lprp "stamp" (rsub "red"))
+ (rsub "wax")
+ ":"
+ "rack"
+ (rsub (lprp "west,near"))
+ (lprp "tray,pad")
+ "="
+ "binder"
+ (rsub "wide")
+ "open"
+ ","
+ (nrv (frac "seal" (concat "edge" (rsub "short"))))
+ (rsub (lprp "front,left"))
+ "="
+ (nrv (frac "mark" (concat "sheet" (rsub "thin"))))
+ (rsub "ink")
+ ","
+ (nrv (frac "clip" (concat "rail" (rsub "round"))))
+ (rsub (lprp "rear,right"))
+ "="
+ "17"
+ ".")
+#+end_equation*
+The entry marked \((math (concat "badge" (rsub "blue") ":desk,shelf," (lprp "tab,box") "=" "clip"))\) has a separate row
+#+begin_equation*
+(concat
+ (concat-lprp "badge" (rsub "blue"))
+ (rsub "felt")
+ ":"
+ "shelf"
+ (rsub (lprp "east,far"))
+ (lprp "box,tab")
+ "="
+ "folder"
+ (rsub "long")
+ "closed"
+ ","
+ (nrv (frac "pin" (concat "tag" (rsub "pale"))))
+ (rsub (lprp "lower,left"))
+ "="
+ "29"
+ ","
+ (nrv (frac "tape" (concat "rim" (rsub "flat"))))
+ (rsub (lprp "upper,right"))
+ "="
+ (nrv (frac "label" (concat "case" (rsub "small"))))
+ (rsub "felt")
+ ".")
+#+end_equation*
+The rehearsal log includes
+#+begin_equation*
+(concat
+ "dawn"
+ (rsub "early")
+ ":"
+ "panel"
+ (rsub (lprp "north,near"))
+ (concat-lprp (nrv (frac "lamp" (concat "row" (rsub "warm")))) (rsub (lprp "rail,left")))
+ "=gold"
+ (rsub "bench")
+ (concat-lprp (nrv (frac "tag" (concat "case" (rsub "deep")))) (rsub "inner") ",14")
+ "="
+ (nrv (frac "clock" (concat "case" (rsub "short"))))
+ (rsub "slow")
+ "="
+ (concat-lprp "badge" (rsub "green"))
+ (rsub "felt")
+ (concat-lprp (nrv (frac "tab" (concat "card" (rsub "wide")))) (rsub (lprp "bin,top")))
+ ",")
+#+end_equation*
+#+begin_equation*
+(concat
+ "noon"
+ (rsub "bright")
+ ":"
+ "panel"
+ (rsub (lprp "south,far"))
+ (concat-lprp (nrv (frac "bell" (concat "row" (rsub "loud")))) (rsub (lprp "rail,right")))
+ "=pink"
+ (rsub "desk")
+ (concat-lprp "26," (nrv (frac "dial" (concat "plate" (rsub "blue")))) (rsub "outer"))
+ "="
+ "12"
+ "="
+ (concat-lprp "ticket" (rsub "white"))
+ (rsub "paper")
+ (concat-lprp (nrv (frac "clip" (concat "strip" (rsub "thin")))) (rsub (lprp "bin,base")))
+ ";")
+#+end_equation*
+#+begin_equation*
+(concat
+ "dusk"
+ (rsub "late")
+ ":"
+ "cabinet"
+ (rsub (lprp "lower,inner"))
+ (concat-lprp (nrv (frac "clip" (concat "tray" (rsub "spare")))) (rsub (lprp "desk,front")))
+ "=teal"
+ (rsub "rack")
+ (concat-lprp (nrv (frac "label" (concat "box" (rsub "flat")))) (rsub "soft") ",35")
+ "="
+ "42"
+ "="
+ (concat-lprp "slip" (rsub "gray"))
+ (rsub "linen")
+ (concat-lprp (nrv (frac "ribbon" (concat "roll" (rsub "long")))) (rsub (lprp "hook,near")))
+ ",")
+#+end_equation*
+#+begin_equation*
+(concat
+ "night"
+ (rsub "quiet")
+ ":"
+ "cabinet"
+ (rsub (lprp "upper,outer"))
+ (concat-lprp (nrv (frac "card" (concat "rack" (rsub "cool")))) (rsub (lprp "desk,back")))
+ "=navy"
+ (rsub "shelf")
+ (concat-lprp "37," (nrv (frac "pin" (concat "strip" (rsub "broad")))) (rsub "hard"))
+ "="
+ (nrv (frac "chime" (concat "rail" (rsub "tall"))))
+ (rsub "quick")
+ "="
+ (concat-lprp "patch" (rsub "tan"))
+ (rsub "wood")
+ (concat-lprp (nrv (frac "loop" (concat "strap" (rsub "short")))) (rsub (lprp "hook,far")))
+ ".")
+#+end_equation*
+The index shows \((math (concat "panel" (rsub "dawn") ";" "amber" (rsub (lprp "left,near")) "=" (concat-lprp "clip" (rsub "thin")) (rsub "spare")))\),
+\((math (concat "shelf" (rsub "dusk") ";" "copper" (rsub (lprp "right,far")) "=" (concat-lprp "label" (rsub "wide")) (rsub "demo")))\).
+The final page has two docket lines,
+starting with \((math (concat (concat-lprp "tray" (rsub "top")) (rsub "foam") ":" "card" (rsub (lprp "red,wide")) (lprp "case,rack") "=" "slip" (rsub "first") "plain"))\),
+\((math (concat (concat-lprp "rack" (rsub "base")) (rsub "wood") ":" "clip" (rsub (lprp "blue,narrow")) (lprp "tray,desk") "=" "tag" (rsub "last") "striped"))\),
+and a spare line
+#+begin_equation*
+(concat
+ "sample entry:"
+ "board"
+ (rsub (lprp "harbor,spare"))
+ (lprp "tray,slot")
+ "="
+ "card"
+ (rsub "linen")
+ "blue"
+ ","
+ "clip"
+ (rsub "copper")
+ "long"
+ (text " stored beside ")
+ (concat-lprp "label" (rsub "ivory") ":" (concat-lprp "box" (rsub "wide")) (rsub "front") ";" "badge" (rsub "green") ":" (concat-lprp "case" (rsub "deep")) (rsub "rear"))
+ ".")
+#+end_equation*
+The card ends with \((math (concat "demo" (rsub (lprp "harbor,spare")) ":" "lamp" (rsub (lprp "bench,near")) (lprp "case,rack") "=" "bell" (rsub "high") "copper" "," "dial" (rsub "slow") "ivory"))\) on the back.
+#+end_proof
+
+** Iris console rehearsal
+#+begin_proof
+The panel lists \((math (concat (lprp "lamp,amber") "<equiv>" "idle" (rsub "iris")))\),
+\((math (concat (lprp "bell,copper") "<equiv>" "ready" (rsub "bay")))\) beside \((math "dial=seven,gauge=amber")\).
+The display prints \((math (concat (lprp "relay,clock") "<equiv>" "sample" (rsub "shelf")))\) near \((math (concat (lprp "clip,tile") "=tray"))\).
+Read \((math "ticks=24")\),
+\((math "lamps=8")\).
+Log \((math (concat "chime" (lprp "dawn") "=soft" (lprp "slot")))\),
+\((math (concat "flash" (lprp "noon") "=long" (lprp "step")))\).
+The rehearsal card shows
+#+begin_equation*
+(concat
+ "lamp"
+ (rsub "iris")
+ "amber"
+ "=scale"
+ (rsub "bench")
+ (concat-lbrb
+  (nrv (frac "pulse" (concat "slot" (rsub "3"))))
+  (rsub "low")
+  ",<cdots>,"
+  (nrv (frac "charge" (concat "meter" (rsub "6"))))
+  (rsub "warm"))
+ ",")
+#+end_equation*
+#+begin_equation*
+(concat
+ "bell"
+ (rsub "copper")
+ "dusk"
+ "=level"
+ (rsub "rack")
+ (concat-lbrb
+  (nrv (frac "tone" (concat "gate" (rsub "4"))))
+  (rsub "slow")
+  ",<cdots>,"
+  (nrv (frac "ring" (concat "timer" (rsub "9"))))
+  (rsub "fast"))
+ ",")
+#+end_equation*
+#+begin_equation*
+(concat
+ "sheet"
+ (rsub (lprp "west,east"))
+ (lprp "morning,evening")
+ "=layout"
+ (rsub "desk")
+ (concat-lbrb
+  (nrv (frac "red" (concat "card" (rsub "5"))))
+  (rsub (lprp "tray,left"))
+  ",<cdots>,"
+  (nrv (frac "blue" (concat "lamp" (rsub "7"))))
+  (rsub (lprp "tray,right"))
+  ","
+  (nrv (frac "silver" (concat "bell" (rsub "8"))))
+  (rsub (lprp "shelf,top"))
+  ","
+  (nrv (frac "green" (concat "dial" (rsub "4"))))
+  (rsub (lprp "shelf,base")))
+ ".")
+#+end_equation*
+Copy the label card
+#+begin_equation*
+(concat
+ "board"
+ (rsub (lprp "iris,demo"))
+ ":"
+ "slot"
+ (rsub (lprp "upper,outer"))
+ (lprp "paper,ink")
+ "<equiv>"
+ "tray"
+ (rsub "red")
+ "left"
+ ","
+ "rack"
+ (rsub "blue")
+ "right"
+ ","
+ (nrv (frac "glow" (concat "lamp" (rsub "warm"))))
+ (rsub (lprp "port,near"))
+ "="
+ (concat-lprp (nrv (frac "mark" (concat "strip" (rsub "wide")))) (rsub "high") ",12")
+ ","
+ (nrv (frac "pace" (concat "clock" (rsub "late"))))
+ (rsub (lprp "port,far"))
+ "="
+ (concat-lprp "18," (nrv (frac "beat" (concat "bell" (rsub "slow")))) (rsub "mid"))
+ ".")
+#+end_equation*
+The next page is filed under \((math (concat "Cards" (rsub "demo") (rsup "copy")))\),
+just behind the spare labels.
+The entry marked \((math (concat "stamp" (rsub "red") ":rack,bench," (lprp "wax,pad") "=" "tray"))\)
+has this sample row
+#+begin_equation*
+(concat
+ (concat-lprp "stamp" (rsub "red"))
+ (rsub "wax")
+ ":"
+ "rack"
+ (rsub (lprp "west,near"))
+ (lprp "tray,pad")
+ "="
+ "binder"
+ (rsub "wide")
+ "open"
+ ","
+ (nrv (frac "seal" (concat "edge" (rsub "short"))))
+ (rsub (lprp "front,left"))
+ "="
+ (nrv (frac "mark" (concat "sheet" (rsub "thin"))))
+ (rsub "ink")
+ ","
+ (nrv (frac "clip" (concat "rail" (rsub "round"))))
+ (rsub (lprp "rear,right"))
+ "="
+ "17"
+ ".")
+#+end_equation*
+The entry marked \((math (concat "badge" (rsub "blue") ":desk,shelf," (lprp "tab,box") "=" "clip"))\) has a separate row
+#+begin_equation*
+(concat
+ (concat-lprp "badge" (rsub "blue"))
+ (rsub "felt")
+ ":"
+ "shelf"
+ (rsub (lprp "east,far"))
+ (lprp "box,tab")
+ "="
+ "folder"
+ (rsub "long")
+ "closed"
+ ","
+ (nrv (frac "pin" (concat "tag" (rsub "pale"))))
+ (rsub (lprp "lower,left"))
+ "="
+ "29"
+ ","
+ (nrv (frac "tape" (concat "rim" (rsub "flat"))))
+ (rsub (lprp "upper,right"))
+ "="
+ (nrv (frac "label" (concat "case" (rsub "small"))))
+ (rsub "felt")
+ ".")
+#+end_equation*
+The rehearsal log includes
+#+begin_equation*
+(concat
+ "dawn"
+ (rsub "early")
+ ":"
+ "panel"
+ (rsub (lprp "north,near"))
+ (concat-lprp (nrv (frac "lamp" (concat "row" (rsub "warm")))) (rsub (lprp "rail,left")))
+ "=gold"
+ (rsub "bench")
+ (concat-lprp (nrv (frac "tag" (concat "case" (rsub "deep")))) (rsub "inner") ",14")
+ "="
+ (nrv (frac "clock" (concat "case" (rsub "short"))))
+ (rsub "slow")
+ "="
+ (concat-lprp "badge" (rsub "green"))
+ (rsub "felt")
+ (concat-lprp (nrv (frac "tab" (concat "card" (rsub "wide")))) (rsub (lprp "bin,top")))
+ ",")
+#+end_equation*
+#+begin_equation*
+(concat
+ "noon"
+ (rsub "bright")
+ ":"
+ "panel"
+ (rsub (lprp "south,far"))
+ (concat-lprp (nrv (frac "bell" (concat "row" (rsub "loud")))) (rsub (lprp "rail,right")))
+ "=pink"
+ (rsub "desk")
+ (concat-lprp "26," (nrv (frac "dial" (concat "plate" (rsub "blue")))) (rsub "outer"))
+ "="
+ "12"
+ "="
+ (concat-lprp "ticket" (rsub "white"))
+ (rsub "paper")
+ (concat-lprp (nrv (frac "clip" (concat "strip" (rsub "thin")))) (rsub (lprp "bin,base")))
+ ";")
+#+end_equation*
+#+begin_equation*
+(concat
+ "dusk"
+ (rsub "late")
+ ":"
+ "cabinet"
+ (rsub (lprp "lower,inner"))
+ (concat-lprp (nrv (frac "clip" (concat "tray" (rsub "spare")))) (rsub (lprp "desk,front")))
+ "=teal"
+ (rsub "rack")
+ (concat-lprp (nrv (frac "label" (concat "box" (rsub "flat")))) (rsub "soft") ",35")
+ "="
+ "42"
+ "="
+ (concat-lprp "slip" (rsub "gray"))
+ (rsub "linen")
+ (concat-lprp (nrv (frac "ribbon" (concat "roll" (rsub "long")))) (rsub (lprp "hook,near")))
+ ",")
+#+end_equation*
+#+begin_equation*
+(concat
+ "night"
+ (rsub "quiet")
+ ":"
+ "cabinet"
+ (rsub (lprp "upper,outer"))
+ (concat-lprp (nrv (frac "card" (concat "rack" (rsub "cool")))) (rsub (lprp "desk,back")))
+ "=navy"
+ (rsub "shelf")
+ (concat-lprp "37," (nrv (frac "pin" (concat "strip" (rsub "broad")))) (rsub "hard"))
+ "="
+ (nrv (frac "chime" (concat "rail" (rsub "tall"))))
+ (rsub "quick")
+ "="
+ (concat-lprp "patch" (rsub "tan"))
+ (rsub "wood")
+ (concat-lprp (nrv (frac "loop" (concat "strap" (rsub "short")))) (rsub (lprp "hook,far")))
+ ".")
+#+end_equation*
+The index shows \((math (concat "panel" (rsub "dawn") ";" "amber" (rsub (lprp "left,near")) "=" (concat-lprp "clip" (rsub "thin")) (rsub "spare")))\),
+\((math (concat "shelf" (rsub "dusk") ";" "copper" (rsub (lprp "right,far")) "=" (concat-lprp "label" (rsub "wide")) (rsub "demo")))\).
+The final page has two docket lines,
+starting with \((math (concat (concat-lprp "tray" (rsub "top")) (rsub "foam") ":" "card" (rsub (lprp "red,wide")) (lprp "case,rack") "=" "slip" (rsub "first") "plain"))\),
+\((math (concat (concat-lprp "rack" (rsub "base")) (rsub "wood") ":" "clip" (rsub (lprp "blue,narrow")) (lprp "tray,desk") "=" "tag" (rsub "last") "striped"))\),
+and a spare line
+#+begin_equation*
+(concat
+ "sample entry:"
+ "board"
+ (rsub (lprp "iris,spare"))
+ (lprp "tray,slot")
+ "="
+ "card"
+ (rsub "linen")
+ "blue"
+ ","
+ "clip"
+ (rsub "copper")
+ "long"
+ (text " stored beside ")
+ (concat-lprp "label" (rsub "ivory") ":" (concat-lprp "box" (rsub "wide")) (rsub "front") ";" "badge" (rsub "green") ":" (concat-lprp "case" (rsub "deep")) (rsub "rear"))
+ ".")
+#+end_equation*
+The card ends with \((math (concat "demo" (rsub (lprp "iris,spare")) ":" "lamp" (rsub (lprp "bench,near")) (lprp "case,rack") "=" "bell" (rsub "high") "copper" "," "dial" (rsub "slow") "ivory"))\) on the back.
+#+end_proof
+
+** Juniper console rehearsal
+#+begin_proof
+The panel lists \((math (concat (lprp "lamp,amber") "<equiv>" "idle" (rsub "juniper")))\),
+\((math (concat (lprp "bell,copper") "<equiv>" "ready" (rsub "bay")))\) beside \((math "dial=seven,gauge=amber")\).
+The display prints \((math (concat (lprp "relay,clock") "<equiv>" "sample" (rsub "shelf")))\) near \((math (concat (lprp "clip,tile") "=tray"))\).
+Read \((math "ticks=24")\),
+\((math "lamps=8")\).
+Log \((math (concat "chime" (lprp "dawn") "=soft" (lprp "slot")))\),
+\((math (concat "flash" (lprp "noon") "=long" (lprp "step")))\).
+The rehearsal card shows
+#+begin_equation*
+(concat
+ "lamp"
+ (rsub "juniper")
+ "amber"
+ "=scale"
+ (rsub "bench")
+ (concat-lbrb
+  (nrv (frac "pulse" (concat "slot" (rsub "3"))))
+  (rsub "low")
+  ",<cdots>,"
+  (nrv (frac "charge" (concat "meter" (rsub "6"))))
+  (rsub "warm"))
+ ",")
+#+end_equation*
+#+begin_equation*
+(concat
+ "bell"
+ (rsub "copper")
+ "dusk"
+ "=level"
+ (rsub "rack")
+ (concat-lbrb
+  (nrv (frac "tone" (concat "gate" (rsub "4"))))
+  (rsub "slow")
+  ",<cdots>,"
+  (nrv (frac "ring" (concat "timer" (rsub "9"))))
+  (rsub "fast"))
+ ",")
+#+end_equation*
+#+begin_equation*
+(concat
+ "sheet"
+ (rsub (lprp "west,east"))
+ (lprp "morning,evening")
+ "=layout"
+ (rsub "desk")
+ (concat-lbrb
+  (nrv (frac "red" (concat "card" (rsub "5"))))
+  (rsub (lprp "tray,left"))
+  ",<cdots>,"
+  (nrv (frac "blue" (concat "lamp" (rsub "7"))))
+  (rsub (lprp "tray,right"))
+  ","
+  (nrv (frac "silver" (concat "bell" (rsub "8"))))
+  (rsub (lprp "shelf,top"))
+  ","
+  (nrv (frac "green" (concat "dial" (rsub "4"))))
+  (rsub (lprp "shelf,base")))
+ ".")
+#+end_equation*
+Copy the label card
+#+begin_equation*
+(concat
+ "board"
+ (rsub (lprp "juniper,demo"))
+ ":"
+ "slot"
+ (rsub (lprp "upper,outer"))
+ (lprp "paper,ink")
+ "<equiv>"
+ "tray"
+ (rsub "red")
+ "left"
+ ","
+ "rack"
+ (rsub "blue")
+ "right"
+ ","
+ (nrv (frac "glow" (concat "lamp" (rsub "warm"))))
+ (rsub (lprp "port,near"))
+ "="
+ (concat-lprp (nrv (frac "mark" (concat "strip" (rsub "wide")))) (rsub "high") ",12")
+ ","
+ (nrv (frac "pace" (concat "clock" (rsub "late"))))
+ (rsub (lprp "port,far"))
+ "="
+ (concat-lprp "18," (nrv (frac "beat" (concat "bell" (rsub "slow")))) (rsub "mid"))
+ ".")
+#+end_equation*
+The next page is filed under \((math (concat "Cards" (rsub "demo") (rsup "copy")))\),
+just behind the spare labels.
+The entry marked \((math (concat "stamp" (rsub "red") ":rack,bench," (lprp "wax,pad") "=" "tray"))\)
+has this sample row
+#+begin_equation*
+(concat
+ (concat-lprp "stamp" (rsub "red"))
+ (rsub "wax")
+ ":"
+ "rack"
+ (rsub (lprp "west,near"))
+ (lprp "tray,pad")
+ "="
+ "binder"
+ (rsub "wide")
+ "open"
+ ","
+ (nrv (frac "seal" (concat "edge" (rsub "short"))))
+ (rsub (lprp "front,left"))
+ "="
+ (nrv (frac "mark" (concat "sheet" (rsub "thin"))))
+ (rsub "ink")
+ ","
+ (nrv (frac "clip" (concat "rail" (rsub "round"))))
+ (rsub (lprp "rear,right"))
+ "="
+ "17"
+ ".")
+#+end_equation*
+The entry marked \((math (concat "badge" (rsub "blue") ":desk,shelf," (lprp "tab,box") "=" "clip"))\) has a separate row
+#+begin_equation*
+(concat
+ (concat-lprp "badge" (rsub "blue"))
+ (rsub "felt")
+ ":"
+ "shelf"
+ (rsub (lprp "east,far"))
+ (lprp "box,tab")
+ "="
+ "folder"
+ (rsub "long")
+ "closed"
+ ","
+ (nrv (frac "pin" (concat "tag" (rsub "pale"))))
+ (rsub (lprp "lower,left"))
+ "="
+ "29"
+ ","
+ (nrv (frac "tape" (concat "rim" (rsub "flat"))))
+ (rsub (lprp "upper,right"))
+ "="
+ (nrv (frac "label" (concat "case" (rsub "small"))))
+ (rsub "felt")
+ ".")
+#+end_equation*
+The rehearsal log includes
+#+begin_equation*
+(concat
+ "dawn"
+ (rsub "early")
+ ":"
+ "panel"
+ (rsub (lprp "north,near"))
+ (concat-lprp (nrv (frac "lamp" (concat "row" (rsub "warm")))) (rsub (lprp "rail,left")))
+ "=gold"
+ (rsub "bench")
+ (concat-lprp (nrv (frac "tag" (concat "case" (rsub "deep")))) (rsub "inner") ",14")
+ "="
+ (nrv (frac "clock" (concat "case" (rsub "short"))))
+ (rsub "slow")
+ "="
+ (concat-lprp "badge" (rsub "green"))
+ (rsub "felt")
+ (concat-lprp (nrv (frac "tab" (concat "card" (rsub "wide")))) (rsub (lprp "bin,top")))
+ ",")
+#+end_equation*
+#+begin_equation*
+(concat
+ "noon"
+ (rsub "bright")
+ ":"
+ "panel"
+ (rsub (lprp "south,far"))
+ (concat-lprp (nrv (frac "bell" (concat "row" (rsub "loud")))) (rsub (lprp "rail,right")))
+ "=pink"
+ (rsub "desk")
+ (concat-lprp "26," (nrv (frac "dial" (concat "plate" (rsub "blue")))) (rsub "outer"))
+ "="
+ "12"
+ "="
+ (concat-lprp "ticket" (rsub "white"))
+ (rsub "paper")
+ (concat-lprp (nrv (frac "clip" (concat "strip" (rsub "thin")))) (rsub (lprp "bin,base")))
+ ";")
+#+end_equation*
+#+begin_equation*
+(concat
+ "dusk"
+ (rsub "late")
+ ":"
+ "cabinet"
+ (rsub (lprp "lower,inner"))
+ (concat-lprp (nrv (frac "clip" (concat "tray" (rsub "spare")))) (rsub (lprp "desk,front")))
+ "=teal"
+ (rsub "rack")
+ (concat-lprp (nrv (frac "label" (concat "box" (rsub "flat")))) (rsub "soft") ",35")
+ "="
+ "42"
+ "="
+ (concat-lprp "slip" (rsub "gray"))
+ (rsub "linen")
+ (concat-lprp (nrv (frac "ribbon" (concat "roll" (rsub "long")))) (rsub (lprp "hook,near")))
+ ",")
+#+end_equation*
+#+begin_equation*
+(concat
+ "night"
+ (rsub "quiet")
+ ":"
+ "cabinet"
+ (rsub (lprp "upper,outer"))
+ (concat-lprp (nrv (frac "card" (concat "rack" (rsub "cool")))) (rsub (lprp "desk,back")))
+ "=navy"
+ (rsub "shelf")
+ (concat-lprp "37," (nrv (frac "pin" (concat "strip" (rsub "broad")))) (rsub "hard"))
+ "="
+ (nrv (frac "chime" (concat "rail" (rsub "tall"))))
+ (rsub "quick")
+ "="
+ (concat-lprp "patch" (rsub "tan"))
+ (rsub "wood")
+ (concat-lprp (nrv (frac "loop" (concat "strap" (rsub "short")))) (rsub (lprp "hook,far")))
+ ".")
+#+end_equation*
+The index shows \((math (concat "panel" (rsub "dawn") ";" "amber" (rsub (lprp "left,near")) "=" (concat-lprp "clip" (rsub "thin")) (rsub "spare")))\),
+\((math (concat "shelf" (rsub "dusk") ";" "copper" (rsub (lprp "right,far")) "=" (concat-lprp "label" (rsub "wide")) (rsub "demo")))\).
+The final page has two docket lines,
+starting with \((math (concat (concat-lprp "tray" (rsub "top")) (rsub "foam") ":" "card" (rsub (lprp "red,wide")) (lprp "case,rack") "=" "slip" (rsub "first") "plain"))\),
+\((math (concat (concat-lprp "rack" (rsub "base")) (rsub "wood") ":" "clip" (rsub (lprp "blue,narrow")) (lprp "tray,desk") "=" "tag" (rsub "last") "striped"))\),
+and a spare line
+#+begin_equation*
+(concat
+ "sample entry:"
+ "board"
+ (rsub (lprp "juniper,spare"))
+ (lprp "tray,slot")
+ "="
+ "card"
+ (rsub "linen")
+ "blue"
+ ","
+ "clip"
+ (rsub "copper")
+ "long"
+ (text " stored beside ")
+ (concat-lprp "label" (rsub "ivory") ":" (concat-lprp "box" (rsub "wide")) (rsub "front") ";" "badge" (rsub "green") ":" (concat-lprp "case" (rsub "deep")) (rsub "rear"))
+ ".")
+#+end_equation*
+The card ends with \((math (concat "demo" (rsub (lprp "juniper,spare")) ":" "lamp" (rsub (lprp "bench,near")) (lprp "case,rack") "=" "bell" (rsub "high") "copper" "," "dial" (rsub "slow") "ivory"))\) on the back.
+#+end_proof
