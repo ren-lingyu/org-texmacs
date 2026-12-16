@@ -145,6 +145,46 @@ JIT bounds and the old-ownership behavior. The experiment exercised no
 persistent presentation cache, GUI redisplay, Org 10.0-pre or production
 implementation.
 
+### Issue #18 direct Scheme presentation backend
+
+The [backend experiment archive](../archive/2026-12-16T12-00-05Z--9cc030e/MANIFEST.md)
+preserves the exact probe and original results. Both variants used the same
+local Org matcher, candidate recognition, old-ownership cleanup and pinned
+project source. The runtime remained the independently pinned Nix Emacs
+31.1 / Org 9.8.10 on x86_64-linux. The control reused one Org staging
+buffer per request and called Org Src for each span. The direct prototype
+resolved the existing Scheme language mapping, initialized one isolated Scheme
+buffer per request, ran Font Lock independently for each span and transferred
+its presentation properties once. The Scheme buffer ended with the request.
+Tabs, managed invisibility and mode errors conservatively fell back to Org Src.
+
+- On the ten-subtree fixture, the three middle-proof edits returned identical
+  JIT bounds 34150–40944 and rendered 28 spans with both backends. The direct
+  path initialized Scheme once and used zero fallbacks in those comparisons.
+  Local JIT median fell from 7.922–7.978 to 5.852–5.920 ms, about 26%,
+  with p95 falling from 8.074–8.399 to 5.980–6.046 ms. Source edit time
+  was about 0.12–0.13 ms on both paths. These are batch results with
+  5 warmups and 40 samples per cell.
+- The separate render-only batch of 28 identical synthetic spans took
+  2.566 ms through Org Src and 0.999 ms directly at the median. The
+  one-span batches took 0.233 and 0.051 ms. The batch includes setup,
+  property operations and request cleanup. It does not time the Scheme
+  lexer independently.
+- Five-subtree presentation snapshots including faces, syntax, display,
+  composition and managed properties matched the Org Src control before and
+  after representative edits. Inline lifecycle and native range expansion
+  checks passed, as did 14 selected in-process ERTs, including language
+  mapping and mode-remap coverage. The intentional mode-error test exercised
+  fallback. Dedicated tab and invisibility fallback cases, fresh-process
+  loading, live redisplay and Org 10.0-pre stayed outside the probe.
+
+Direct Scheme presentation now has positive performance evidence independent
+of matcher entry-point savings. The next design decision is whether that
+multi-span gain warrants owning the property transfer. Before adopting it,
+verify tab and invisibility behavior and decide whether to retain the fallback
+for those cases. The timings apply to the prototype's normal path and do not
+establish production or real-window performance. Production code is unchanged.
+
 Current v0.8.0 minimum: Org >=9.8.10, Emacs >=31.1. The user chose this
 maintenance boundary, not because Org 9.8 was proved incompatible. Prior E7
 9.8 successes remain historical evidence; separate 9.8 regression is no longer
