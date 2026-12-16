@@ -1,0 +1,18 @@
+
+Running 13 tests (2026-12-16 12:56:53+0000, selector `(and "^org-texmacs-\\(font-lock-\\|edit-mode-org-src-dispatch$\\)" (not "^org-texmacs-font-lock-\\(existing-buffer-fresh-load\\|jit-region-extension\\|scheme-mode-failure\\)$"))')
+   passed   1/13  org-texmacs-edit-mode-org-src-dispatch (0.004643 sec)
+   passed   2/13  org-texmacs-font-lock-default-and-ownership (0.000728 sec)
+   passed   3/13  org-texmacs-font-lock-discovery-boundaries (0.001615 sec)
+   passed   4/13  org-texmacs-font-lock-edit-old-block-context (0.006743 sec)
+   passed   5/13  org-texmacs-font-lock-explicit-carriers-and-arbitrary-roots (0.000614 sec)
+   passed   6/13  org-texmacs-font-lock-global-default-and-font-lock-toggle (0.000806 sec)
+   passed   7/13  org-texmacs-font-lock-incomplete-local-recovery (0.001372 sec)
+   passed   8/13  org-texmacs-font-lock-local-work-and-no-native-process (0.070497 sec)
+   passed   9/13  org-texmacs-font-lock-narrowing-mode-and-buffer-isolation (0.001835 sec)
+   passed  10/13  org-texmacs-font-lock-native-block-bodies (0.004463 sec)
+   passed  11/13  org-texmacs-font-lock-native-block-opaque-from-interior (0.000716 sec)
+   passed  12/13  org-texmacs-font-lock-opaque-and-disable (0.001323 sec)
+   passed  13/13  org-texmacs-font-lock-restricted-block-header (0.001573 sec)
+
+Ran 13 tests, 13 results as expected, 0 unexpected (2026-12-16 12:56:53+0000, 0.097331 sec)
+
