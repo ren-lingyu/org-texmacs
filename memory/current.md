@@ -1,5 +1,56 @@
 # org-texmacs current memory
 
+## Issue #18 isolated fontification experiments complete
+
+[Issue #18](https://github.com/ren-lingyu/org-texmacs/issues/18) reports
+ordinary editing latency in a mathematical homework document and subjective
+relief after disabling STM fontification buffer-locally. The maintainer
+selected isolated experiments before implementation and suggested Org's LaTeX
+fontification as a reference. The original issue text adds no unique timing
+or reproduction input. The [experiment archive](../archive/2026-12-16T10-55-54Z--9cc030e/MANIFEST.md)
+preserves the exact Nix expression, probe and successful report.
+
+The successful x86_64-linux derivation loaded source from the exact project
+Git flake revision associated with the archive checkpoint. It used a separate
+existing Nix-built Emacs 31.1 / Org 9.8.10 runtime after a build using the
+project lock's full package closure reached the 120-second timeout during
+dependency acquisition. Each fixture used 5 warmups, 40 timed substitutions
+and local JIT refreshes, and a separate call-count pass. A worker request was
+an error. These are batch timings without interactive window redisplay.
+
+- With 512 surrounding prose paragraphs, enabling STM changed median local
+  JIT time from 0.056 to 0.205 ms. In the nearby-STM fixture the change was
+  0.063 to 0.211 ms. Neither enabled case entered scoped parsing or Scheme.
+  Four context-discovery calls included three with identical bounds. A
+  request-local exact-range memo reduced context walks from four to two,
+  while median JIT increased to 0.242 ms for prose and 0.247 ms for nearby
+  STM. This prototype did not pay for itself in these fixtures.
+- Editing ordinary text in a paragraph with 12 STM spans ran scoped parsing
+  once and Scheme fontification and Org staging initialization 12 times.
+  Reusing one staging buffer per request reduced initialization to one,
+  kept all 12 Org Src calls, and reduced JIT median/p95 from 2.956/3.149 ms
+  to 1.441/1.507 ms. With just one span, the median was 0.529 ms stock and
+  0.575 ms with reuse. Combined range and staging reuse measured 1.424 ms
+  in the dense fixture. This probe did not isolate the latency of Scheme
+  highlighting alone or bound it in real documents.
+- Org's native LaTeX control used 12 Org Src calls and no extra Org staging
+  initializations. It is an implementation reference with different source
+  text and a different language fontifier. The combined prototypes passed all
+  14 selected in-process Font Lock ERTs, including actual JIT region extension,
+  old-context cleanup, narrowing, failure recovery and the worker guard. The
+  fresh-load subprocess case and full validation matrix were outside this run.
+
+Recommended next change is a production candidate for request-local staging
+reuse, preserving Org Src dispatch, source-buffer language settings and the
+private staging property's lifetime. Measure the single-span path and test
+mixed settings and state cleanup. Keep the current recognizer and
+[actual JIT bounds](stm-font-lock-region-bounds.md) authoritative. The tested
+memo showed no useful timing gain. Investigate a cheaper candidate check only
+if representative profiles justify it, with old ownership and multiline or
+block-interior cases covered. Collect real-window evidence before claiming the
+reported editing latency is resolved. The prototypes did not change project
+source. Direct invocation of Org Src in the source buffer was not tested.
+
 Current v0.8.0 minimum: Org >=9.8.10, Emacs >=31.1. The user chose this
 maintenance boundary, not because Org 9.8 was proved incompatible. Prior E7
 9.8 successes remain historical evidence; separate 9.8 regression is no longer
