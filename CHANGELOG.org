@@ -20,6 +20,10 @@ release notes.
   [[file:README.org::*Org 10.0pre compatibility variant][variant build and test commands]].
 
 ** Changed
+- Present STM payloads in Org with the Org block face and lexical string
+  highlighting. =C-c '= and native block indentation still use the Scheme
+  mode selected by Org Src. See
+  [[https://github.com/ren-lingyu/org-texmacs/issues/18][issue #18]].
 - *Breaking:* =org-texmacs-format-headline-function= and its default
   implementation now take five arguments. Remove the final =info= argument
   from custom formatters. The five arguments retain the current metadata

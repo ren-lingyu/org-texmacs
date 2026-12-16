@@ -366,13 +366,15 @@ a link description. Org container boundaries and opaque regions still apply. A r
 incomplete carrier signals =org-texmacs-parse-error= during formal conversion.
 
 *** Embedded STM editing
-Loading =org-texmacs= enables Scheme fontification in existing and new Org
+Loading =org-texmacs= enables STM highlighting in existing and new Org
 buffers for explicit STM payloads in paragraphs and for the bodies of native
 =texmacs=, =equation= and =equation*= blocks. Block delimiters and affiliated
 keywords retain Org highlighting. Paragraph fontification follows Org's
-supported inline nesting.
-With Font Lock and =org-src-fontify-natively= enabled, STM payloads use the
-selected Scheme mode's syntax and highlighter.
+supported inline nesting and skips native Org tables.
+With Font Lock and =org-src-fontify-natively= enabled, Org marks STM payloads
+with its block face and highlights complete STM strings, including escaped
+quotes and multiline strings. Source-buffer navigation uses the ordinary Org
+syntax table. The dedicated editor provides Scheme syntax and highlighting.
 The fontifier suppresses Org link, emphasis and hiding properties within the
 STM payload. Formal STM validation happens during Model parsing or Export.
 
@@ -381,8 +383,9 @@ copying the whole document on each edit.  Incomplete STM while typing is not an
 export error in the editor.  There is no dedicated command or Customize option.
 The internal buffer-local variable =org-texmacs--font-lock-enabled= defaults to
 =t=; a =nil= local binding suppresses STM presentation, and setting its default
-binding to =nil= suppresses it globally.  Changes to this override schedule normal refontification.  These internal interfaces may
-change; disabling presentation restores ordinary Org fontification.
+binding to =nil= suppresses it globally. Changes to this internal override
+schedule normal refontification. Disabling STM presentation restores ordinary
+Org fontification.
 
 Inside a native =texmacs=, =equation= or =equation*= block,
 =C-c '= (=org-edit-special=) opens an Org
@@ -409,8 +412,8 @@ In the original Org buffer, =TAB=, line indentation and region indentation
 use Scheme indentation within all three native STM block bodies. Editing
 and indentation work independently of STM fontification.
 
-Org Src resolves the Scheme major mode for STM editing, indentation and
-embedded fontification. The default is Emacs's bundled =scheme-mode=. Migrate
+Org Src resolves the Scheme major mode for STM editing and indentation.
+The default is Emacs's bundled =scheme-mode=. Migrate
 from =org-texmacs-edit-mode= by removing that setting and using
 =org-src-lang-modes= or Emacs major-mode remapping to select a different mode.
 For example, after installing and making =scheme-ts-mode= available to Emacs
@@ -422,10 +425,10 @@ with its Scheme Tree-sitter grammar:
 
 These settings may also affect other Scheme buffers and Org source blocks.
 The selected mode supplies its own highlighting and indentation rules.
-Editing and indentation report errors for an unavailable mode, and embedded
-fontification follows Org Src's handling of that mode. Existing edit buffers
+Editing and indentation report errors for an unavailable mode. Existing edit buffers
 retain their mode until closed. New edit buffers resolve the current mapping.
-The mapping has no effect on STM parsing, the Model or Export.
+The mapping is independent of STM highlighting in Org, STM parsing, the Model
+and Export.
 
 * The mathematical-document Model
 ** Mathematical-document model construction

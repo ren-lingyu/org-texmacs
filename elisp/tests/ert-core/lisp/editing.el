@@ -613,8 +613,10 @@
         (font-lock-ensure)
         (let* ((math (org-texmacs-test--font-lock-position "math"))
                (face (get-text-property math 'face)))
-          (should (memq 'font-lock-warning-face (ensure-list face)))
-          (should (get-text-property math 'syntax-table))
+          (should (memq 'org-block (ensure-list face)))
+          (should-not
+           (memq 'font-lock-warning-face (ensure-list face)))
+          (should-not (get-text-property math 'syntax-table))
           (dolist (position
                    (list (point-min) (1- (line-end-position))))
             (should-not
@@ -633,10 +635,9 @@
       (font-lock-flush)
       (font-lock-ensure)
       (should (org-texmacs-test--font-lock-string-p "STRING"))
-      (should
+      (should-not
        (get-text-property
-        (org-texmacs-test--font-lock-position
-         "STRING")
+        (org-texmacs-test--font-lock-position "STRING")
         'syntax-table))
       (should
        (equal
@@ -648,7 +649,22 @@
       (should (= 4 (point)))
       (should (equal mark (mark t))))))
 
-(ert-deftest org-texmacs-font-lock-scheme-mode-failure ()
+(ert-deftest org-texmacs-font-lock-lexical-string-boundaries ()
+  (org-texmacs-test--with-font-lock
+      (concat
+       "| $(math \"CELL\")$ |\n\n"
+       "$(concat \"ESCAPED \\\" ) STILL-STRING\" \"two\nLINES\")$\n\n"
+       "#+begin_texmacs\n(concat \"CLOSED\" \"UNFINISHED\n#+end_texmacs\n")
+    (dolist (text '("STILL-STRING" "LINES" "CLOSED"))
+      (should (org-texmacs-test--font-lock-string-p text)))
+    (dolist (text '("CELL" "UNFINISHED"))
+      (should-not (org-texmacs-test--font-lock-string-p text)))
+    (let ((tag (org-texmacs-test--font-lock-position "concat")))
+      (should
+       (memq 'org-block (ensure-list (get-text-property tag 'face))))
+      (should-not (get-text-property tag 'syntax-table)))))
+
+(ert-deftest org-texmacs-font-lock-independent-of-scheme-mode ()
   (cl-letf (((symbol-function 'org-texmacs-test--failing-scheme-mode)
              (lambda () (error "Scheme mode initialization failed")))
             ((symbol-function 'backtrace-to-string)
@@ -677,7 +693,7 @@
               (org-texmacs-test--font-lock-position "bold") 'face))))
           (should (eq major-mode 'org-mode))
           (dolist (word '("EQBODY" "STAR_BODY"))
-            (should-not (org-texmacs-test--font-lock-string-p word))
+            (should (org-texmacs-test--font-lock-string-p word))
             (should-not
              (get-text-property
               (org-texmacs-test--font-lock-position word)
@@ -768,13 +784,13 @@
           (dolist (word '("STRONG" "LINK" "CARRIER"))
             (let ((pos (org-texmacs-test--font-lock-position word)))
               (should (org-texmacs-test--font-lock-string-p word))
-              (should (get-text-property pos 'syntax-table))
+              (should-not (get-text-property pos 'syntax-table))
               (dolist (prop
                        '(keymap mouse-face invisible org-emphasis))
                 (should-not (get-text-property pos prop)))))
           (let ((paren
                  (org-texmacs-test--font-lock-position "(math")))
-            (should (get-text-property paren 'syntax-table))
+            (should-not (get-text-property paren 'syntax-table))
             (should (= 4 (syntax-class (syntax-after paren)))))
           (dolist (marker '("#+NAME:" "#+BeGiN_" "#+eNd_"))
             (let ((pos (org-texmacs-test--font-lock-position marker)))
@@ -853,78 +869,36 @@
           nil))))))
 
 (ert-deftest org-texmacs-font-lock-jit-region-extension ()
-  (dolist (extend '(t nil))
-    (org-texmacs-test--with-font-lock
-        "Insert here: .\n\nInline $(math \"INLINE\")$.\n\n#+begin_texmacs\n(math \"TEXMACS_BODY\")\n#+end_texmacs\n\n#+begin_equation\n(math \"EQUATION_BODY\")\n#+end_equation\n\n#+begin_equation*\n(math \"STAR_BODY\")\n#+end_equation*\n\nTail.\n"
-      (let ((words
-             '("TEXMACS_BODY" "EQUATION_BODY" "STAR_BODY" "INLINE"))
-            (native org-texmacs--font-lock-original)
-            (wrapper font-lock-fontify-region-function)
-            requested
-            native-input
-            native-contexts
-            native-bounds
-            result)
-        (dolist (word words)
-          (should (org-texmacs-test--font-lock-string-p word)))
-        (goto-char (org-texmacs-test--font-lock-position "."))
-        (insert "\\(  \\)")
-        (let ((target
-               (org-texmacs-test--font-lock-position "STAR_BODY"))
-              (org-texmacs--font-lock-original
-               (lambda (begin end loudly)
-                 (setq
-                  native-input (cons begin end)
-                  native-contexts
-                  (mapcar
-                   #'car (org-texmacs--font-lock-contexts begin end))
-                  native-bounds (funcall native begin end loudly))))
-              (font-lock-fontify-region-function
-               (lambda (begin end loudly)
-                 (setq
-                  requested (cons begin end)
-                  result (funcall wrapper begin end loudly)))))
-          ;; Force a native extension from the edited LaTeX paragraph into
-          ;; an already fontified block beyond the initial wrapper bounds.
-          (when extend
-            (add-hook 'font-lock-extend-region-functions
-                      (lambda ()
-                        (when (< font-lock-end target)
-                          (setq font-lock-end target)
-                          t))
-                      t t))
-          (jit-lock-fontify-now
-           (line-beginning-position) (line-end-position))
-          (ert-info
-           ((format
-             "JIT %S, native input %S (%S), native bounds %S, wrapper result %S"
-             requested
-             native-input
-             native-contexts
-             native-bounds
-             result))
-           (should (eq (car native-bounds) 'jit-lock-bounds))
-           (when extend
-             (should
-              (< (cdr native-input) target (cddr native-bounds))))
-           (should (equal native-contexts '(paragraph)))
-           (should
-            (<= (cddr native-bounds)
-                (org-texmacs-test--font-lock-position "Tail")))
-           (dolist (word words)
-             (let ((pos (org-texmacs-test--font-lock-position word)))
-               (should (eq (get-text-property pos 'fontified) t))
-               (should
-                (equal
-                 (list
-                  word
-                  (and (get-text-property
-                        pos 'org-texmacs--font-lock-owner)
-                       t)
-                  (and (get-text-property pos 'syntax-table) t))
-                 (list word t t)))
-               (should (org-texmacs-test--font-lock-string-p word))))
-           (should (equal result native-bounds))))))))
+  (org-texmacs-test--with-font-lock
+      "Insert here: .\n\nInline $(math \"INLINE\")$.\n\n#+begin_equation*\n(math \"BODY\")\n#+end_equation*\n\nTail.\n"
+    (let ((native font-lock-fontify-region-function)
+          (target
+           (copy-marker
+            (org-texmacs-test--font-lock-position "BODY")))
+          bounds)
+      (should (eq native #'font-lock-default-fontify-region))
+      (goto-char (org-texmacs-test--font-lock-position "."))
+      (insert "\\(  \\)")
+      (let ((font-lock-fontify-region-function
+             (lambda (begin end loudly)
+               (setq bounds (funcall native begin end loudly)))))
+        (add-hook 'font-lock-extend-region-functions
+                  (lambda ()
+                    (when (< font-lock-end target)
+                      (setq font-lock-end (marker-position target))
+                      t))
+                  t t)
+        (jit-lock-fontify-now
+         (line-beginning-position) (line-end-position)))
+      (should (eq (car bounds) 'jit-lock-bounds))
+      (should (< target (cddr bounds)))
+      (dolist (word '("INLINE" "BODY"))
+        (let ((position (org-texmacs-test--font-lock-position word)))
+          (should (get-text-property position 'fontified))
+          (should
+           (get-text-property position 'org-texmacs--font-lock-owner))
+          (should-not (get-text-property position 'syntax-table))
+          (should (org-texmacs-test--font-lock-string-p word)))))))
 
 (ert-deftest org-texmacs-font-lock-incomplete-local-recovery ()
   (org-texmacs-test--with-font-lock
@@ -1054,7 +1028,7 @@
           (should
            (eq
             font-lock-fontify-region-function
-            #'org-texmacs--font-lock-region))
+            #'font-lock-default-fontify-region))
           (should
            (eq
             (default-value 'org-texmacs--font-lock-enabled) ,enabled))

@@ -46,8 +46,8 @@
 ;; Parse explicit inline STM through the mathematical-document model.
 ;; Use Org's source-edit workflow for texmacs, equation and equation* blocks
 ;; and inline STM fragments.
-;; Org Src resolves the Scheme major mode for editing, block indentation and
-;; embedded fontification.
+;; Org Src resolves the Scheme major mode for editing and block indentation.
+;; In Org, payloads use the block face and lexical STM string highlighting.
 ;; Use `org-texmacs-model-create' to own a native Org AST and already parsed
 ;; STM islands independently of document lowering.  The model module can be
 ;; loaded alone without export preparation or a native worker.
