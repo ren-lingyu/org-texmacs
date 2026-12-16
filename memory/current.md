@@ -229,6 +229,76 @@ does not establish isolation for remapped Scheme modes, real-window redisplay
 or the experimental Org 10.0-pre integration. Production source remains
 unchanged.
 
+### Issue #18 Direct Scheme property-transfer review
+
+Static review of the Direct Scheme probe and the pinned Emacs 31.1 /
+Org 9.8.10 source identifies a cleanup asymmetry. The probe exports
+`face`, `font-lock-face`, syntax and all non-nil values named in the
+Scheme buffer's `font-lock-extra-managed-props` apart from its invisibility
+fallback. Emacs unfontification instead consults the destination Org
+buffer's managed list, plus its default properties. Current org-texmacs
+setup adds only the ownership marker. Org separately removes syntax and
+link/emphasis properties, decomposes composition, and clears only the
+specific Org script `display` values. `font-lock-face`, other `display`
+values and arbitrary Scheme-managed properties are therefore not jointly
+guaranteed to clear. The positive property snapshots did not exercise
+this emission-to-cleanup transition with custom properties.
+
+Org folding owns text-property aliases and invisibility specifications.
+Org Src translates language invisibility into `org-src-invisible` and
+installs the associated metadata in its immediate destination. The current
+staging fallback carries text properties onward but does not transport its
+temporary Org buffer's metadata. It is a compatibility reference rather
+than proof of folding or cleanup parity. Preserve Org folding and unrelated
+properties. Define each transferable property's destination representation
+and complete unfontification path before enabling its transfer. Keep JIT's
+`fontified` bookkeeping and multiline range policy under the destination
+integration's control rather than importing source-buffer tracking state.
+
+The [lifecycle audit archive](../archive/2026-12-16T12-35-23Z--9cc030e/MANIFEST.md)
+preserves the dynamic follow-up using the pinned project revision and
+x86_64-linux Nix Emacs 31.1 / Org 9.8.10. It compared the Direct Scheme
+prototype and staged Org Src under the existing matcher prototype. The
+synthetic remapped Scheme mode emitted a custom managed property,
+`font-lock-face`, `display` and composition. All 19 observation and control
+cases completed. A passing observation can document an actual residual
+property; it does not certify the backend's cleanup.
+
+- Both backends left the custom property, `font-lock-face` and arbitrary
+  `display` after explicit Org unfontification, delimiter deletion, STM
+  disablement, Font Lock disablement, change to text mode, and an intentional
+  mode initialization failure. Org cleared Scheme syntax and composition
+  on those paths. A subsequent flush and redraw restored presentation after
+  explicit unfontification. The positive tab fixture emitted an eight-space
+  `display` replacement through staging and through Direct Scheme's fallback.
+  It survived disabling STM in both cases. Ordinary display outside the
+  span survived current behavior.
+- Near an Org nested fold, both staged paths copied `org-src-invisible`
+  without its alias or visibility spec. Org's outline fold hid the intended
+  text and could be undone. The Scheme token remained visible when unfolded,
+  and its stale raw property survived disabling STM. Calling Org Src in the
+  final source buffer as a positive control installed both alias and spec and
+  hid the token. A separate Org buffer remained unaffected. This does not
+  establish behavior in indirect buffers or real window redisplay.
+- Registering the emitted property names in Org's entire managed-property
+  list cleared the tested residue and also erased an unrelated `display`
+  outside STM. A limited ownership-aware cleanup control before native
+  unfontification removed matching recorded values while preserving both
+  unrelated display outside STM and a different value written later inside
+  the test span. This control tracked one known span and only exercised
+  explicit unfontification; it is not a general integration or an ownership
+  cache for production.
+
+Require an explicit, range-scoped cleanup contract before adopting Direct
+Scheme. Use destination-native cleanup where it covers the emitted property,
+and define ownership and invalidation for the additional properties that
+remain supported. Treat language invisibility and tab display as separate
+presentation cases with explicit lifetime and folding behavior. Simply
+falling back to the staged Org Src wrapper does not satisfy those contracts.
+Leave the source's JIT/Org folding machinery authoritative. A production
+candidate must exercise all six cleanup routes and preserve unrelated
+properties with its actual matcher. No production code changed.
+
 Current v0.8.0 minimum: Org >=9.8.10, Emacs >=31.1. The user chose this
 maintenance boundary, not because Org 9.8 was proved incompatible. Prior E7
 9.8 successes remain historical evidence; separate 9.8 regression is no longer
